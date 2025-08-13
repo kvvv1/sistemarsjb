@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17326"
+    ],
+    "nome_completo": [
+        "SILAS EVARISTO DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30285320"
+    ],
+    "endereco": [
+        "RUA GENERAL OSÓRIO"
+    ],
+    "numero": [
+        "694"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "VERA CRUZ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99266-3786"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1968-04-25"
+    ],
+    "idade": [
+        "57"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "69873429620"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR COMPLETO EM JORNALISMO E BACHAREL EM DIREIRO."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "TRABALHA INFORMAL COM MANUTENÇÃO- PINTURA, REPAROS DE PEDREIRO, BOMBEIRO HIDRAULICO, ALVENARIA."
+    ],
+    "empresa1": [
+        "SHOPPING DO SINDICO"
+    ],
+    "funcao1": [
+        "REDATOR- 02/2020-2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS ESTAVA DISTANTE O SEU DESLOCAMENTO, POIS A EMPRESA FOI PARA A AV PRUDENTE DE MORAIS."
+    ],
+    "salario1": [
+        "R$ 1.900,00"
+    ],
+    "atividades_empresa1": [
+        "REDATOR DE JORNAL"
+    ],
+    "empresa2": [
+        "PENITENCIÁRIA DE MG"
+    ],
+    "funcao2": [
+        "AGENTE PENITENCIÁRIO-1984-2010"
+    ],
+    "tempo_permanencia2_anos": [
+        "24"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU A EXONERAÇÃO POIS IA SE MUDAR DE PAÍS, FOI MORAR EM PORTUGAL."
+    ],
+    "salario2": [
+        "R$ 4.000,00"
+    ],
+    "atividades_empresa2": [
+        "VIGILANCIA DA PENITENCIÁRIA;\r\nESCOLTA DE PRESO;\r\nMOTORISTA."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n2 FILHOS (28 E 27 ANOS);\r\nMORA COM A COMPANHEIRA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nATUALMENTE A RENDA MÉDIA MENSAL É DE 2 A 3MIL;\r\nINFORMÁTICA BÁSICA- TEM EXPERIENCIA COM COMPUTADOR;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nELE QUER VAGA 12X36 NOTURNO PARA CONCILIAR COM SEU SERVICO AUTONOMO;\r\nCANDIDATO TEM BOA APRESENTAÇÃO PESSOAL E BOA COMUNICAÇÃO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

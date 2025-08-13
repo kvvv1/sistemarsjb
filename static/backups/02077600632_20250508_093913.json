@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "FLOR ESPERANZA PALACIOS SAAVEDRA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31110050"
+    ],
+    "endereco": [
+        "Rua Jacuí"
+    ],
+    "numero": [
+        "570"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Floresta"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 97545-3473"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1961-04-17"
+    ],
+    "idade": [
+        "64"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02077600632"
+    ],
+    "cursos_realizados": [
+        "CURSO SUPERIOR COMPLETO DE ENFERMAGEM"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "ROGERIO DINELI- EMPREGADA DOMESTICA- 1 ANO E MEIO- NAO FOI CARTEIRA ASSINADA E SAIU DA CASA DE FAMILIA POIS A MÃE DO DONO, QUE ERA A IDODA QUE ELA CUIDAVA FALECEU."
+    ],
+    "empresa1": [
+        "RESIDENCIA FERANDO DALMO"
+    ],
+    "funcao1": [
+        "CUIDADORA DE IDOSO-01/2016-05/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "7"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS O IDOSO QUE ELA CUIDAVA FALECEU."
+    ],
+    "salario1": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa1": [
+        "CUIDAVA DA CASA, LIMPAVA A CASA;\r\nCUIDAVA DO IDOSO.\r\n"
+    ],
+    "empresa2": [
+        "REGINA DE AMARAL"
+    ],
+    "funcao2": [
+        "CUIDADORA DE IDOSOS- 07/2015-01/2016"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS O IDOSO QUE ELA CUIDAVA TAMBEM FALECEU."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CUIDAVA DOS IDOSOS, ERAM A MÃE E O PAI DO DONO DA CASA, TAMBÉM."
+    ],
+    "empresa3": [
+        "YOSHITO MATSUI"
+    ],
+    "funcao3": [
+        "CUIDADORA DE IDOSOS-09/2011-05/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "9"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONÁRIA;\r\n4 FILHOS (TODOS MAIORES DE 24 ANOS);\r\nNASCIDA NO PERU E MORA EM BELO HORIZONTE HÁ 09 ANOS;\r\nULTIMO SALÁRIO FOI DE 2800$;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "IDADE AVANÇADA"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

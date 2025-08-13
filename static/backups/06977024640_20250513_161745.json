@@ -1,0 +1,23 @@
+{
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "NAO COMPARECEU EN"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "17310"
+    ],
+    "nome_completo": [
+        "SIMONE PIRES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30660133"
+    ],
+    "endereco": [
+        "RUA DOMINGOS ALEXANDRE GATTI"
+    ],
+    "numero": [
+        "15"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "DIAMANTE (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99285-4894"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1976-02-27"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03033827675"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "J M P GOMES CONSERVADORA- TRABALHA EM CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao1": [
+        "FAXINEIRA> PORTEIRA- 12/2020- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS ESTÁ TENDO DIFICULDADES DE SE LOCOMOVER ATÉ O CONDOMINIO."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "CAMPEAO DA AVENIDA"
+    ],
+    "funcao2": [
+        "OP DE CAIXA- 04/2019-02/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA, NAO SOUBE O MOTIVO."
+    ],
+    "salario2": [
+        "R$ 1.080,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (28,13);\r\nMORA COM A IRMÃ E OS FILHOS;\r\nFUMA 10 CIGARROS POR DIA;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDESLOCAMENTO SERIA DE ONIBUS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FUMANTE (10 CIGARROS OU MAIS)."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

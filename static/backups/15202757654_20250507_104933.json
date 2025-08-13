@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "AMANDA DA SILVA RODRIGUES "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30335510"
+    ],
+    "endereco": [
+        "Beco R"
+    ],
+    "numero": [
+        "21"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Vila Barragem Santa Lúcia"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 9996-4959"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2001-12-28"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15202757654"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "KELLY PACHECO- CASA DE FAMÍLIA"
+    ],
+    "funcao1": [
+        "DOMÉSTICA-10/2023-12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS A ESCOLA DA FILHA ESTAVA DE FÉRIAS E NAO TINHA NINGUEM PARA FICAR COM ELA, AGORA ELA FICA NA CRECHE INTEGRAL."
+    ],
+    "salario1": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa1": [
+        "LAVAR, PASSAR, COZINHAR;\r\nOLHAR CRIANÇA."
+    ],
+    "empresa2": [
+        "MDV CMERCIO DE UTILIDADES"
+    ],
+    "funcao2": [
+        "VENDEDOR- 06/2023-09/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS FOI TRABALHAR NA CASA DA FAMILIA, ONDE A OPORTUNIDADE SERIA MELHOR."
+    ],
+    "salario2": [
+        "R$ 1.528,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "CONCEITO LM STUDIO- SALAO DE BELEZA"
+    ],
+    "funcao3": [
+        "ASG- 20/03/2023-06/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS FOI TRABALHAR NA MDV, SURGIU A OPORTUNIDADE MELHOR."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n2 FILHOS (5,08 MESES- FICA NO BERCÁRIO DE 07:30 AS 16:30H);\r\nMORA COM OS FILHOS E O COMPANHEIRO;\r\nDISPONIVEL PARA HORAS EXTRAS E DOBRAS;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATA TEM FILHA PEQUENA, ALEGA QUE NAO TEM NINGUEM PARA AJUDAR, E PRE"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6500"
+    ],
+    "nome_completo": [
+        "KATIA KAROLAINE PEREIRA DE JESUS OLIVEIRA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31845200"
+    ],
+    "endereco": [
+        "61"
+    ],
+    "numero": [
+        "Rua Nove"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "NOVO AARÃO REIS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98968-6610"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "VESPASIANO"
+    ],
+    "data_nasc": [
+        "1999-11-04"
+    ],
+    "idade": [
+        "25"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70199114633"
+    ],
+    "cursos_realizados": [
+        "CURSO SEGURANÇA\r\nPORTARIA - PRIMER\r\nGRANDES EVENTOS\r\nINFO: DIGITAÇÃO"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADO EPA"
+    ],
+    "funcao1": [
+        "FISICAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "SAIU DEVIDO AO HORARIO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ACOMPANHAVA SANGRINHA\r\nRONDAS\r\nVERIFICAVA BOLSA"
+    ],
+    "empresa2": [
+        "AMPLA"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "NÃO ERA PAGO PASSAGEM INTEREGRAU - PEDIU DEMISSÃO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA ESCOLAR\r\nGALPÃO\r\nE DA AREA ADMINISTRATIVA"
+    ],
+    "empresa3": [
+        "VGX"
+    ],
+    "funcao3": [
+        "TELEMARKETING"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO POR QUE ALEGA QUE TELEMARKETING É PESADO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "CASADA NO CIVIL (ATUALMENTE TRABALHANDO), TEM FILHOS (4 ANOS) TEM REDE DE APOIO.\r\nPONTO POSITIVO: DETERMINADA\r\nPONTO NEGATIVO: ESTRESSADA\r\nHOBBY: LER - DIARIO DE ANNE FRANK"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "DESIS"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

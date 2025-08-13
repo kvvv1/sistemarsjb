@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17610"
+    ],
+    "nome_completo": [
+        "STEFANE PEREIRA DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30510705"
+    ],
+    "endereco": [
+        "RUA BECO BELA VISTA"
+    ],
+    "numero": [
+        "131"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "CABANA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99291-0938"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "2000-08-01"
+    ],
+    "idade": [
+        "24"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70384937608"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- SANERSERVIS ADMINISTRAÇÃO DE SERVIÇOS LTDA 22/10/2024-22/03/2025"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, NÃO QUERIA FICAR NA EMPRESA E COMEÇOU A DAR MUITO ATESTADO"
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA NO HORARIO DE SEGUNDA A SABADO DE 08:00 AS 16:00 \r\nTRABALHAVA COBRINDO FALTAS E ATESTADOS- NÃO TINHA SETOR FIXO. \r\nALEGA QUE A EMPRESA NÃO CUMPRIA HORARIO E PASSAVA DO HORARIO"
+    ],
+    "empresa2": [
+        "MULTI PRO BRASIL CONSERVAÇÃO E LIMPEZA LTDA 09/08/2024- 21/10/2024"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO,"
+    ],
+    "salario2": [
+        "R$ 1.541,36"
+    ],
+    "atividades_empresa2": [
+        "TRABALHAVA 12X36 ACHOU PUXADO PORQUE NUNCA TINHA TRABALHADO ASSIM \r\nCONDOMINIO RESIDENCIAL"
+    ],
+    "empresa3": [
+        "ANA LUCIA ANGELIM CAMPOS ( CASA DE FAMILIA) 08/01/2024 -16/05/2024"
+    ],
+    "funcao3": [
+        "EMPREGADA DOMESTICA"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "NÃO LEMBRA O MOTIVO QUE SAIU"
+    ],
+    "salario3": [
+        "R$ 1.421,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DO GOOGLE \r\nDESEMPREGADA- 1 MES \r\nVEIO PARA O CARGO DE SERVIÇOS GERAIS \r\nACOSTUMADAS COM CONDOMINIOS GRANDES \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "APRESENTOU PERFIL DEBOCHADO E AUTORITARIO DURANTE A ENTREVISTA, MOSTRA SER UMA FUNCIONÁRIA PROBLEMÁTICA, NO ULTIMO EMPREGO APRESENTOU VARIOS ATESTADOS PORQUE NÃO QUERIA FICAR MAIS NA EMPRESA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

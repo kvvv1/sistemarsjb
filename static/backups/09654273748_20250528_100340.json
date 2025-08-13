@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17357"
+    ],
+    "nome_completo": [
+        "LUCIANO DOS ANJOS COSTA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30850030"
+    ],
+    "endereco": [
+        "RUA HILDEBRANDO CLARK"
+    ],
+    "numero": [
+        "85"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "DOM BOSCO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98255-5258"
+    ],
+    "email": [
+        "lucyussojna@gmail.com"
+    ],
+    "estado_nasc": [
+        "ES"
+    ],
+    "cidade_nasc": [
+        "VILA VELHA"
+    ],
+    "data_nasc": [
+        "1982-04-30"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "6"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09654273748"
+    ],
+    "cursos_realizados": [
+        "CURSO DE INFORMATICA: WORD E EXCEL"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MINAS TENIS CLUB"
+    ],
+    "funcao1": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "9"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DISPENSADO - REDUÇÃO DAS PORTARIA, BEM COMO, IMPLANTANDO PORTARIA ELETRÔNICA."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO, \r\nCADASTRAMENTO DE TERCEIRIZADOS\r\nENCAMINHAR TERCEIRIZADO PARA O SETOR."
+    ],
+    "empresa2": [
+        "METRO ENGENHARIA"
+    ],
+    "funcao2": [
+        "ARAMADO"
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "A OBRA FOI PARALISADA"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "FAZIA ARMAÇÃO DE FERRO PARA A OBRA"
+    ],
+    "empresa3": [
+        "CONSTRUTORA G MAIS"
+    ],
+    "funcao3": [
+        "ARMADOR"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "TERMINO DE OBRA"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA E TEM FILHOS ( 12, 15, 16, 17, 22 E 23)\r\nPONTO POSITIVO: PRO ATIVO\r\nPONTO NEGATIVO:  FALA SEM PENSAR."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

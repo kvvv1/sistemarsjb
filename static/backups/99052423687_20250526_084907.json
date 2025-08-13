@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "PAULO FRANCISCO GOMES"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "30230620"
+    ],
+    "endereco": [
+        "Rua Pedra Verde"
+    ],
+    "numero": [
+        "25"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99204-5448"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Teófilo Otoni"
+    ],
+    "data_nasc": [
+        "1974-12-10"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "99052423687"
+    ],
+    "cursos_realizados": [
+        "VIGILANTE- A,B,C SEM RECICLAGEM\r\nINFORMATICA BASICA\r\nBRIGADISTA "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "BICOS DE PINBTURA- E.P.O "
+    ],
+    "empresa1": [
+        ""
+    ],
+    "funcao1": [
+        ""
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "DESEMPREGADO- 6 MESES\r\n1° VEZ QUE PARTICIPA DE PROCESSO SELETIVO NA JB \r\n1 FILHA 15 ANOS, MORA EM CASA PROPRIA- SOZINHO "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

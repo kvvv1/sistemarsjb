@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17394"
+    ],
+    "nome_completo": [
+        "JOSE FRANCISCO DOS SANTOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32423255"
+    ],
+    "endereco": [
+        "RUA BAUXITA"
+    ],
+    "numero": [
+        "15"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SOL NASCENTE (PARQUE DURVAL DE BARROS)"
+    ],
+    "cidade": [
+        "IBIRITÉ"
+    ],
+    "telefone": [
+        "(31) 99939-4402"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "JOÃO MONLEVADE"
+    ],
+    "data_nasc": [
+        "1964-02-16"
+    ],
+    "idade": [
+        "61"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "66678609620"
+    ],
+    "cursos_realizados": [
+        "INFO:  NÃO TEM CONHECIMENTO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "JB CONSERVADORA"
+    ],
+    "funcao1": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PERDEU O SETOR."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "EX-FUNCIONARIO - 2011 - TENENTE - FEZ ACORDO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM CONHECIMENTO EM INFORMATICA E IDADE AVANÇADA"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

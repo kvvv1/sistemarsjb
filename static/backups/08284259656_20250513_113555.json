@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "FELIPE OLIVEIRA ROCHA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31742308"
+    ],
+    "endereco": [
+        "Avenida Lucas de Oliveira"
+    ],
+    "numero": [
+        "536"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Jardim Guanabara"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98262-0314"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1989-01-02"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08284259656"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONDOMINIO KUBITSCHEK"
+    ],
+    "funcao1": [
+        "ASG- 12/02/2025-25/02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        "13"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, SEGUNDO ELE A VAGA ERA APENAS PARA COBRIR FERIAS."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "SANTA CASA- CONFERIR NA CTPS DIGITAL- PEDIR NO WPP"
+    ],
+    "funcao2": [
+        "ASG- 12/2023-01/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FEZ UM ACORDO PARA SER DESLIGADO POIS QUERIAM MUDAR A ESCALA DE TRABALHO DELE."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "INSTITUTO MATERNO"
+    ],
+    "funcao3": [
+        "ASG- 09/2022-12/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS A VAGA ERA MUITO DISTANTE DA CASA DELE, NAO SE ADAPTOU COM O DESLOCAMENTO."
+    ],
+    "salario3": [
+        "R$ 1.270,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nPEDIR CTPS DIGITAL NO WHATSAPP;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO CONFUSO- NA SUA CTPS FISICA FICOU NO MAXIMO 3/4 MESES NAS EXPE"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

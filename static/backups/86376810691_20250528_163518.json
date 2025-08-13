@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "6990"
+    ],
+    "nome_completo": [
+        "PAULO SOUZA DE AQUINO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32186210"
+    ],
+    "endereco": [
+        "275"
+    ],
+    "numero": [
+        "MARIA SOARES CHAVES"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "XANGRILÁ"
+    ],
+    "cidade": [
+        "CONTAGEM "
+    ],
+    "telefone": [
+        "(31) 98247-2514"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "SP"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1973-04-12"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "86376810691"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PRISMA SOLUÇÕES "
+    ],
+    "funcao1": [
+        "PORTARIA / 11/2024-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE FOI DISPENSADO POR FALTA DE SETOR "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "SETOR: APOIO / 12X36 - DIURNO / CONTROLE DE ENTRADA E SAIDA, CADASTRAR PESSOAS NO SISTEMA, RECEBIMENTO DE ENCOMENDA. "
+    ],
+    "empresa2": [
+        "ATUAL VIDROS "
+    ],
+    "funcao2": [
+        "AJUDANTE DE INSTALAÇÃO / 07/2023-10/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO PORQUE QUERIA VOLTAR PARA A AREA DE PORTARIA. "
+    ],
+    "salario2": [
+        "R$ 1.490,30"
+    ],
+    "atividades_empresa2": [
+        "MONTAGEM DE VIDRO DE MAQUINAS PESADAS, AJUDAVA NA INSTAÇÃO / LOCAL: REGIÃO CONTAGEM / ESCALA: SEGUNDA A SEXTA. "
+    ],
+    "empresa3": [
+        "GOL SEGURANÇA "
+    ],
+    "funcao3": [
+        "VIGILANTE / 07/2013-05/2017"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS ESTAVA TIRANDO CARTEIRA."
+    ],
+    "salario3": [
+        "R$ 1.177,76"
+    ],
+    "atividades_empresa3": [
+        "SETOR: SHOPPING PARTAGE (BETIM), MAGNESITA, OBRA (ARAUJO) / RONDAS, CONTROLE DE ENTRADA E SAIDA, CADASTRAR PESSOAS NO SISTEMA, OLHAR BOLSAS. "
+    ],
+    "observacoes": [
+        " \r\n/FILHOS: MAIOR DE IDADE \r\n/MORA SOZINHO - ALUGUEL \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK\r\n/JÁ FOI FUNCIONÁRIO NA JB? EX FUNCIONÁRIO. (VERIFICAR NO MIX)\r\n\r\n/TEM VEÍCULO PRÓPRIO? CARRO \r\n/INFORMATICA BASICA: SISTEMAS DE PORTARIA, DIGITAÇÃO MAIS LENTA.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Warlley Martins"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "AGENDADO PARA GESTOR 01/04, NAO COMPARECEU"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

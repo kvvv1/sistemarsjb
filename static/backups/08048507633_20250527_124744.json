@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17642"
+    ],
+    "nome_completo": [
+        "BRUNO NASCIMENTO CUNHA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31744390"
+    ],
+    "endereco": [
+        "RUA DOIS"
+    ],
+    "numero": [
+        "82"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "XODÓ MARIZE"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97507-7702"
+    ],
+    "email": [
+        "brunofunkstyle@hotmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1989-04-05"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08048507633"
+    ],
+    "cursos_realizados": [
+        "CURSANDO EDUCAÇÃO FISICA\r\nINFO: INTERMEDIÁRIO - EXCEL, WORD, \r\nDIGITAÇÃO\r\nHIDRÁULICA: FORMADO PELO SENAI\r\nELÉTRICA: FORMADO PELO SENAI \r\nALEGA QUE TEM TODO O CONHECIMENTO MAS NÃO SOUBE DIZER AS COISA QUE FAZ."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ELLEVEN"
+    ],
+    "funcao1": [
+        "GARÇOM"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTA BUSCANDO OUTRAS OPORTUNIDADE, QUER VAGA DE COORDENAÇÃO OU LIDERANÇA"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "SERVE CAFÉ PARA PROCURADOR"
+    ],
+    "empresa2": [
+        "EMIVE"
+    ],
+    "funcao2": [
+        "TECNICO DE ELETRONICA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PARA CUIDAR DO PAI"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "MANUTENÇÃO DE CFTV"
+    ],
+    "empresa3": [
+        "GSL"
+    ],
+    "funcao3": [
+        "AUX DE PRODUÇÃO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO PARA ESTUDAR"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A COMPANHEIRA E TEM UMA FILHA 9(10 ANOS)"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

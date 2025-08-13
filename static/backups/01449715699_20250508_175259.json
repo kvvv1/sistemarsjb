@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "ISAC MARIANO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33943-400"
+    ],
+    "endereco": [
+        "42"
+    ],
+    "numero": [
+        "Rua Monte Azul"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "SÃO JOÃO DE DEUS (JUSTINÓPOLIS)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98895-6253"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1983-09-26"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01449715699"
+    ],
+    "cursos_realizados": [
+        "HIDRÁULICO: TODO O SERVIÇOS\r\nELÉTRICA: PEQUENOS REPAROS\r\nPINTURA: GERAL "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CLAUDIO PINTURA"
+    ],
+    "funcao1": [
+        "PINTOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "TERMINO DE OBRA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "MASSAVA PAREDE\r\nPINTAVA\r\nLIXAVA "
+    ],
+    "empresa2": [
+        "PRESTARE"
+    ],
+    "funcao2": [
+        "PINTOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "TERMINO DE OBRO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "MASSAVA PAREDE\r\nPINTAVA\r\nLIXAVA "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA E FILHO ( 08 ANOS)\r\nNÃO TEM PROBLEMA EM TRABALHAR NO VILA DA SERRA\r\nSE CONSIDERA APTO PARA EXERCER A FUNÇÃO. \r\nPONTO POSITIVO: DETERMINAÇÃO\r\nPONTO NEGATIVO: ANSIOSO.\r\nHOBBY: PASSEAR COM O FILHO. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

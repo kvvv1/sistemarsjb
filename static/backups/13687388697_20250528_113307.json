@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17421"
+    ],
+    "nome_completo": [
+        "ARIANE PRISCILA PEREIRA SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30451416"
+    ],
+    "endereco": [
+        "RUA HELIOTÉRIO"
+    ],
+    "numero": [
+        "42"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "SANTA SOFIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98804-7685"
+    ],
+    "email": [
+        "priscilaarianesantos@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1997-04-01"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13687388697"
+    ],
+    "cursos_realizados": [
+        "CIENCIAS MORTUÁRIAS"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SAN RITS"
+    ],
+    "funcao1": [
+        "CAMAREIRA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR DEVIDO A TRABALHAR NOTURNO."
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ARRUMAÇAÕ DAS CAMAS\r\nCOBRE RECEPÇÃO,\r\nCAIXA\r\nCOPA\r\nCOZINHA"
+    ],
+    "empresa2": [
+        "SÃO VICENTE DE PAULA"
+    ],
+    "funcao2": [
+        "CUIDADORA TERAPEUTICA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU DEVIDO SUA SAÚDE MENTAL."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "ACOMPANHAVA EM CONSULTA\r\nMINISTRAVA REMÉDIOS\r\nCUIDAVA DA CASA"
+    ],
+    "empresa3": [
+        "COPIADORA COPIAR"
+    ],
+    "funcao3": [
+        "ATENDENTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU DEVIDO A PANDEMIA"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "ATENDIA BALCÃO\r\nFINALIZAÇÃO DE ARTE\r\nIMPRESSÃO DE ARQUIVOS\r\nEDIÇÃO DE CONVITES"
+    ],
+    "observacoes": [
+        "MORA COM UMA COMPANHEIRO E TEM DUAS FILHAS ( 3 E 13 ANOS ) - TEM REDE DE APOIO\r\nPONTO POSITIVO: SIMPÁTICA\r\nPONTO NEGATIVO: QUE QUE TUDO ACONTEÇA DE MANEIRA PERFEITA. \r\nCIENTE DOS SALÁRIOS E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

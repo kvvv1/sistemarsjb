@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARCIO RICARDO DE OLIVEIRA CARVALHO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30250020"
+    ],
+    "endereco": [
+        "Rua Dinâmico"
+    ],
+    "numero": [
+        "17"
+    ],
+    "complemento": [
+        "Prorpio"
+    ],
+    "bairro": [
+        "Santana do Cafezal"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98291-0299"
+    ],
+    "email": [
+        "marcioricardodeoliveiracarvalh@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1978-02-17"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04203673658"
+    ],
+    "cursos_realizados": [
+        "Curso de portaria JB\r\nInfo: registro de pessoal. - a"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "cond forenca"
+    ],
+    "funcao1": [
+        "portaria"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Pediu demissão - por que foi contratado uma ex namorada e a atual esposa ficou com ciume e pediu para que ele saisse"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "Jb conservadora"
+    ],
+    "funcao2": [
+        "portaria"
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "saiu devido a pandemia"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "edificio city way"
+    ],
+    "funcao3": [
+        "porteiro"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Pediu demissão por que estava passando por processo de divorcio e ficou desanimado de trabalhar "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "ex- colaborador 2018 a 2021 - saiu devido a pandemia.\r\nmora com a esposa e tem 2 filhos ( 25 e 22 anos)\r\npor que quer retornar a jb: por ser uma empresa legal e pelo salario não atrasar.\r\nnão tem problema em pegar dois onibus\r\nponto positivo: pontual\r\nponto negativo: não gosta de ficar perto de quem naõ gosta dele. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

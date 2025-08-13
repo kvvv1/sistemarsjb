@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19268"
+    ],
+    "nome_completo": [
+        "CHARLES DE OLIVEIRA LIMA BATISTA QUIRINO"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "30230550"
+    ],
+    "endereco": [
+        "Beco José Perpétuo"
+    ],
+    "numero": [
+        "73"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99239-4879"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1986-04-19"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Obesidade"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07128013679"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MDG MARCOS EMPREITEIRA- REFORMA NO MINEIRAO"
+    ],
+    "funcao1": [
+        "SERVENTE- 03/2011-07/2012"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A OBRA ACABOU."
+    ],
+    "salario1": [
+        "R$ 700,00"
+    ],
+    "atividades_empresa1": [
+        "OBRA DE TUBULACAO NO MINEIRAO"
+    ],
+    "empresa2": [
+        "ORGANIZACOES SOUTTO MAYOR"
+    ],
+    "funcao2": [
+        "AUX DE ALMOXARIFADO-03/2010-02/2011"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A TERMINO DE OBRA."
+    ],
+    "salario2": [
+        "R$ 541,40"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "CAMARGO CORREA"
+    ],
+    "funcao3": [
+        "SERVENTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; FEZ ENTREVISTA NA JB HÁ ALGUNS ANOS;\r\n3 FILHOS (12,10,8);\r\nVEIO INDICADO, CONVERSOU COM A XENIA NO WHATSAPP;\r\nMORA EM CIMA DA CASA DOS SEUS PAIS, CONSTRUIU UMA CASA NO MESMO LOTE, MORA COM SEUS FILHOS;\r\nCIENTE DO SALARIO E BENEFICIOS;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

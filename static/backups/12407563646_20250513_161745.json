@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "STEPHANY RAYANE DE ALMEIDA MARTINS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32424530"
+    ],
+    "endereco": [
+        "Rua Olavo Bilac"
+    ],
+    "numero": [
+        "40"
+    ],
+    "complemento": [
+        "Prorpio"
+    ],
+    "bairro": [
+        "Professor Washington Pires (Parque Durval de Barros)"
+    ],
+    "cidade": [
+        "Ibirité"
+    ],
+    "telefone": [
+        "(31) 98490-6355"
+    ],
+    "email": [
+        "stephanyrayane3@outlock.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1994-04-18"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12407563646"
+    ],
+    "cursos_realizados": [
+        "Curso de radiologia\r\ninfo: avançado. "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "facil saude (impacto)"
+    ],
+    "funcao1": [
+        "aux de supervisão (call center)"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "quer sair da area de telecomunicações"
+    ],
+    "salario1": [
+        "R$ 1.890,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "Supermercados bh"
+    ],
+    "funcao2": [
+        "operadora de caixa"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "pediu pra sair para cuidar do filho"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "registrava compras"
+    ],
+    "empresa3": [
+        "JGF"
+    ],
+    "funcao3": [
+        "atendente"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "foi desligada"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "vendia empréstimo consignado "
+    ],
+    "observacoes": [
+        "mora com o companheiro e tem dois filhos ( 10 e 5 anos) - tem rede de apoio. \r\nponto positivo: boa comunicação\r\nponto negativo: ansiosa. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        "Não compareceu a entrevista por que"
+    ]
+}

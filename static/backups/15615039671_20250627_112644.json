@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "ANGELICA KELE SOARES RIBEIRO "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34580570"
+    ],
+    "endereco": [
+        "Rua Uberlândia"
+    ],
+    "numero": [
+        "178"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "São José"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 99556-2146"
+    ],
+    "email": [
+        "soaresribeiroangelicakelly@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Janaúba"
+    ],
+    "data_nasc": [
+        "1997-03-11"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15615039671"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "faz bico de faxina."
+    ],
+    "empresa1": [
+        "mercado dos pasteis"
+    ],
+    "funcao1": [
+        "ax de prd"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "pediu demissão por que não estava dando certo."
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "lucas tadeu"
+    ],
+    "funcao2": [
+        "domestica"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        "16"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "alm"
+    ],
+    "funcao3": [
+        "camareira"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "mora com um companheiro e não tem filhos. "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

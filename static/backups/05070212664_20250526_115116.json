@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6983"
+    ],
+    "nome_completo": [
+        "FLAVIANO DA SILVA GREGORIO "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "3000250"
+    ],
+    "endereco": [
+        "56"
+    ],
+    "numero": [
+        "SERENATA"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "SERRA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99337-0664"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1983-02-01"
+    ],
+    "idade": [
+        "42"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        ""
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05070212664"
+    ],
+    "cursos_realizados": [
+        "CURSO DE GARÇOM\r\nINFO: NÃO SABE MEXER NO COMPUTADOR"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ZOOLOGICO"
+    ],
+    "funcao1": [
+        "CAPINEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI MANDADO EMBORA DEVIDO A FALTA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "TERRAÇO"
+    ],
+    "funcao2": [
+        "SERVENTE DE OBRA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI MANDADO EMBORA POR QUE NÃO GOSTAVA DE FAZER HORA EXTRA E RECLAMAVA DE NÃO TER HORARIO DE ALMOÇO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A MÃE, NÃO TEM FILHO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM CONHECIMENTO EM INFORMATICA E SEM ESTABILIDADE. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

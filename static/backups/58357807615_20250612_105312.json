@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "RAFAEL RIBEIRO DE AZEVEDO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31170620"
+    ],
+    "endereco": [
+        "Rua Edson"
+    ],
+    "numero": [
+        "600"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "União"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98968-3750"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "GO"
+    ],
+    "cidade_nasc": [
+        "Goiânia"
+    ],
+    "data_nasc": [
+        "1967-03-09"
+    ],
+    "idade": [
+        "58"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "5"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "INALAPRIL PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "58357807615"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARTEBRILHO- TRABALHOU NO HOSPITAL CERZAN"
+    ],
+    "funcao1": [
+        "PORTEIRO- 01/02/2022-30/03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA SER INCLUIDO NOS DESLIGAMENTOS POIS A EMPRESA PERDEU LICITACAO"
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "ENTRADA DE PACIENTES;\r\nRONDAS;\r\nENTRADA DE PRESTADORES DE SERVICOS."
+    ],
+    "empresa2": [
+        "CONSERVO- HOSPITAL CERZAN"
+    ],
+    "funcao2": [
+        "PORTEIRO- 14/01/2020-20/07/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITACAO, CONTRATADO PELA ARTEBRILHO QUE ENTROU."
+    ],
+    "salario2": [
+        "R$ 1.750,98"
+    ],
+    "atividades_empresa2": [
+        "ENTRADA DE PACIENTES;\r\nRONDAS;\r\nENTRADA DE PRESTADORES DE SERVICOS."
+    ],
+    "empresa3": [
+        "VERZANI & SANDRINI- TRABALHOU NA UMEI"
+    ],
+    "funcao3": [
+        "PORTEIRO-2014-2018"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PERCA DE LICITACAO, FOI DESLIGADO"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "ENTRADA E SAIDA DE PESSOAS E CRIANCAS NA ESCOLA."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nCASADO COM REGISTRO CIVIL;\r\n5 FILHOS (MAIORES DE 19 ANOS);\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nFUMA 3 CIGARROS POR DIA; TEM ODOR DE FUMANTE;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nPERFIL MAIS SIMPLES, MAS BOA ESTABILIDADE, COMUNICACAO OK,\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

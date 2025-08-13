@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17419"
+    ],
+    "nome_completo": [
+        "BRUNA CRISTINA FERNADES DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30672-726"
+    ],
+    "endereco": [
+        "RUA PASTORA MARIA ADRIANA"
+    ],
+    "numero": [
+        "311"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "INDEPENDÊNCIA (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98260-9511"
+    ],
+    "email": [
+        "cristinabruna993@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1994-04-17"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12419856694"
+    ],
+    "cursos_realizados": [
+        "NÃO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RJ"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO PARA CUIDAR DA FILHA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "LUMIERE"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PERDEU O SETOR"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "ENCERADEIRA \r\nJATEADORA\r\nHALL\r\nESCADA\r\nGARAGEM"
+    ],
+    "empresa3": [
+        "MARIA GOMES"
+    ],
+    "funcao3": [
+        "DOMESTICA"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "POR QUE A MÃE ADOECEU"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM 3 FILHOS ( 14, 13 E 9 ANOS) - TEM REDE DE APOIO. \r\nFUMA 3 CIGARRO POR DIAS\r\nQUER PEGAR ATE 2 ONIBUS\r\nPONTO POSITIVO: PONTUAL\r\nPONTO NEGATIVO:"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

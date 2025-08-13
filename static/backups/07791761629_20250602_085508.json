@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18809"
+    ],
+    "nome_completo": [
+        "ELIANE SANTOS MOTTA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33882215"
+    ],
+    "endereco": [
+        "Rua Trinta e Sete"
+    ],
+    "numero": [
+        "92"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "São Luiz"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 97546-1820"
+    ],
+    "email": [
+        "elianamotaelianamota@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Teófilo Otoni"
+    ],
+    "data_nasc": [
+        "1984-02-07"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07791761629"
+    ],
+    "cursos_realizados": [
+        "Curso de padeira"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Terminais BH"
+    ],
+    "funcao1": [
+        "OP de caixa"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Pediu demissão por ser 6x1 e por não ter um horario fixo"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Operava caixa, venda de bilhete.\r\nda orientações e cobrança"
+    ],
+    "empresa2": [
+        "DMA"
+    ],
+    "funcao2": [
+        "Op de caixa"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Pediu demissão devido a mudança de horario e por não ter sido transferida pra proximo de casa"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "registrava a compra\r\ncobrava\r\n"
+    ],
+    "empresa3": [
+        "bambui indústria "
+    ],
+    "funcao3": [
+        "Aux de Padeiro"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Pediu demissão para entrar no DMA - muita exigência. "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "confecção de pao de sal\r\nprodução de contentaria "
+    ],
+    "observacoes": [
+        "Mora com uma filha de 12 anos e tem outra filha casada de 23 anos.\r\nNão tem"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

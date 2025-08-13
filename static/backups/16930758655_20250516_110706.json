@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18230"
+    ],
+    "nome_completo": [
+        "MIKE DE OLIVEIRA PEREIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34600130"
+    ],
+    "endereco": [
+        "Rua Carmo da Mata"
+    ],
+    "numero": [
+        "328"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 997216-4262"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2003-04-04"
+    ],
+    "idade": [
+        "22"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "16930758655"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PIZZA HOT- SHOPPING BOULEVARD "
+    ],
+    "funcao1": [
+        "ATENDENTE "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTA QUERENDO SAIR PARA MUDAR DE AREA, ESTA CANSATIVO "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "10:00 AS 22:00"
+    ],
+    "empresa2": [
+        "MIXER FOOD LANCHES ( SHOPPING VILARINHO) "
+    ],
+    "funcao2": [
+        "ATENDENTE "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSSÃO, QUESTÃO SALARIAL, FICAVA MAIS LONGE "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DE GRUPO DE EMPREGOS\r\nEMPREGADO ATUALMENTE-\r\nVEM DA AREA DE LANCHONETE QUERENDO SAIR DA AREA \r\nFUMANTE- 2 CIGARROS \r\nNÃO SABE DESCREVER COMO FUNCIONA CONTROLE DE ACESSO, "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO LESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19022"
+    ],
+    "nome_completo": [
+        "ROSIMEIRE MARTINS DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31930055"
+    ],
+    "endereco": [
+        "Rua Delegado Paulo Olegário"
+    ],
+    "numero": [
+        "125"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Ipê"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99325-5719"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Sabará"
+    ],
+    "data_nasc": [
+        "1972-11-18"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "95504516668"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DELTA- TRABALHOU NO BOULEVARD"
+    ],
+    "funcao1": [
+        "ASG-02/2025-06/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "A EMPRESA PERDEU LICITACAO ENTAO ELA FOI DESLIGADA."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "HORARIO DE 09H AS 19H;\r\nLIMPEZA DE ESCRITÓRIO;\r\nLIMPEZA DE BANHEIROS;\r\nLIMPEZA DE MESAS;\r\nFAZIA CAFÉ."
+    ],
+    "empresa2": [
+        "IPIRANGA- TRABALHOU NA CAMARA MUNICIPAL"
+    ],
+    "funcao2": [
+        "ASG- 10/2023-03/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "A EMPRESA PERDEU LICITACAO ENTAO ELA FOI DESLIGADA."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "BATIA MAQUINA MANUAL- ENCERADEIRA;\r\nLIMPEZA DE PISOS, CHÃO, MESAS."
+    ],
+    "empresa3": [
+        "EDIFICO VITOR HUGO"
+    ],
+    "funcao3": [
+        "FAXINEIRA- 22/08/2017-09/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "6"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA COM TODOS SEUS DIREITOS, POIS FEZ UM ACORDO DEVIDO A PROBLEMAS PESSOAIS DELA DE FAMILIA."
+    ],
+    "salario3": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa3": [
+        "LAVAR PISO;\r\nLIMPAR ELEVADORES;\r\nLAVAR O HALL;\r\nLIMPAR VIDROS;\r\nCUIDAR DAS PLANTAS."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\n2 FILHOS (13,15);\r\nVEIO POR INDICACAO DE WENDEL, JA ENTREVISTADA POR ELE E APROVADA;\r\nMORA SOMENTE ELA E OS FILHOS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA HORA EXTRA;\r\nNAO TEM RESTRICAO NENHUMA COM LIMPEZA;\r\nDISPONIVEL PARA APRENDER A BATER MAQUINA ALFAMAT;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

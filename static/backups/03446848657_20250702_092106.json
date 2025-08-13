@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19476"
+    ],
+    "nome_completo": [
+        "ROBERTO ADRIANO RODRIGUES "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30880560"
+    ],
+    "endereco": [
+        "Rua Timbó"
+    ],
+    "numero": [
+        "165"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "Pindorama"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98565-8286"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1976-12-16"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03446848657"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONDOMINIO CASA ROSADA"
+    ],
+    "funcao1": [
+        "PORTEIRO- 01/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR, POIS HOJE BUSCA VAGA NOTURNA E ELE É DIURNO."
+    ],
+    "salario1": [
+        "R$ 2.090,00"
+    ],
+    "atividades_empresa1": [
+        "RECEBE ENCOMENDAS;\r\nREGISTRO DE ENTRADA E SAIDA DE PESSOAS E PRESTADORES DE SERVICO;\r\nPROTOCOLA ENCOMENDAS."
+    ],
+    "empresa2": [
+        "APOLO SERVICE- EMPRESA DE TRANSPORTE"
+    ],
+    "funcao2": [
+        "ALMOXARIFE- 12/2020-09/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A EMPRESA FECHOU, POIS FALIU."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "COMPRA DE PEÇAS, MATERIAS DE LIMPEZA."
+    ],
+    "empresa3": [
+        "SARITUR"
+    ],
+    "funcao3": [
+        "ALMOXARIFE- 2006-2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "14"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A REDUCAO DO QUADRO DE FUNCIONARIOS."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VEIO POR RECOMENDACAO DE UM COLEGA DE TRABALHO; NAO É EX FUNCIONARIO;\r\n2 FILHOS (21>);\r\nTEM INTERESSE PARA PORTARIA OU VIGIA NOTURNO- FOI OFERTADA VAGA DE VIGIA- HISTORY;\r\nCIENTE DO SALARIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCANDIDATO TEM BOA COMUNICACAO \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

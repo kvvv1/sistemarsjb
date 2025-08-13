@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "12475"
+    ],
+    "nome_completo": [
+        "CRISTIANE PEREIRA CAJAIBA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33145490"
+    ],
+    "endereco": [
+        "25"
+    ],
+    "numero": [
+        "Rua Tabelião Antônio Roberto de Almeida"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "MARIA ANTONIETA MELLO AZEVEDO (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98355-8567"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1976-03-08"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "TIREOIDE "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03333731622"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SANTA CASA "
+    ],
+    "funcao1": [
+        "ASG / 12/2020-03/2021"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE O FILHO ESTAVA FAZENDO ACOMPANHAMENTO PELO SUS CONTUDO FOI DISPENSADA POR ATESTADOS DE ACOMPANHANTE. "
+    ],
+    "salario1": [
+        "R$ 1.154,09"
+    ],
+    "atividades_empresa1": [
+        "ESCALA: 12X36 - DIURNO / LIMPEZA DOS BANHEIROS, VIDROS, PAREDES, CHÃOS, VARRER, PASSAR PANO. "
+    ],
+    "empresa2": [
+        "JR HIGIENIZAÇÃO"
+    ],
+    "funcao2": [
+        "AGENTE DE LIMPEZA / 07/2018-02/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA PERDA DE SETOR. "
+    ],
+    "salario2": [
+        "R$ 1.124,50"
+    ],
+    "atividades_empresa2": [
+        "SETOR: UPA PRIMEIRO DE MAIO / ESCALA: SEGUNDA A SEXTA / RODAVA EM CONDOMINIOS, BANCOS, LOJAS / LIMPEZA DE BANHEIROS, CHÃOS, PAREDES, VIDROS, BATER MAQUINA."
+    ],
+    "empresa3": [
+        "CONSERVO SERVIÇOS GERAIS "
+    ],
+    "funcao3": [
+        "LIMPADOR DE VIDROS / 04/2013-02/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "10"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS FOI CUIDAR DO FILHO. HAVIA GANHADO NENEM. "
+    ],
+    "salario3": [
+        "R$ 984,52"
+    ],
+    "atividades_empresa3": [
+        "SETOR: UPA PRIMEIRO DE MAIO / ESCALA: 12X36 - NOTURNO / LIMPEZA DE BANHEIROS, CHÃOS, PAREDES, VIDROS, BATER MAQUINA."
+    ],
+    "observacoes": [
+        " \r\n/FILHOS 1 (10)\r\n/MORA COM NAMORADO E FILHO MAIS NOVO \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

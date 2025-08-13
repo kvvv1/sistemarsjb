@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17614"
+    ],
+    "nome_completo": [
+        "LUIZ GUSTAVO SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32183-456"
+    ],
+    "endereco": [
+        "RUA JASMIM"
+    ],
+    "numero": [
+        "5156"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "NOSSA SENHORA DA CONCEIÇÃO"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 98395-9543"
+    ],
+    "email": [
+        "luizgustavo362245@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "VESPASIANO"
+    ],
+    "data_nasc": [
+        "2003-04-01"
+    ],
+    "idade": [
+        "22"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15197300639"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADOS BH"
+    ],
+    "funcao1": [
+        "REPOSITOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO POR QUE MUDOU PARA CONTAGEM"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "ARCOS DOURADOS"
+    ],
+    "funcao2": [
+        "EMB EX CLIENTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO DEVIDO A DISTANCIA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "SUPERMERCADOS PARANAIBA"
+    ],
+    "funcao3": [
+        "AUX DE AÇOUGUE"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FOI DESLIGADO POR QUE O SUPERMERCADO NÃO ESTAVA VENDENDO BEM"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PONTO POSITIVO: OBJETIVA\r\nPONTO NEGATIVO: ANSIEDADE - ALEGA QUE ESTA ACOMPANHANDO COM O PSICÓLOGO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

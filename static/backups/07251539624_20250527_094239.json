@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "18683"
+    ],
+    "nome_completo": [
+        "ANA PAULA OLIVEIRA TERRA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "33141122"
+    ],
+    "endereco": [
+        "Beco Santíssima Trindade"
+    ],
+    "numero": [
+        "26"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Nova Esperança (São Benedito)"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 97203-7570"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1975-05-10"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA."
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07251539624"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AEC "
+    ],
+    "funcao1": [
+        "ASG- 06/2021- 05/05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA SER DEMITIDA POIS TRABALHAVA NOTURNO E QUERIA IR PARA O DIURNO E A EMPRESA NAO PODERIA MUDAR."
+    ],
+    "salario1": [
+        "R$ 1.518,00"
+    ],
+    "atividades_empresa1": [
+        "TRATAMENTO DE PISO;\r\nBATIA MAQUINA-ENCERADEIRA, LAVA E SECA E ASPIRADORA;\r\nLAVAVA BANHEIRO;\r\n"
+    ],
+    "empresa2": [
+        "OITAVA IGREJA"
+    ],
+    "funcao2": [
+        "ASG- 12/2015-02/08/2016"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A VARA ERA FERISTA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "TRATAMENTO DE PISO;\r\nBATIA MAQUINA;\r\nLAVAVA BANHEIRO;"
+    ],
+    "empresa3": [
+        "CONDOMINIO POP SHOPPING"
+    ],
+    "funcao3": [
+        "LIMPADOR DE VIDROS- 26/04/2010-"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA;\r\n3 FILHOS (29,26,14);\r\nNAO TEM RESTRICAO COM LIMPEZA PESADA;\r\nMORA COM O NAMORADO;"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

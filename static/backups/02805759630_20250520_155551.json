@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17962"
+    ],
+    "nome_completo": [
+        "CLEIDER BATISTA SILVA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31210580"
+    ],
+    "endereco": [
+        "Rua Pedro Lessa"
+    ],
+    "numero": [
+        "368"
+    ],
+    "complemento": [
+        "AP 403 "
+    ],
+    "bairro": [
+        "Santo André"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98663-1642"
+    ],
+    "email": [
+        "cleiderbatista1313@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1975-08-08"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02805759630"
+    ],
+    "cursos_realizados": [
+        "Info: basico - digitação - \r\neletrica basica\r\npintura\r\nhidráulica: instalação, reparo, torneira.\r\nelétrica: tomadas, interruptores, chaves, lâmpadas e reatores "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SPE saude"
+    ],
+    "funcao1": [
+        "of de manut predial"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "entrou para executar um serviços especifico , no termino foi desligado"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "retirar forro pvc e colocar forro"
+    ],
+    "empresa2": [
+        "prc serviços"
+    ],
+    "funcao2": [
+        "of de mnt predial"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "foi desligado  por falta de demanda "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "pequenos reparos"
+    ],
+    "empresa3": [
+        "MGS"
+    ],
+    "funcao3": [
+        "oficial de manutenção"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "alega que pediu pra ser desligado por que uma outra funcionaria queria envolvimento com ele que ele não queria, pediu para ser trocado mas não conseguiu"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "recebia ordem de serviços \r\nvaso entupido\r\nlâmpada queimada\r\npintava parede\r\n"
+    ],
+    "observacoes": [
+        "mora com a esposa e tem 3 filhos ( 29,27 e 13 anos)\r\nfuma 3 cigarros por dia. \r\nnão tem problema em pegar dois ônibus ate o setor. \r\nponto positivo: compromisso\r\nponto negativo: fumante. \r\ntem conhecimento em roçadeira. \r\nVAGA OFERTADA DIA 19/05- EPIC SAVASSI, NA FICHA ESTAVA ANOTADO A DISPONIBILIDADE PARA AS DUAS ESCALAS, PORÉM NÃO QUER 12X36, APENAS 44 HORAS SEMANAIS. \r\nDESISTIU EM PROCESSO DE ADMISSÃO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Mauro Raidan"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

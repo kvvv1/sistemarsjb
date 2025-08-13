@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6962"
+    ],
+    "nome_completo": [
+        "PABLO JUNIO ANDRADE DE OLIVEIRA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31573060"
+    ],
+    "endereco": [
+        "1004"
+    ],
+    "numero": [
+        "Rua Pederneiras"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "PIRATININGA (VENDA NOVA)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99568-0583"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1999-06-30"
+    ],
+    "idade": [
+        "25"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15332106670"
+    ],
+    "cursos_realizados": [
+        "CURSO DE PORTARIA  - PREVEM LIFE - 8HRS - \r\nSEGURANÇA\r\nE VIGIALNTE\r\nINFO: BASICO - SÓ SABE ACESSAR A INTERNET "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VILLAGE - UFMG - 2024"
+    ],
+    "funcao1": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO POR QUE FOI TRANSFERIDO PARA CONTAGEM E FICOU LONGE "
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "RONDAS\r\nMONITORAMENTO DE CAMERA\r\nACESSO LIBERADO VIA ASSINATURA DE LIVRO"
+    ],
+    "empresa2": [
+        "SUPERNOSSO"
+    ],
+    "funcao2": [
+        "FISCAL"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POR QUE FICOU LONGE, TRABALHAVA NO SION."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "SUPEMERCADOS BH"
+    ],
+    "funcao3": [
+        "REPOSITOR"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FOI DEMITIDO E ACHA QUE É POR QUE ERA INDICAÇÃO E COM ISSO O GERENTE FICAVA MUITO NO PE DELE E RECLAMAVA MUITO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA, NÃO TEM FILHOS. \r\nPONTO POSITIVO: PONTUALIDADE\r\nPONTO NEGATIVO: CORAGEM.\r\nHOBBY: JOGAR VIDEO GAME.\r\nNÃO TEM BOA COMUNICAÇÃO E POSTURA\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ONIBUS\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE, QUER TRABALHO EXTREMAMENTE PERTO DE CASA. NÃO APRESENTA BOA INFORMATICA. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

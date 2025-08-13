@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17327"
+    ],
+    "nome_completo": [
+        "LUIZ HENRIQUE DE AVELAR "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30285242"
+    ],
+    "endereco": [
+        "RUA GRANJA DE FREITAS"
+    ],
+    "numero": [
+        "128"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "GRANJA DE FREITAS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98476-1406"
+    ],
+    "email": [
+        "lumixstore2022@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1998-09-11"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14258962600"
+    ],
+    "cursos_realizados": [
+        "POSSUI CURSO DE VIGILANTE PATRIMONIAL, FAZ CURSOS DE INFORMÁTICA E TEM COMPUTADOR EM CASA."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "ATUALMENTE ESTÁ COMO AUXILIAR DE PADEIRO NA PARTE DA MANHÃ COMO EMPREGO INFORMAL."
+    ],
+    "empresa1": [
+        "ARAUJO"
+    ],
+    "funcao1": [
+        "FISCAL DE LOJA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA SAIR POR QUE ACHA QUE A EMPRESA NÃO É SEGURA PARA TRABALHAR."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "FISCALIZAÇÃO DE TODA A LOJA."
+    ],
+    "empresa2": [
+        "ENGECOM"
+    ],
+    "funcao2": [
+        "SERVENTE DE OBRA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FIM DO CONTRATO DE EXPERIÊNCIA, POUCA EXPERIÊNCIA NA ÁREA DE CONSTRUÇÃO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "VGX"
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "NÃO BATEU A META DE VENDAS E ACABOU DISPENSADO PELA EMPRESA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "POSSUI BAIXA ESTABILIDADE, TEM ENVIADO CURRÍCULOS MAS NÃO É CHAMADO.\r\n\r\nMORA COM ESPOSA E UMA ENTEADA."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

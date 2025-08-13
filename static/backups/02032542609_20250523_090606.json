@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "IAGO LOURENCO DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31870290"
+    ],
+    "endereco": [
+        "Rua dos Jacobinos"
+    ],
+    "numero": [
+        "296"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Ouro Minas"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98714-9421"
+    ],
+    "email": [
+        "hyagofcocntato@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2000-07-10"
+    ],
+    "idade": [
+        "24"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02032542609"
+    ],
+    "cursos_realizados": [
+        "curso de vigilante\r\ninfo: intermediário - word, internet, digitação.\r\n"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "bb minerals"
+    ],
+    "funcao1": [
+        "vendedor"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "Pediu demissão devido a carga de viagem"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "viajava pelo brasil vendendo os produtos da marca"
+    ],
+    "empresa2": [
+        "dsitribuidora de embalanges"
+    ],
+    "funcao2": [
+        "representante comercial"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "saiu devido a receber melhor proposta"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "fornecia embalagem e apresentava o produto para diversos estabelecimentos "
+    ],
+    "empresa3": [
+        "aec"
+    ],
+    "funcao3": [
+        "atendente"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "saiu por receber melhor proposta"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "ativo - fazia cobrança"
+    ],
+    "observacoes": [
+        "mora com os pais\r\nponto positivo: paciência\r\nponto negativo: ansiedade\r\ntem boa comunicação, boa postura\r\nbom perfil. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

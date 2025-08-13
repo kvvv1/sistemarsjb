@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7272"
+    ],
+    "nome_completo": [
+        " GLEICE KELLY VITORIA DOS SANTOS PALHARES "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30235300"
+    ],
+    "endereco": [
+        "669"
+    ],
+    "numero": [
+        " Rua Tebas"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "VERA CRUZ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99466-5626"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1997-10-18"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02086752644"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "DIARISTA  /  CUIDADORA DE IDOSOS (1 ANO E 6 MESES) "
+    ],
+    "empresa1": [
+        "ST SERVIÇOS - PADARIA "
+    ],
+    "funcao1": [
+        "OPERADORA DE CAIXA / 04/2024-11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE SOFREU UM ACIDENTE DE TRABALHO E FICOU 14 DIAS AFASTADA. QUANDO RETORNOU FOI DISPENSADA. "
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "OPERAVA O CAIXA. "
+    ],
+    "empresa2": [
+        "AL COELHO ARTIGOS ESPORTIVOS "
+    ],
+    "funcao2": [
+        "CAIXA / 11/2022-02/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FOI TEMPORÁRIO EM PERIODO DE FIM DE ANO. "
+    ],
+    "salario2": [
+        "R$ 1.378,72"
+    ],
+    "atividades_empresa2": [
+        "VENDEDORA. LOJA NO RAMO DE TENIS. "
+    ],
+    "empresa3": [
+        "ACR PEREIRA"
+    ],
+    "funcao3": [
+        "AUXILIAR DE COZINHA / 04/2020-09/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FOI DISPENSADA DEVIDO A EPOCA DA PANDEMIA "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "LAR DE IDOSOS - LAVAVA VASILHAS, LIMPEZA DA COZINHA. "
+    ],
+    "observacoes": [
+        "/FILHOS 1 (7) \r\n/MORA COM MÃE E FILHA \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

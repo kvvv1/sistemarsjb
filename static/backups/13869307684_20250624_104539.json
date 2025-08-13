@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19272"
+    ],
+    "nome_completo": [
+        "VICTOR HUGO GOMES ASSUNÇÃO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32113-518"
+    ],
+    "endereco": [
+        "Rua Dez"
+    ],
+    "numero": [
+        "185"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Arvoredo 2ª Seção"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 99595-0586"
+    ],
+    "email": [
+        "ksshido@hotmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1997-11-15"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13869307684"
+    ],
+    "cursos_realizados": [
+        "Cursando segurança no trabalho - EAD.\r\nInfo: basico - word, excel. "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "Esta no seguro desemprego 5/2 - esta disposto a abrir mão do seguro. "
+    ],
+    "empresa1": [
+        "tecidos e armarinhos"
+    ],
+    "funcao1": [
+        "aux de armz"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "foi desligado e não soube explicar o motivo"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "separava material de construção, "
+    ],
+    "empresa2": [
+        "nova casa"
+    ],
+    "funcao2": [
+        "aux op"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "pediu demissão por que teve um desacerto."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "conferia carga"
+    ],
+    "empresa3": [
+        "benassi minas"
+    ],
+    "funcao3": [
+        "conferente"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "13"
+    ],
+    "motivo_saida3": [
+        "quis mudar pelo salario"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        ""
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

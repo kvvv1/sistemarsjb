@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6393"
+    ],
+    "nome_completo": [
+        "ROSELI MARCIA DE ALMEIDA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31370583"
+    ],
+    "endereco": [
+        "128"
+    ],
+    "numero": [
+        "Rua Santa Rita de Cássia"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "TREVO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97174-4766"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1979-07-15"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06566427694"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PORTUGAL DRIVE-IN"
+    ],
+    "funcao1": [
+        "SERVIÇOS GERAIS -12/2020-02/2021"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE TEVE QUE FAZER UMA CIRURGIA NO OLHO E COM ISSO FOI DISPENSADA "
+    ],
+    "salario1": [
+        "R$ 1.201,66"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DOS BANHEIROS, AREAS EXTERNAS E INTERNAS. / ESCALA: 6X1/"
+    ],
+    "empresa2": [
+        "CHEN YAONIAN "
+    ],
+    "funcao2": [
+        "AJUDANTE DE COZINHA / 02/2015-05/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FOI DISPENSADA POR TROCA DE EQUIPE."
+    ],
+    "salario2": [
+        "R$ 800,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA, COZINHAVA , LAVAVA. "
+    ],
+    "empresa3": [
+        "AROLDO S.D LARA "
+    ],
+    "funcao3": [
+        "BALCONISTA / 03/2012-04/2012"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FOI DISPENSADA. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "/FILHOS: 3 (11, 25, 27) \r\n/MORA COM FILHO DE 11 \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE E SEM PERFIL. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOROESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6143"
+    ],
+    "nome_completo": [
+        "ANDRE CARLOS RODRIGUES SATIL"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "171"
+    ],
+    "numero": [
+        "RUA MONTE GILGAL"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "RIBEIRO DE ABREU"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99060-6039"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1985-01-04"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06981730669"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        ""
+    ],
+    "funcao1": [
+        ""
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "/MORA COM ESPOSA - ALUGUEL \r\n/ATUALMENTE TRABALHA? SIM, INTENÇÃO DE \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS \r\n/JÁ FOI FUNCIONÁRIO NA JB? \r\n/TEM VEÍCULO PRÓPRIO? \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "NÃO DEMOS SEGUIMENTO COM A ENTREVISTA POIS DESEJA CONCILIAR "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

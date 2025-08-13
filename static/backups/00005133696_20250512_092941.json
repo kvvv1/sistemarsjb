@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARIA DO CARMO DOS SANTOS SILVA FERREIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32185670"
+    ],
+    "endereco": [
+        "Rua Filomena Jardim Volga"
+    ],
+    "numero": [
+        "800"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "Chácaras Bom Jesus"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 98699-8264"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1971-07-16"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00005133696"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AGILE-  TRABALHOU NA ESTACAO ELDORADO"
+    ],
+    "funcao1": [
+        "ASG- 10/2023-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, DEVIDO A REDUCAO DO QUADRO DE FUNCIONARIOS."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA MANUAL;\r\nLAVACAO E VARRECAO DAS ESTAÇÕES."
+    ],
+    "empresa2": [
+        "DIVINA PROVIDENCIA- TRABALHOU EM LOJA DE VENDAS DE IMAGEM"
+    ],
+    "funcao2": [
+        "ASG -12/05/2022-07/09/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA, DEVIDO A REDUCAO DO QUADRO DE FUNCIONARIOS."
+    ],
+    "salario2": [
+        "R$ 1.200,00"
+    ],
+    "atividades_empresa2": [
+        "TAMBEM FAZIA ATENDIMENTO A CLIENTES;\r\nVARRIA, PASSAVA PANO."
+    ],
+    "empresa3": [
+        "PIZZA PEZZI"
+    ],
+    "funcao3": [
+        "ATENDENTE- 08/2011-06/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA, DEVIDO AO DONO TER 3 LOJAS, E FECHOU 2, ENTAO FEZ UM CORTE DE FUNCIONARIOS, SEGUNDO ELA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "ATENDIMENTO A CLIENTES NAS MESAS.\r\nATENDIMENTO NO CAIXA;"
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\n3 FILHOS (38,36,24);\r\nMORA COM O ESPOSO E UMA FILHA E NETA;\r\nCIENTE DO SALARIO E BENEFÍCIOS;\r\nRESTRICOES DE HORARIO POIS PRECISA OLHAR A NETA QUE TEM DIABETES\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "MUITA RESTRICAO DE HORARIO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

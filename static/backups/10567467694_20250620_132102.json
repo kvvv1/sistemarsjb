@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO VENDA NOVA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19064"
+    ],
+    "nome_completo": [
+        "LEANDRO RODRIGO DE LIMA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33205382"
+    ],
+    "endereco": [
+        "Rua Santa Eulália"
+    ],
+    "numero": [
+        "85"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Santa Cruz"
+    ],
+    "cidade": [
+        "Vespasiano"
+    ],
+    "telefone": [
+        "(31) 99147-8103"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Vespasiano"
+    ],
+    "data_nasc": [
+        "1986-08-17"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10567467694"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR INCOMPLETO EM ED FISICA- NAO PRETENDE VOLTAR A ESTUDAR AGORA;\r\nCURSO DE SEGURANÇA- FEZ HÁ 6 ANOS."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao1": [
+        "FISCAL DE LOJA- 02/2020-11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DEMITIDO POIS PRECISAVA TERMINAR DE PAGAR SUA CASA PRÓPRIA."
+    ],
+    "salario1": [
+        "R$ 1.819,00"
+    ],
+    "atividades_empresa1": [
+        "FISCAL DE PREVENCAO E PERDAS;\r\nABORDAGENS."
+    ],
+    "empresa2": [
+        "APOIO MINEIRO"
+    ],
+    "funcao2": [
+        "FISCAL DE LOJA-2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO NAO SOUBE O MOTIVO"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "FISCAL DE PREVENCAO E PERDAS;\r\nABORDAGENS."
+    ],
+    "empresa3": [
+        "ESTACIONAMENTO"
+    ],
+    "funcao3": [
+        "MANOBRISTA/CAIXA- 2011-2018"
+    ],
+    "tempo_permanencia3_anos": [
+        "7"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A UM CORTE DE FUNCIONARIOS."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "MANOBRISTA DE CARROS;\r\nATENDIMENTO NO CAIXA;\r\nVIGILANCIA DO ESTACIONAMENTO."
+    ],
+    "observacoes": [
+        "VIU VAGAS NO SITE DA JB; NAO É EX FUNCIONARIOS;\r\n2 FILHOS (11,5);\r\nMORA SOZINHO;\r\nSEM QUESTOES DE SAUDE;\r\nNAO TEM RESTRICAO COM TRABALHO ATÉ MESMO PARA CARREGAR PESO;\r\nINFORMATICA INTERMEDIÁRIA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nDESLOCAMENTO SERIA DE MOTO PRÓPRIA OU ONIBUS;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

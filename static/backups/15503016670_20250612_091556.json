@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        ""
+    ],
+    "bebida": [
+        ""
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "19059"
+    ],
+    "nome_completo": [
+        "CLARA SILVA MORAIS"
+    ],
+    "estado_civil": [
+        ""
+    ],
+    "cep": [
+        "31920480"
+    ],
+    "endereco": [
+        "Rua Santa Amélia"
+    ],
+    "numero": [
+        "373"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "São Marcos"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98227-8680"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        ""
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "2001-06-15"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15503016670"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Barbearia torres"
+    ],
+    "funcao1": [
+        "Assistente administrativa"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        ""
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

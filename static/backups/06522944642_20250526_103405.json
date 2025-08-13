@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8984"
+    ],
+    "nome_completo": [
+        "GUSTAVO SOARES DO ESPIRITO SANTO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33202534"
+    ],
+    "endereco": [
+        "132"
+    ],
+    "numero": [
+        "Rua Serra da Mata"
+    ],
+    "complemento": [
+        "CX 2"
+    ],
+    "bairro": [
+        "SERRA DOURADA"
+    ],
+    "cidade": [
+        "VESPASIANO"
+    ],
+    "telefone": [
+        "(31) 98810-0964"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1984-10-31"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06522944642"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONSERVADORA CAMPOS "
+    ],
+    "funcao1": [
+        "OFICIAL DE MANUTENÇÃO / 08/2024-ATUALMENTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE DESEJA SAIR PARA RETORNAR PARA A JB. "
+    ],
+    "salario1": [
+        "R$ 1.995,26"
+    ],
+    "atividades_empresa1": [
+        "LOCAL: LAGOA SANTA - SENAI / ESCALA: SEGUNDA A SEXTA / PINTURA, ELETRICA, TOMADAS, TORNEIRAS, AUXILIAR AS ASG NA LIMPEZA "
+    ],
+    "empresa2": [
+        "JB CONSERVADORA "
+    ],
+    "funcao2": [
+        "OFICIAL DE MANUTENÇÃO / 03/2024-08/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FEZ ACORDO COM A JB PARA CONTINUAR NO SETOR PELA CONSERVADORA CAMPOS "
+    ],
+    "salario2": [
+        "R$ 1.864,73"
+    ],
+    "atividades_empresa2": [
+        "LOCAL: LAGOA SANTA - SENAI / ESCALA: SEGUNDA A SEXTA / PINTURA, ELETRICA, TOMADAS, TORNEIRAS, AUXILIAR AS ASG NA LIMPEZA "
+    ],
+    "empresa3": [
+        "IMPACTO "
+    ],
+    "funcao3": [
+        "PORTEIRO / 09/2022-02/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA FOI DISPENSADO POR CORTE DE FUNCIONÁRIOS "
+    ],
+    "salario3": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa3": [
+        "SETOR: CLINICA MEDICA / LOCAL: ESTORIL / CONTROLE DE ACESSO, RECEPCIONAR PACIENTES E DIRIGIR PARA O SETOR MEDICO. "
+    ],
+    "observacoes": [
+        "/OUTRO NÚMERO PARA CONTATO: \r\n/FILHOS: 0 \r\n/MORA COM ESPOSA \r\n/ATUALMENTE TRABALHA? SIM, INTENÇÃO DE SAIR \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? SIM, 2024 - FOI DESLIGADO PELA EMPRESA. \r\nAPROVADO POR JEFFERSON DIA 26/05"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "EX-FUNCIONÁRIO / SEM PERFIL"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "14188"
+    ],
+    "nome_completo": [
+        "MATEUS SILVA MARTINS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34001299"
+    ],
+    "endereco": [
+        "41"
+    ],
+    "numero": [
+        "Rua Gonçalves Dias"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "VILA PASSOS"
+    ],
+    "cidade": [
+        "NOVA LIMA"
+    ],
+    "telefone": [
+        "(31) 98853-2995"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "NOVA LIMA"
+    ],
+    "data_nasc": [
+        "2002-04-28"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "SOCIAL"
+    ],
+    "cpf": [
+        "70357061608"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ANJOS DA GUARDA "
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO, TRABALHAVA NO ALPHAVILLE ESTAVA DISTANTE "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "PORTEIRO DE CONDOMINIO RESIDENCIAL \r\nTRABALHAVA NO HORARIO DE 07:00 AS 19:00 - 12X36 \r\nCONTROLE DE ACESSO PESSOAS- COMPUTADOR, CADASTRO. \r\nSISTEMA BAYDON "
+    ],
+    "empresa2": [
+        "EPA "
+    ],
+    "funcao2": [
+        "AÇOUGUEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PARA ENTRAR NA ANJOS DA GUARDA COMO PORTEIRO "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "O CANDIDATO SOUBE DAS OPORTUNIDADES ATRAVÉS DE UMA AMIGA. ESTÁ DESEMPREGADO HÁ UMA SEMANA E JÁ TEVE EXPERIÊNCIA COM PORTARIA. POSSUI CONHECIMENTO INTERMEDIÁRIO EM INFORMÁTICA E TEM DISPONIBILIDADE PARA INÍCIO IMEDIATO, BEM COMO PARA REALIZAR HORAS EXTRAS.\r\nAPESAR DE SER JOVEM, JÁ POSSUI EXPERIÊNCIA COMO PORTEIRO E DEMONSTRA DISPOSIÇÃO PARA OFERECER UM BOM TRABALHO. ELE TEM BOA COMUNICAÇÃO E APRESENTAÇÃO PESSOAL, COM UM ASPECTO JOVEM, MAS COM UMA POSTURA PROFISSIONAL.\r\nTEM QUE REALIZAR O ENVIO DA CTPS DIGITAL "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

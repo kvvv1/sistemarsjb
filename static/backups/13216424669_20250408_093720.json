@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "cpf": [
+        "13216424669"
+    ],
+    "recrutador": [
+        "Grasielle Mapa"
+    ],
+    "registro_id": [
+        "17461"
+    ],
+    "name": [
+        "GUSTAVO BORGES MARTINS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32145570"
+    ],
+    "endereco": [
+        "RUA LAGOA BRANCA"
+    ],
+    "numero": [
+        "313"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "GUANABARA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 99228-7742"
+    ],
+    "email": [
+        "gustavogus712@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1998-02-16"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MTC SOLUCOES"
+    ],
+    "funcao1": [
+        "AJUDANTE DE LOGISTICA- 13/01/2025- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "IRÁ ENCERRAR NO DIA 13/04, APÓS 3 MESES DE EXPERIENCIA POIS NAO GOSTOU DE TRABALHAR NA ÁREA DE LOGISTICA."
+    ],
+    "salario1": [
+        "R$ 1.630,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "C&A"
+    ],
+    "funcao2": [
+        "FISCAL DE LOJA- 14/09/2024-07/01/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO PARA ENTRAR NA MTC."
+    ],
+    "salario2": [
+        "R$ 1.494,80"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "CONSTRUTORA DRAGAGEM PARAOPEBA"
+    ],
+    "funcao3": [
+        "AJUDANTE- 04/01/2023-02/05/2025"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO, DEVIDO A CORTE DE FUNCIONÁRIOS, SEGUNDO ELE."
+    ],
+    "salario3": [
+        "R$ 1.485,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nMORA SOMENTE ELE E O PAI;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nOUTRA EXPERIENCIA ANTERIOR SUPERMERCADOS BH- 04 MESES EM 2022;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMÁTICA BASICA;\r\nCONFERIDA ULTIMAS 5 EXPERIENCIAS NA CTPS DIGITAL."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE- CANDIDATO FICOU 1 ANO EM APENAS 1 EXPERIENCIAS AS OUTRAS 4 ANTERIORES FORAM DE  3/4 MESES"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17392"
+    ],
+    "nome_completo": [
+        "JOANA DARC NEVES ASSIS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "RUA OUVIDEO DE ABREU"
+    ],
+    "numero": [
+        "110"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "INDUSTRIAL"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 983962096"
+    ],
+    "email": [
+        "darkj7154@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1978-04-25"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04403920632"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SERTA"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER PEDIR DEMISSÃO DEVIDO AO SETOR, ALEGA QUE ESTA CORRENDO RISCO."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "ENCERADEIRA\r\nVARRE\r\nLIMPA SALA, BANHEIRO E VESTIARIOS"
+    ],
+    "empresa2": [
+        "CONFEITARIA"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "COB FERIAS"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "FAZIA SERVIÇO DE COPA\r\nVERIFICAVA PEÇA POR PEÇA\r\nLIMPEZA DA COZINHA"
+    ],
+    "empresa3": [
+        "JULIO"
+    ],
+    "funcao3": [
+        "AJUDANTE DE PEDREIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI PRESTAVA SERVIÇOS EM OUTROS LOCAIS QUE NÃO ERAM VIAVEIS."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "CARREGAVA ENTULHO, REBOCAVA, CARREGAVA TIJOLO;"
+    ],
+    "observacoes": [
+        "MORA COM A UMA FILHA\r\nTEM DOIS FILHOS ( 21 E 18 ANOS)\r\nATE O INOVATO/CENNÁRIO PEGA SÓ O 1000\r\nPONTO POSITIVO: FORÇA DE VONTADE\r\nPONTO NEGATIVO: NÃO SOUBE DIZER."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARILDA FONSECA DA SILVA "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "30570-590"
+    ],
+    "endereco": [
+        "Rua Camargo Guarnieri"
+    ],
+    "numero": [
+        "100"
+    ],
+    "complemento": [
+        "CASA D"
+    ],
+    "bairro": [
+        "Havaí"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(27) 92000-0295"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1964-08-18"
+    ],
+    "idade": [
+        "60"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "68893400600"
+    ],
+    "cursos_realizados": [
+        "CURSO DE ATENDIMENTO AO CLIENTE;\r\nCURSO DE RECEPCAO."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EPA SUPERMERCADO"
+    ],
+    "funcao1": [
+        "OP DE CAIXA"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        "25"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS BUSCA VAGAS NA ÁREA DE RECEPCAO."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "ATENDIMENTO AOS CLIENTES"
+    ],
+    "empresa2": [
+        "COPERTAXI"
+    ],
+    "funcao2": [
+        "OP DE TELEMARKETING-05/2024-08/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A VAGA ERA FERISTA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n2 FILHAS (30,27);\r\nMORA SOZINHA ATUALMENTE;\r\nDISPONIVEL PARA HORA EXTRA;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nFICOU 10 ANOS SEM TRABALHAR;"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "IDADE AVANÇADA;\r\nCOMUNICACAO CONFUSA- NAO SOUBE EXPLICAR DIREITO SOBRE SUAS EXPERIENICAS- TOTALMENTE CONFUSA- NAO LEMBRA QUA"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7533"
+    ],
+    "nome_completo": [
+        "HERIKSON RODRIGUES DIAS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30644170"
+    ],
+    "endereco": [
+        "10"
+    ],
+    "numero": [
+        "ALBERTINO TEXEIRA DIAS "
+    ],
+    "complemento": [
+        "APARTAMENTE 203 BLOCO 1 "
+    ],
+    "bairro": [
+        "TEIXEIRA DIAS (BARREIRO) "
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99649-0993"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1992-09-30"
+    ],
+    "idade": [
+        "32"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12579439609"
+    ],
+    "cursos_realizados": [
+        "ENCEJA - ONLINE (20H) "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VEICON CONSTRUTORA "
+    ],
+    "funcao1": [
+        "SERVENTE / 09/2023-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA FIM DE OBRA."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "CONSTRUÇÃO CIVIL - MANUTENÇÃO DE QUINCHO, AJUDANTE DE PEDREIRO. / ESCALA: SEGUNDA A SEXTA, 07H AS 17H / LOCAL: CONTAGEM "
+    ],
+    "empresa2": [
+        "BAYTEK "
+    ],
+    "funcao2": [
+        "AUXILIAR DE PRODUÇÃO / 12/2021-03/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE TEVE CRISE DE SINUSITE DEVIDO AS TINTAS "
+    ],
+    "salario2": [
+        "R$ 1.251,75"
+    ],
+    "atividades_empresa2": [
+        "FABRICA DE TINTAS - AUXILIAVA NA PRODUÇÃO, EMBALAVA, ETIQUETAVA, FECHAVA OS POTES, COLOCAVA OS PRODUTOS NO CAMINHÃO PARA DISTRIBUIÇÃO. / ESCALA: 6X1 / BAIRRO: CAMARGOS "
+    ],
+    "empresa3": [
+        "BEM QUE TEM HORTIFRUTI "
+    ],
+    "funcao3": [
+        "REPOSITOR / 05/2021-08/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FOI REDUÇÃO DE FUNCIONÁRIO. "
+    ],
+    "salario3": [
+        "R$ 1.206,85"
+    ],
+    "atividades_empresa3": [
+        "REPOSIÇÃO DE MERCADORIAS. / ESCALA: 6X1 / BAIRRO: BARREIRO. "
+    ],
+    "observacoes": [
+        "/FILHOS: 0\r\n/MORA COM PAI \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT\r\n/INFORMATICA BASICA: DIGITAÇÃO MAIS LENTA, NÃO TEM O HABITO. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PARA PORTARIA "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

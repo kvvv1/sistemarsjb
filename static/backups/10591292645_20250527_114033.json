@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12591"
+    ],
+    "nome_completo": [
+        "ANICETO VIEIRA BARBOSA NETO "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31070210"
+    ],
+    "endereco": [
+        "760"
+    ],
+    "numero": [
+        "Rua Professor Bressane"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "NOVA VISTA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98871-2955"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1995-07-08"
+    ],
+    "idade": [
+        "29"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10591292645"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR TRANCADO NO CURSO DE FARMÁCIA- NAO TEM INTERESSE EM VOLTAR A ESTUDAR AGORA."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DMA DISTRIBUIDORA- SUPERMERCADO EPA"
+    ],
+    "funcao1": [
+        "ENCARREGADO DE MERCEARIA- 09/2014- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS QUER TRABALHAR NA ÁREA DE PORTARIA, ESTÁ CANSADO DA ÁREA DE COMERCIO."
+    ],
+    "salario1": [
+        "R$ 2.223,53"
+    ],
+    "atividades_empresa1": [
+        "GESTÃO DE MERCADORIAS E PEDIDOS;\r\nORGANIZAÇÃO DA LOJA;\r\nMETAS DE VENDAS;\r\nÉ BASICAMENTE O GERENTE DO SETOR DELE."
+    ],
+    "empresa2": [
+        "DROGABABY"
+    ],
+    "funcao2": [
+        "ASCENSORISTA-12/2013-05/2014"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS IA ESTUDAR NA ÉPOCA E QUERIA SE DEDICAR AOS ESTUDOS."
+    ],
+    "salario2": [
+        "R$ 900,00"
+    ],
+    "atividades_empresa2": [
+        "FICAVA NO ATENDIMENTO AO CLIENTE."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VEIO ATRAVÉS DE INDICAÇÃO DE LUCAS ROMANA QUE TRABALHA NA EMPRESA; NÃO É EX FUNCIONARIO; NUNCA FEZ ENTREVISTA NA JB;\r\nQUER IR PARA A AREA DE PORTARIA POIS ACREDITA SER COMUNICATIVO E TER CONHECIMENTO QUE CUMPRE OS REQUISITOS PARA TAL;\r\n1 FILHOS (7 ANOS);\r\nMORA SOZINHO ATUALMENTE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDESLOCAMENTO SERIA DE CARRO PRÓPRIO;\r\nINFORMÁTICA INTERMEDIARIA;\r\nDISPONIVEL PARA INICIO IMEDIATO, DISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCANDIDATO TEM BOA APRESENTAÇÃO PESSOAL, BOM PERFIL PARA PORTARIA.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

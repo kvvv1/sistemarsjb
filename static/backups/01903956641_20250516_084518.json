@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        " MARIANA SANTIAGO PIMENTA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30290360"
+    ],
+    "endereco": [
+        "Rua Cruzeiro"
+    ],
+    "numero": [
+        "65"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Conjunto Taquaril"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98261-6428"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1990-06-09"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01903956641"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CLUBE ATLETICO MINEIRO"
+    ],
+    "funcao1": [
+        "ASG- 10/06/2022-13/05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS A EMPRESA ALEGOU MUDANÇAS DE PERFIL DE FUNCIONARIOS DA EMPRESA, DEVIDO A NOVA GESTAO ATUAL DA EMPRESA."
+    ],
+    "salario1": [
+        "R$ 2.218,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DA SAUNA;\r\nCOBRIA A PORTARIA;\r\nLIMPEZA DE MESAS, CADEIRAS E BANHEIROS;\r\nLIMPEZA DA SECRETARIA;\r\nBATIA MAQUINA ENCERADEIRA E JATEADORA."
+    ],
+    "empresa2": [
+        "QUALLY LIMPEZA- LIMPEZA DE CONDOMINIO."
+    ],
+    "funcao2": [
+        "ASG- 04/2021-05/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA, SEGUNDO ELA NAO SOUBE O MOTIVO MAS ALEGA QUE A SUPERVISORA ERA MUITO ARROGANTE."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE CLINICAS, CONDOMINIOS, LOJAS."
+    ],
+    "empresa3": [
+        "SONIA BOAVENTURA CONFECCOES"
+    ],
+    "funcao3": [
+        "RECEPCIONISTA- 10/2019-04/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A PANDEMIA DA COVID."
+    ],
+    "salario3": [
+        "R$ 1.070,08"
+    ],
+    "atividades_empresa3": [
+        "COMECOU COMO ASG E DEPOIS FOI PROMOVIDA A RECEPCIONISTA;\r\nFAZIA ATENDIMENTO A CLIENTES, AGENDAMENTOS, CONFIRMAÇÕES."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\nATUALMENTE MORA COM O COMPANHEIRO;\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

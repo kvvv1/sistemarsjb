@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19232"
+    ],
+    "nome_completo": [
+        "DENILSON ALVES DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31930250"
+    ],
+    "endereco": [
+        "Rua Flávio Ferreira Guimarães"
+    ],
+    "numero": [
+        "314"
+    ],
+    "complemento": [
+        "Prorpi"
+    ],
+    "bairro": [
+        "o"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98930-0744"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        ""
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1975-04-21"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00643699600"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Prefeitura de são jose da lapa"
+    ],
+    "funcao1": [
+        "Guarda Civil"
+    ],
+    "tempo_permanencia1_anos": [
+        "18"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "esta pra aposentar e alega que não esta se sentindo valorizado por isso esta procurando por outra area"
+    ],
+    "salario1": [
+        "R$ 3.000,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "Mora com a esposa (atualmente não trabalha) e tem 4 filhos ( 22, 18, 8 e 1 ano)"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

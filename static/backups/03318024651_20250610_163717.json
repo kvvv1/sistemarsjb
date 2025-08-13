@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18721"
+    ],
+    "nome_completo": [
+        "MARIA LUCIA DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32185620"
+    ],
+    "endereco": [
+        "Rua Sete"
+    ],
+    "numero": [
+        "555"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Chácara Novo Horizonte"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 97114-9198"
+    ],
+    "email": [
+        "marialuciooliveira2022@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1977-04-30"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03318024651"
+    ],
+    "cursos_realizados": [
+        "Info: digitação"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DRL"
+    ],
+    "funcao1": [
+        "armazenista"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Foi desligada por que já havia pedido pra ser desligada para cuidar da tia que estava com cancer"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "fazia a montagem de pedido para expedição, como separar e etiquetar "
+    ],
+    "empresa2": [
+        "semar servicos"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "2"
+    ],
+    "motivo_saida2": [
+        "disse que o recrutador tinha dito uma coisa e era outra e deepois disse que era pra cobrir ferias "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "fazia limpeza de banheiro"
+    ],
+    "empresa3": [
+        "CMS"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Pediu demissão por que não tinha com quem deixar a filha."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "Limpeza de parede, chaõ e vidro."
+    ],
+    "observacoes": [
+        "mora com uma filha\r\ntem 2 filhos ( 27 e 13 anos)"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

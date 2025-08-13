@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "9786"
+    ],
+    "nome_completo": [
+        "SARA LORRAINE ROSA MATOS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31320460"
+    ],
+    "endereco": [
+        "154"
+    ],
+    "numero": [
+        "Rua Engenho do Minério"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "ENGENHO NOGUEIRA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97305-5515"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1999-09-21"
+    ],
+    "idade": [
+        "25"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70613313640"
+    ],
+    "cursos_realizados": [
+        "CURSO DE INFORMÁTICA E EXCEL."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EFICIENCIA SERVIÇOS- TRABALHAVA NA PORTARIA DO CORREIOS"
+    ],
+    "funcao1": [
+        "PORTEIRA-10/2024-11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS O PRÉDIO FOI EMBARGADO PELA PREFEITURA."
+    ],
+    "salario1": [
+        "R$ 1.975,00"
+    ],
+    "atividades_empresa1": [
+        "FISCALIZAÇÃO DE VEICULOS E CARRETAS PESADAS;\r\nENTRADA DE PEDESTRES;\r\nMONITORAMENTE DE CAMERAS."
+    ],
+    "empresa2": [
+        "HOPE SOLUÇÕES- EVENTOS NO MINEIRÃO"
+    ],
+    "funcao2": [
+        "ORIENTADORA DE PUBLICO-01/09/2024- ATUAL"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "CONTRATO INTERMITENTE PARA EVENTOS DO MINEIRÃO, "
+    ],
+    "salario2": [
+        "R$ 6,00"
+    ],
+    "atividades_empresa2": [
+        "RECEPÇÃO DE PESSOAS;\r\nVIGILANCIA;\r\n"
+    ],
+    "empresa3": [
+        "WMB SUPERMERCADO DO BRASIL- ATACADÃO"
+    ],
+    "funcao3": [
+        "OPERADORA DE CAIXA- 02/2020-01/03/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA, NAO SOUBE O MOTIVO, MAS FOI SEM JUSTA CAUSA."
+    ],
+    "salario3": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa3": [
+        "ABERTURA E FECHAMENTO DE CAIXA;\r\nATENDIMENTO A CLIENTES."
+    ],
+    "observacoes": [
+        "PORTADORA DE DEFICIÊNCIA INTELECTUAL; TEM RELATÓRIO DE PDC; APENAS TEM PROBLEMAS COM BARULHOS;\r\nNÃO CONHECIA A JB; NUNCA FEZ ENTREVISTA ANTERIORMENTE;\r\nOUTRAS EXPERIENCIAS: 09/2021-03/2024- GESTSERVICE- FAXINEIRA- 2 ANOS E 6 ANOS- FOI DESLIGADA DEVIDO A PERDA DE CONTRATO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATA TEM BOA COMUNICAÇÃO;\r\nINFORMÁTICA INTERMEDIÁRIA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18628"
+    ],
+    "nome_completo": [
+        "MARCELO HENRIQUE COSTA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30882630"
+    ],
+    "endereco": [
+        "Rua Agílio Cruz de Souza"
+    ],
+    "numero": [
+        "561"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Serrano"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99494-1415"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1967-11-26"
+    ],
+    "idade": [
+        "57"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "80811370682"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "IMPACTO CONSERVACAO"
+    ],
+    "funcao1": [
+        "PORTEIRO- 02/01/2024-27/05/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, NAO INFORMARAM O MOTIVO."
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "CONSERVADORA STILLUS- TRABALHOU EM CONDOMINIOS E EM ESCRITÓRIO."
+    ],
+    "funcao2": [
+        "PORTEIRO- 26/10/2013-04/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "10"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO, NAO SOUBE O MOTIVO."
+    ],
+    "salario2": [
+        "R$ 1.850,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "AZUL SERVICOS"
+    ],
+    "funcao3": [
+        "PORTEIRO- 07/2012-10/2012"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 872,28"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VIU VAGAS DA JB NA INTERNET; TRABALHOU NA JB EM 2012;\r\nCASADO COM REGISTRO CIVIL;\r\nMORA APENAS COM A ESPOSA;\r\nSEM RESTRICOES DE SAUDE OU COM TRABALHO PESADO;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

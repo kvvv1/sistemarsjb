@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "MAFRAN RIBEIRO DOS SANTOS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34555070"
+    ],
+    "endereco": [
+        "Rua Dante Alighieri"
+    ],
+    "numero": [
+        "154"
+    ],
+    "complemento": [
+        "alugado"
+    ],
+    "bairro": [
+        "Rosário"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 97163-3494"
+    ],
+    "email": [
+        "mafranribeiro9@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Teófilo Otoni"
+    ],
+    "data_nasc": [
+        "1973-12-01"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "HIpertensão"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00773382607"
+    ],
+    "cursos_realizados": [
+        "Curso de eletricista\r\nHidráulica: encanação, registro, instalar filtro\r\nelétrica: substituir sensor, lâmpada, reator, instalação de fio internar e externa. \r\ninfo: não tem conhecimento. "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "nas folgas atende os síndicos profissionais com prestaçaõ de serviços como hidráulica, elétrica e pintura "
+    ],
+    "empresa1": [
+        "Zelare"
+    ],
+    "funcao1": [
+        "Zelador"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "esta cumprindo aviso por perde do setor. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "Cuidar do jardim, acompanhar prestador de serviço, manutenção interna e externa, acompanha ASG e porteiro (auxilia), fiscaliza o serviço dos ASG e portaria.\r\nReuniões questões administrativas.\r\n\r\n"
+    ],
+    "empresa2": [
+        "cond edi san giuseppe"
+    ],
+    "funcao2": [
+        "zelador"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "o condômino dispensou "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "imperio das calhas"
+    ],
+    "funcao3": [
+        "serralheiro"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "Pediu demissão por não cumprir com combinado. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "mora sozinho e tem um casal de filhos que moram com a mãe ( 27 e 15 anos)\r\nfuma 10 cigarros por dia"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

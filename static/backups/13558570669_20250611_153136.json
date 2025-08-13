@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "144"
+    ],
+    "nome_completo": [
+        "REBECA NUNES DE SOUZA ROSA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32605345"
+    ],
+    "endereco": [
+        "RUA PAU BRASIL"
+    ],
+    "numero": [
+        "269"
+    ],
+    "complemento": [
+        "BLOCO 11 APT 102"
+    ],
+    "bairro": [
+        "VILA DAS FLORES"
+    ],
+    "cidade": [
+        "BETIM"
+    ],
+    "telefone": [
+        "(31) 99072-9670"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BETIM"
+    ],
+    "data_nasc": [
+        "2001-04-27"
+    ],
+    "idade": [
+        "24"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13558570669"
+    ],
+    "cursos_realizados": [
+        "NAO TEM."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "A&C"
+    ],
+    "funcao1": [
+        "TELEMARKETING"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "QUER TRABALHAR MAIS PRÓXIMO DE CASA E POR ISSO QUER SAIR"
+    ],
+    "salario1": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        "CARREFOUR"
+    ],
+    "funcao2": [
+        "OPERADORA DE CAIXA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "ESTAVA NO HORÁRIO DE FECHAMENTO E CHEGAVA MUITO TARDE EM CASA"
+    ],
+    "salario2": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "AMAZON"
+    ],
+    "funcao3": [
+        "AUXILIAR DE LOGÍSTICA"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "CONTRATO TEMPORÁRIO"
+    ],
+    "salario3": [
+        "R$ 1.100,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "SE INTERESSOU NA VAGA;\r\n\r\nQUER TRABALHAR PERTO DE CASA:\r\n\r\nBOA APRESENTAÇÃO PESSOAL;\r\n\r\nEDUCADA E APARESENTA ESTAR DISPOSTA A TRABALHAR;\r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "Vaga ofertada 15/10 - não compareceu na entrevista com o gestor Jefferson "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

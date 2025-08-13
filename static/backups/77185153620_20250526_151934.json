@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7515"
+    ],
+    "nome_completo": [
+        "JOSE ROBERTO DOS SANTOS "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "30280070"
+    ],
+    "endereco": [
+        "840"
+    ],
+    "numero": [
+        "Rua das Oficinas"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "ESPLANADA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99946-7104"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1969-10-25"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "77185153620"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONSERVADORA CIDADE "
+    ],
+    "funcao1": [
+        "PORTEIRO / 03/2024-12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA PERDA DE SETOR, O SETOR QUE PODERIAM ALOCAR ELE FICARIA MUITO DISTANTE, A EMPRESA DESLIGOU. "
+    ],
+    "salario1": [
+        "R$ 9,07"
+    ],
+    "atividades_empresa1": [
+        "SETOR: ESCOLA SANTO AGOSTINHO / ABERTURA E FECHAMENTO DA ESCOLA, MONITOR DOS ALUNOS, ACOMPANHAMENTO DOS ALUNOS, INSPEÇÃO NAS SALAS DE AULA E PATIOS. RECEPCIONAVA ALUNOS E PAIS QUE QUERIAM CONHECER A ESCOLA, ATENDIMENTO TELEFONICO. / BAIRRO: CIDADE JARDIM "
+    ],
+    "empresa2": [
+        "IMPACTO "
+    ],
+    "funcao2": [
+        "VIGIA / 12/2015-07/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE ESTAVA COM PROBLEMA DE SAUDE (HERNIA), TEVE QUE OPERAR E FEZ ACORDO COM A EMPRESA. "
+    ],
+    "salario2": [
+        "R$ 1.134,79"
+    ],
+    "atividades_empresa2": [
+        "SETOR: RENASCENÇA WORK CENTER (COMERCIAL) / ESCALA: 12X36 - NOTURNO / BAIRRO: LOURDES / ATENDIMENTO A FUNCIONARIOS E VISITANTES, INSPEÇÃO DO PREDIO, VERIFICAR SISTEMAS DE ARES CONDICIONADOS, ELEVADORES, CADASTRO INFORMATIZADO DOS VISITANTES. "
+    ],
+    "empresa3": [
+        "SERVISAN "
+    ],
+    "funcao3": [
+        "VIGILANTE /04/2014-11/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA PERDA DE SETOR "
+    ],
+    "salario3": [
+        "R$ 1.255,02"
+    ],
+    "atividades_empresa3": [
+        "SETOR: CAIXA ECONOMICA / ESCALA: 12X36- DIURNO / BAIRRO: SION / ABERTURA E FECHAMENTO DA AGENCIA, MONITORAMENTO CFTV, CONTROLE DE ENTRADA E SAIDA DE CLIENTES E FUNCIONÁRIOS, LIDERAVA A EQUIPE, CONFERIA O ARMAMENTO E PORTAS GIRATÓRIAS. "
+    ],
+    "observacoes": [
+        "/ ÓTIMA COMUNICAÇÃO, FALA CLARA E TOM BAIXO\r\n/PERFIL OSTENSIVO \r\n/ALEGA FACIL ACESSO A REGIÃO DO BURITIS \r\n/FILHOS: MAIORES \r\n/MORA SOZINHO - ALUGUEL \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n/INFORMATICA BASICA: DIGITAÇÃO MAIS LENTA, NÃO TEM MAIS O HABITO DE UTILIZAR POIS TEVE PROBLEMA NA MÃO, QUE DIMINUIU SUA MOBILIDADE. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

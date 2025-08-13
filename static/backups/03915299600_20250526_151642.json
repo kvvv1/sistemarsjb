@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "7431"
+    ],
+    "nome_completo": [
+        "BRUNO KRUELL COSTA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31515030"
+    ],
+    "endereco": [
+        "99"
+    ],
+    "numero": [
+        "Rua da Matriz"
+    ],
+    "complemento": [
+        "BROCO B APATAMENTO 101"
+    ],
+    "bairro": [
+        "VENDA NOVA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98427-4459"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONSELHEIRO LAFAIETE"
+    ],
+    "data_nasc": [
+        "1980-09-21"
+    ],
+    "idade": [
+        "44"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PREDINIZONA PARA DOENÇA DE PSORÍASE."
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03915299600"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "03 MESES NUMA LANCHONETE VENDENDO CALDO DE CANA;\r\n1 ANO E MEIO TRABALHANDO COM CARGA E DESCARGA;\r\n"
+    ],
+    "empresa1": [
+        "KTM"
+    ],
+    "funcao1": [
+        "VARREÇÃO DE RUAS"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS O CONTRATO ERA APENAS PARA O PERÍODO DE CARNAVAL"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "MERCEARIA APORÉ"
+    ],
+    "funcao2": [
+        "ATENDENTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "CONHECEU A JB ATRAVÉS DE UM AMIGO QUE TRABALHA NA JB- ANDERSON FERREIRA;\r\nNÃO É EX FUNCIONÁRIO; NUNCA FEZ ENTREVISTA NA JB ANTERIORMENTE;\r\nPOSSUI INTERESSE EM VAGAS DE PORTARIA;\r\nMORA COM A MÃE;\r\nINTERESSE EM VAGAS EM TURNO NOTURNO;\r\nNAO POSSUI RENDA MÉDIA MENSAL ATUALMENTE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO FORA DO MERCADO DE TRABALHO;\r\nSEM PERFIL PARA PORTARIA;\r\nSEM INFORMÁTICA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

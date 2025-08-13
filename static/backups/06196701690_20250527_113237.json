@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1759"
+    ],
+    "nome_completo": [
+        "CLARICE APARECIDA MACEDO"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31560100"
+    ],
+    "endereco": [
+        "AVENIDA MINISTRO GUILHERMINO DE OLIVEIRA"
+    ],
+    "numero": [
+        "212"
+    ],
+    "complemento": [
+        "CS"
+    ],
+    "bairro": [
+        "SANTA AMÉLIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99802-4299"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1981-12-04"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06196701690"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "CROCHÊ, CABELEIREIRA, MANICURE. "
+    ],
+    "empresa1": [
+        "UAI - PRAÇA SETE "
+    ],
+    "funcao1": [
+        "RECEPCIONISTA "
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU DESLIGAMENTO DEVIDO AO SALÁRIO BAIXO. "
+    ],
+    "salario1": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA FAZENDO IDENTIDADE, IDENTIFICAÇÃO. RECOLHIA DIGITAL... O PROCESSO ERA DIGITAL. \r\n\r\n- EXPERIENCIA NÃO CONFIRMADA NA CTPS DIGITAL."
+    ],
+    "empresa2": [
+        "CONFIARE "
+    ],
+    "funcao2": [
+        "PORTARIA "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FOI DISPENSADA DEVIDO A PROBLEMAS INTERPESSOAIS. "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "SETOR: CONDOMINIO RESIDENCIAL - CONDOMINIO COMERCIAL / RECEBIMENTO DE ENCOMENDAS, CONTROLE DE ENTRADA E SAIDA, PORTARIA MANUAL, UTILIZAVA UM TABLET PARA REGISTRAR ENCOMENDAS. \r\n\r\n- EXPERIENCIA NÃO CONFIRMADA NA CTPS DIGITAL."
+    ],
+    "empresa3": [
+        "PRETTY BEE "
+    ],
+    "funcao3": [
+        "COZINHEIRO / 07/2018-08/2018"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE SAIU DEVIDO A OUTRA OPORTUNIDADE. "
+    ],
+    "salario3": [
+        "R$ 880,00"
+    ],
+    "atividades_empresa3": [
+        "COZINHAR, LAVAR, ORGANIZAR, LIMPAR E ATENDER. \r\n\r\n- EXPERIENCIA CONFIRMADA NA CTPS DIGITAL. "
+    ],
+    "observacoes": [
+        "PREFERENCIA POR 12X36  \r\n\r\n/FILHOS 2 (15, 26) \r\n\r\n/MORA COM COMPANHEIRO - ALUGUEL \r\n\r\n/ATUALMENTE TRABALHA? NÃO \r\n\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS \r\n\r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n\r\n/TEM VEÍCULO PRÓPRIO? VALE TRANSPORTE \r\n\r\n/INFORMATICA BASICA: DIGITAÇÃO MEDIANA, O RESTANTE \r\n\r\n/ PERFIL APARENTEMENTE SIMPATICO E COMUNICATIVO, ENTRETANTO INSTABILIDADE EM CARTEIRA. \r\n\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE EM CARTEIRA. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

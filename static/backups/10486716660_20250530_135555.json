@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18808"
+    ],
+    "nome_completo": [
+        "DANIEL VITOR MACHADO DO ESPIRITO SANTO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31530320"
+    ],
+    "endereco": [
+        "DOS UAICAS"
+    ],
+    "numero": [
+        "743"
+    ],
+    "complemento": [
+        "BLOCO 4"
+    ],
+    "bairro": [
+        "SANTA MONICA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99446-1058"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1989-10-23"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10486716660"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AGEPLAN ENGENHARIA"
+    ],
+    "funcao1": [
+        "OFICIAL DE OBRA- 03/2023-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DEMITIDO COM SEUS DIREITOS, POIS A EMPRESA FUNCIONAVA COM BANCO DE HORAS E ELE QUERIA RECEBER A HORA EXTRA."
+    ],
+    "salario1": [
+        "R$ 2.612,50"
+    ],
+    "atividades_empresa1": [
+        "MANUTENCAO DE TORRES DE TELEFONIA;\r\nINSTALAÇÃO E MANUTENCAO DE QUADROS ELETRICOS"
+    ],
+    "empresa2": [
+        "ELETRO HIDRAULICO- DEPOSITO"
+    ],
+    "funcao2": [
+        "AUX DE LOJA-03/2021-07/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS RECEBEU UMA OPORTUNIDADE MELHOR, EM OUTRO ESTADO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "ERA AUX DE ESTOQUE;\r\nFAZIA LIMPEZA, VENDAS."
+    ],
+    "empresa3": [
+        "WD CONSTRUCAO"
+    ],
+    "funcao3": [
+        "DEMOLIDOR- 01/2017-07/2017"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA FECHOU."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "DEMOLICAO DE EDIFICIO."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; A ESPOSA TRABALHA NA JB E POR ISSO ELE VEIO;\r\n4 FILHOS (11,11,12,18 DIAS);\r\nMORA COM A ESPOSA E OS FILHOS;\r\nSEM QUESTOES QUESTOES DE SAUDE OU RESTRIÇÃO EM CARREGAR PESO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDE 2022 A 2023 TRABALHOU AUTONOMO COM MANUTENCAO PREDIAL;\r\nDISPONIVEL PARA INICIO IMEDIATO;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

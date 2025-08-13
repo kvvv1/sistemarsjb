@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18695"
+    ],
+    "nome_completo": [
+        "RAMON VITOR SOARES SILVA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        " 33170-060"
+    ],
+    "endereco": [
+        "Rua Governador Israel Pinheiro"
+    ],
+    "numero": [
+        "81"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Chácaras Santa Inês (São Benedito)"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 98620-4106"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Santa Luzia"
+    ],
+    "data_nasc": [
+        "2000-11-26"
+    ],
+    "idade": [
+        "24"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14461818632"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VARANDA 1389 BURITIS"
+    ],
+    "funcao1": [
+        "CUMIM- 02/2025- 20/05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS ENTROU COM A PRETENSÃO DO CARGO DE GARÇOM E COLOCARAM ELE COMO COMUMIM."
+    ],
+    "salario1": [
+        "R$ 1.586,00"
+    ],
+    "atividades_empresa1": [
+        "AUXILIAR DE GARÇOM."
+    ],
+    "empresa2": [
+        "CHOPP DA FABRICA"
+    ],
+    "funcao2": [
+        "CUMIM- 06/2023-02/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS NAO SE ADAPTOU COM OS COLEGAS DE TRABALHO."
+    ],
+    "salario2": [
+        "R$ 1.418,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ROCHASSOLO ENGENHARIA"
+    ],
+    "funcao3": [
+        "AJUDANTE- 11/2022-06/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS IAM TRANFERIR ELE PARA OBRA EM BETIM."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n1 FILHO (3 ANOS);\r\nMORA COM A COMPANHEIRA;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nCIENTE DO SALARIO E BENEFICIOS.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO PEDIU DESLIGAMENTO DE TODOS LOCAIS QUE TRABALHOU;"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

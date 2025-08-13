@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6440"
+    ],
+    "nome_completo": [
+        "PEDRO HENRIQUE SANTOS DE MATOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30286060"
+    ],
+    "endereco": [
+        "1993"
+    ],
+    "numero": [
+        "Rua Trezentos e Vinte e Oito"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "GRANJA DE FREITAS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99448-2971"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1998-11-20"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02302757610"
+    ],
+    "cursos_realizados": [
+        "NÃO\r\nHIDRAULICA E ELETRICA: PEQUENOS REPAROS. "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "TECLIMP"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTA DISPOSTO A PEDIR DEMISSÃO"
+    ],
+    "salario1": [
+        "R$ 1.222,00"
+    ],
+    "atividades_empresa1": [
+        "VARRI RUA\r\nE AJUDA O FUNCIONÁRIO DO SENAI A RECOLHER LIXO. "
+    ],
+    "empresa2": [
+        "SUPEMERCADO BH"
+    ],
+    "funcao2": [
+        "REPOSITOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU POR QUE RECEBEU UMA PROPOSTA MELHOR"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "RECOLOCAVA PRODUTOS NAS GÔNDOLAS "
+    ],
+    "empresa3": [
+        "ASSPROM"
+    ],
+    "funcao3": [
+        "RECEPCINOSTA"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "CONTRATO VENCEU"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "RECEBIA PESSOAS"
+    ],
+    "observacoes": [
+        "CASADO NO CIVIL, NÃO TEM FILHO.\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ONBIUS ATE O SETOR. \r\nPONTO POSITIVO: GOSTA DE LIDAR COM PUBLICO\r\nPONTO NEGATIVO: NÃO SOUBE DIZER\r\nHOBBY: GOSTA DE ESCUTAR MUSICA\r\nPREFERE 12X36 "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

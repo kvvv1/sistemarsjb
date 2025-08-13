@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18709"
+    ],
+    "nome_completo": [
+        "CHARLISTON RODRIGUES DA SILVA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "33920240"
+    ],
+    "endereco": [
+        "Rua Tulipas"
+    ],
+    "numero": [
+        "347"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Santa Margarida (Justinópolis)"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 99609-9619"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1993-05-07"
+    ],
+    "idade": [
+        "32"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "01767520646"
+    ],
+    "cursos_realizados": [
+        "VIGILANCIA\r\nTRANSPORTE DE VALORES "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHA COM UBER -  2.500,00 "
+    ],
+    "empresa1": [
+        "INSTITUDO DO DESENVOLVIMENTO SOCIAL ( HOSPITAL VERZANIA) "
+    ],
+    "funcao1": [
+        "VIGIA "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, EMPRESA ESTAVA COM POUCOS CONTRATOS ONDE ESTAVA PULANDO EM VARIOS SETORES E PEDIU O DESLIGAMENTO POR PARTE DA EMPRESA "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "12X36 \r\nCOORDENAVA ENTRADA,GARAGEM ,CAMERAS\r\nPORTARIA INFORMATIZADA- LIBERAVA ACESSO AOS VISITANTES "
+    ],
+    "empresa2": [
+        "JR HIGIENIZAÇÃO ( INDUSTRIA MAGNESSITA) "
+    ],
+    "funcao2": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, PERDA DE CONTRATO PARA GOL "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "TRABALHAVA 07:00 AS 19:00 \r\nLIBERAÇÃO DE ACESSO A CAMINHÕES E FUNCIONARIOS "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES NO INDEED \r\nINDICAÇÃO ANA MARIA- SUPERVISORA.\r\nDESEMPREGADO- 11/2024 \r\nESTAVA RECEBENDO SEGURO- JÁ RECEBEU TODAS AS PARCELAS\r\nTRABALHA COM APLICATIVO- CARRO/ UBER ( ALUGADO) \r\nCNHB \r\nDIVORCIADO, MAS NAMORA COM OUTRA PESSOA, 2 FILHOS ( 14,8 ANOS) \r\nCONHECIMENO EM INFORMATICA BASICO- CONSEGUE PRATICAR USO DE COMPUTADOR \r\nSABE MEXER COM PORTARIAS INFORMATIZADAS\r\nDISPONIBILIDADE PARA SER FERISTA \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS, TROCA DE PLANTÕES.\r\nNÃO IMPORTA DE TER QUE RETIRAR A BARBA \r\nBOA COMUNICAÇÃO, ESTABILIDADE NO EMPREGO. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

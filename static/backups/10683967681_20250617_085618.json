@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "11995"
+    ],
+    "nome_completo": [
+        "EDIVALDO GARCIA DA SILVA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31150530"
+    ],
+    "endereco": [
+        "499"
+    ],
+    "numero": [
+        "Rua Pirambo"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "SANTA CRUZ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98625-5962"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "SANTOS DUMONT"
+    ],
+    "data_nasc": [
+        "1991-01-25"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "10683967681"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ESSENCIAL SISTEMA "
+    ],
+    "funcao1": [
+        "VIGILANTE/ HORISTA "
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA POR HORAS- 5 HORAS POR DIA ( 10:00 AS 15:00 HORAS) \r\nPEGA PLANTÕES FINAIS DE SEMANA \r\nTRABALHA NO MOVE\r\nEVITANDO ROUBOS DE PASSAGEIROS, MANTENDO A ORDEM DO LOCAL, PREVININDO VANDALISMO "
+    ],
+    "empresa2": [
+        "SUPERMERCADO DIA "
+    ],
+    "funcao2": [
+        "OPERADOR DE LOJA II "
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, FECHOU A LOJA. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "SUPERMECADO MENOR\r\nADMINSITRAÇÃO DA LOJA \r\nCONFERENCIA DE MERCADORIAS \r\nORGANIZAÇÃO DE MERCADORIA "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "OPORTUNIDADE CONHECIDA POR LIGAÇÃO.\r\nO EMPREGADO ATUAL MORA COM A COMPANHEIRA E TEM TRÊS FILHOS (12, 8 E 5 ANOS), RESIDINDO EM CASA PRÓPRIA. ELE POSSUI DISPONIBILIDADE PARA INÍCIO IMEDIATO E PARA REALIZAR HORAS EXTRAS.\r\nEM RELAÇÃO À INFORMÁTICA, ELE TEM CONHECIMENTO BÁSICO. NÃO UTILIZA O COMPUTADOR COM FREQUÊNCIA, MAS CONSEGUE ACESSAR E NÃO APRESENTA DIFICULDADES.\r\nO EMPREGADO SE DESTACA POR TER BOA COMUNICAÇÃO, PORTE ADEQUADO, EXCELENTE APRESENTAÇÃO PESSOAL E ESTABILIDADE NOS EMPREGOS ANTERIORES. ELE POSSUI VÍNCULO EMPREGATÍCIO COMO HORISTA, O QUE NÃO IMPEDE QUE CONCILIE COM OUTRO TRABALHO, SENDO TAMBÉM DISPONÍVEL PARA HORÁRIO NOTURNO.\r\nO PERFIL FOI APROVADO. C\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

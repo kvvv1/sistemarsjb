@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17372"
+    ],
+    "nome_completo": [
+        "EDSON ALMEIDA LIMA"
+    ],
+    "estado_civil": [
+        "VIÚVO"
+    ],
+    "cep": [
+        "33140-750"
+    ],
+    "endereco": [
+        "RUA PERFECTA SIEIRO LIMERES"
+    ],
+    "numero": [
+        "225"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "MARIA ANTONIETA MELLO AZEVEDO (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 97149-6050"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "FRANCISCÓPOLIS"
+    ],
+    "data_nasc": [
+        "1979-02-19"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06379197699"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHA COMO MOTORISTA DE APP ATUALMENTE- HÁ 02 ANOS"
+    ],
+    "empresa1": [
+        "LHG COMERCIAL LTDA"
+    ],
+    "funcao1": [
+        "MOTOQUEIR- 2005-2009"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO PARA MONTAR UM NEGÓCIO PRÓPRIO."
+    ],
+    "salario1": [
+        "R$ 458,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "CLAUDIO HENRIQUE SANTOS"
+    ],
+    "funcao2": [
+        "DOMÉSTICO- 11/98-06/99"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO MAS CONTINUOU LA SEM CARTEIRA ASSINADA, NAO LEMBRA O MOTIVO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nDE 2009 A 2022 TRABALHOU EM UM NEGOCIO PRÓPRIO NO RAMO DE LANCHONETE;\r\nDE 2022 A ATUALMENTE ESTÁ AUTONOMO COMO MOTORISTA DE APLICATIVO;\r\n1 FILHA (15 ANOS)\r\nMORA SOMENTE ELE E O IRMÃO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "16 ANOS FORA DO MERCADO DE TRABALHO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

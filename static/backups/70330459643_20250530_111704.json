@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18779"
+    ],
+    "nome_completo": [
+        "GABRIEL MICHAEL COSTA MIRANDA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31742546"
+    ],
+    "endereco": [
+        "Beco José Anastácio da Cruz"
+    ],
+    "numero": [
+        "10"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Jardim Felicidade"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99595-3568"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2001-02-02"
+    ],
+    "idade": [
+        "24"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70330459643"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "AUX DE MANUTENCAO- REDE SENIOR- 02 MESES- FAZ MANUTENCAO DE REDE, TROCAS DE LAMPADAS, CHUVEIROS."
+    ],
+    "empresa1": [
+        "C&A"
+    ],
+    "funcao1": [
+        "ESTOQUISTA- 28/03/2025-04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS NAO SE ADAPTOU COM O SERVIÇO."
+    ],
+    "salario1": [
+        "R$ 1.634,96"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ESTOQUE DE ROUPAS E PRODUTOS."
+    ],
+    "empresa2": [
+        "PREDISUL"
+    ],
+    "funcao2": [
+        "ASG- 06/2024-07/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS A OPORTUNIDADE CA C&A ERA MELHOR."
+    ],
+    "salario2": [
+        "R$ 7,01"
+    ],
+    "atividades_empresa2": [
+        "RECEBIA POR HORA"
+    ],
+    "empresa3": [
+        "CRECHE DORA RIBEIRO"
+    ],
+    "funcao3": [
+        "ASG- 06/2021-09/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO COM SEUS DIREITOS."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nMORA COM OS 3 IRMÃOS;\r\nSEM QUESTOES DE SAÚDE;\r\nNAO POSSUI RESTRIÇÃO COM LIMPEZA OU RETIRADA DE LIXO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\nAPENAS RELAT\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PARA ZELADOR;\r\nNAO TEM EXPRIENCIA NA ÁREA DE MANUTENCAO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

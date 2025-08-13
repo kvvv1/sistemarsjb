@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7350"
+    ],
+    "nome_completo": [
+        "CAROLINA SILVA AUGUSTO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34580590"
+    ],
+    "endereco": [
+        "24"
+    ],
+    "numero": [
+        "RUA MINAS GERAIS "
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SABARA "
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98931-2636"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "SABARÁ"
+    ],
+    "data_nasc": [
+        "1996-06-24"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13491047609"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "HORTIFRUTI QUEBOM EIRELI"
+    ],
+    "funcao1": [
+        "OPERADORA DE CAIXA-04/2023-03/04/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DESLIGADA, PARA FICAR COM A MÃE QUE ESTAVA COM CÂNCER."
+    ],
+    "salario1": [
+        "R$ 1.302,00"
+    ],
+    "atividades_empresa1": [
+        "ABERTURA E FECHAMENTO DE CAIXA.\r\nATENDIMENTO AOS CLIENTES."
+    ],
+    "empresa2": [
+        "COMERCIO DONA ISA"
+    ],
+    "funcao2": [
+        "AUXILIAR DE PRODUÇÃO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "15"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A CORTE DE FUNCIONÁRIOS."
+    ],
+    "salario2": [
+        "R$ 1.295,15"
+    ],
+    "atividades_empresa2": [
+        "LIMPAVA MACARÃO PARA FAZER CAMAFEU"
+    ],
+    "empresa3": [
+        "COMERCIAL FAP- RESTAURANTE"
+    ],
+    "funcao3": [
+        "GARÇONETE"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "O RESTAURANTE FECHOU ENTAO ELA FOI DESLIGADA"
+    ],
+    "salario3": [
+        "R$ 1.378,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VEIO PARA VAGAS DE PORTARIA OU RECEPÇÃO; NÃO É EX FUNCIONÁRIA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nTEM DISPONIBILIDADE PARA DOBRAS E HORAX EXTRAS;\r\nCANDIDATA NAO TEM ESTABILIDADE POIS FOI CONFERIDA AS ULTIMAS 6 EXPERIENCIAS NA CARTEIRA FISICA DA CANDIDATA, E NAO FICOU MAIS DE 3-4 MESES EM CADA UMA, APENAS A ULTIMA QUE FICOU 01 ANO;\r\nINFORMÁTICA BÁSICA, A CANDIDATA JA UTILIZOU PLANILHA DE EXCEL E WORD SEGUNDO ELA.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

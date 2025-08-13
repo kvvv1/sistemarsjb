@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "1009"
+    ],
+    "nome_completo": [
+        "SIMONE MARIA DA SILVA ALVES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31870580"
+    ],
+    "endereco": [
+        "RUA ROGÉRIO APARECIDO DA SILVA"
+    ],
+    "numero": [
+        "92"
+    ],
+    "complemento": [
+        "PROPRIO - LOTE DA MÃE"
+    ],
+    "bairro": [
+        "RIBEIRO DE ABREU"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99172-8553"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1977-06-01"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "None"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05530772609"
+    ],
+    "cursos_realizados": [
+        "NÃO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TEM 5 ANOS QUE FAZ DIÁRIA DE FAXINA - 1500/MÊS"
+    ],
+    "empresa1": [
+        "SUPERNOSSO 2018 - 2019"
+    ],
+    "funcao1": [
+        "ATENDE DE CAIXA"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA - NÃO SABE O POR QUE FOI MANDA EMBORA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Atendia no caixa, recolocava mercadoria e ajudava na limpeza"
+    ],
+    "empresa2": [
+        "DROGARIA ARAÚJO"
+    ],
+    "funcao2": [
+        "OP DE CAIXA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POR QUE A FILHA ADOECEU, E ELA PRECISAVA LEVAR ELA AO MÉDICO. "
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "Operava caixa"
+    ],
+    "empresa3": [
+        "VERSANI E SANDRINI"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "COBERTURA DE FÉRIAS, ENTROU SABENDO QUE ERA UM MES"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "limpeza de condomínio, limpava vidro, utilizava balde e produtos de limpeza. "
+    ],
+    "observacoes": [
+        "MORA COM AS FILHAS ( 13 E 16) - ALEGA QUE SÃO INDEPENDENTES. \r\n\r\n\r\n\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ONIBUS ( 5506A+ 8207)\r\n\r\n\r\n\r\nPONTO POSITIVO: PONTUALIDADE\r\n\r\nPONTO NEGATIVO: ANSIEDADE  ( NÃO GOSTA DE ESPERAR)\r\n\r\n\r\n\r\nHOBBY: CAMINHADA\r\n\r\n\r\n\r\n1541,23 + 27,24 - DE ACORDO.\r\n\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Warlley Martins"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

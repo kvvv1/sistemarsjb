@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6630"
+    ],
+    "nome_completo": [
+        "ALYSSON ANDRE DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30280080"
+    ],
+    "endereco": [
+        "465"
+    ],
+    "numero": [
+        "francisco lobo "
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "ESPLANADA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99444-9122"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1988-12-05"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08733313628"
+    ],
+    "cursos_realizados": [
+        "INFORMATICA: EXCEL\r\nINGLES: BASICO"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "TYGERGATE"
+    ],
+    "funcao1": [
+        "VENDEDOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "7"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "A EMPRESA COMEÇOU A ATENDER O MERCADO ALEMÃO"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "VENDIA PLANO DE SAUDE"
+    ],
+    "empresa2": [
+        "REGSEC"
+    ],
+    "funcao2": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ENTROU PARA COBRIR FERIAS"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "TRABALHAVA NOTURNO\r\nVIGILANTE ARMADA"
+    ],
+    "empresa3": [
+        "ATERRO SANITARIO"
+    ],
+    "funcao3": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PERDEU O SETOR"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "RODAS MOTORIZADAS E A PÉ"
+    ],
+    "observacoes": [
+        "MORA COM OS PAIS\r\nPONTOS POSITIVOS: ATENTO E PONTUAL\r\nPONTO NEGATIVO: ANSIOSO\r\nHOBBY: JOGA FUTEBOL 1X (TODO SABADO)\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Warlley Martins"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "REPROVADO EM ENTREVISTA NO OPERACIONAL DIA 01/04/2025- warley nao informou motivo"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

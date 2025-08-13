@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "ANA LUIZA COSTA PEREIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31050560"
+    ],
+    "endereco": [
+        "Rua Tucuman"
+    ],
+    "numero": [
+        "333"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "São Geraldo"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99761-9145"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1998-05-25"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11987280601"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "2PHG- TRABALHOU NO SUPERMERCADO SUPER MAIS"
+    ],
+    "funcao1": [
+        "ASG- 11/2022-11/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA DE 06H AS 14:20H E PRECISAVA LEVAR OS FILHOS 4:30H PARA A CASA DA TIA PARA CONSEGUIR CHEGAR NO TRABALHO."
+    ],
+    "salario1": [
+        "R$ 1.350,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DA PADARIA;\r\nLAVAR MÁQUINAS, LIMPEZA DO FORNO, LAVAR LOUÇAS E BALDES;\r\nNAO BATIA MÁQUINA."
+    ],
+    "empresa2": [
+        "DB SANTA TEREZA- RESTAURANTE"
+    ],
+    "funcao2": [
+        "ASG-11/2021-09/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS O RESTAURANTE MUDOU PARA O CASTELO E O DESLOCAMENTO IRIA FICAR LONGE, ENTAO ELA PREFERIU PEDIR DEMISSÃO."
+    ],
+    "salario2": [
+        "R$ 1.207,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPAR BANHEIRO;\r\nLIMPAR O SALÃO;\r\nRECOLHER LIXO."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (5 E 7 ANOS);\r\nMORA SOMENTE ELA E OS FILHOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS SE NECESSÁRIO;\r\nESTÁ DESDE O FINAL DE 2023 SEM TRABALHAR, FAZENDO BICOS E FAXINAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nFOI OFERTADA VAGA DA NEFROCLÍNICAS, EXPLICADO QUE É UMA LIMPEZA ATÉ MESMO DE SANGUE, UMA LIMPEZA MAIS CUIDADOSA, QUE PRECISA TRABALHAR EM FERIADOS, A CANDIDATA ALEGA DISPONIBILIDADE TOTAL;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

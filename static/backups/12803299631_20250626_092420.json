@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17585"
+    ],
+    "nome_completo": [
+        "STEPHANIE CAROLINE FELIPE"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31810050"
+    ],
+    "endereco": [
+        "RUA AMPÉRE"
+    ],
+    "numero": [
+        "6"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "PRIMEIRO DE MAIO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98535-0140"
+    ],
+    "email": [
+        "stephaniiecaroline956@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1995-03-16"
+    ],
+    "idade": [
+        "30"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12803299631"
+    ],
+    "cursos_realizados": [
+        "CUIDADORA DE IDOSO."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SERIS - "
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "A EMPRESA ESTAVA ATRASANDO O TICKET E ELA COMEÇOU A FALTA POR QUE NÃO QUERIA MAIS FICAR, COM ISSO PEDIU PRA SER MANDADA EMBORA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "LAVAR BANHEIRO\r\nLIMPAR ESCRITÓRIO\r\nPÁTIO"
+    ],
+    "empresa2": [
+        "LIDER"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PARA IR PARA SERIS - SAIU POR QUE NÃO TINHA SETOR FIXO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "HORIZONTE SERVIÇOS"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DEMISSÃO POR QUE ESTAVA TENDO DESVIO DE FUNÇÃO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM UMA COMPANHEIRA E TEM UM FILHO ( 12 ANOS0"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE, CONFERIDO EM CARTEIRA, FICOU 1 MES NAS ULTIMAS 5 EMPRESAS."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

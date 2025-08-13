@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19328"
+    ],
+    "nome_completo": [
+        "GERALDO MARTINS BATISTA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30421392"
+    ],
+    "endereco": [
+        "Rua Bogotá"
+    ],
+    "numero": [
+        "815"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Jardim América"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99765-7833"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1962-07-29"
+    ],
+    "idade": [
+        "62"
+    ],
+    "escolaridade": [
+        "TÉCNICO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "49501720691"
+    ],
+    "cursos_realizados": [
+        "TECNICO COMPLETO DE ADM, COMPRAS E TECNICO DE REFRIGERACAO."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SCATTO LAMPADARIO- EMPRESA DE LUSTRES"
+    ],
+    "funcao1": [
+        "COMPRADOR> SUPERVISOR DE ALMOXARIFADO-01/2020-04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS ENTROU UM NOVO CEO, QUE DESLIGOU TODOS OS CARGOS DE CONFIANCA."
+    ],
+    "salario1": [
+        "R$ 4.500,00"
+    ],
+    "atividades_empresa1": [
+        "TOMAVA CONTA DAAS PROFISSIONAIS DA LIMPEZA, ALMOXARIFADO E ESTOQUE;\r\nORGANIZACAO ADMINISTRATIVA;\r\nRESPONSAVEL PELAS OBRAS INTERNAS."
+    ],
+    "empresa2": [
+        "ARAUJO ABREU- FACILITIES"
+    ],
+    "funcao2": [
+        "TEC DE PLANEJAMENTO> SUPERVISOR DE COMPRAS- 2007-2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "13"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO COM SEUS DIREITOS DEVIDO A PANDEMIA DA COVID."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "RESPONSAVEL PELA REDE GLOBO, OI,VIVO;\r\nERA RESPONSAVEL PELA LIMPEZA, MANUTENCAO, CONSERVACAO DESSES CONTRATOS- LIDERANCA E ADMINISTRACAO."
+    ],
+    "empresa3": [
+        "HOTEL OURO MINAS"
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO; VIU VAGAS EM GRUPO DE WHATSAPP;\r\nVEIO PARA VAGAS DE SUPERVISOR;\r\nCASADO COM REGISTRO CIVIL;\r\n2 FILHOS (>21 ANOS);\r\nMORA SOMENTE ELE E A ESPOSA;\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "curriculo": [
+        "VANDEIR PAULA ALVES.pdf"
+    ],
+    "nome_completo": [
+        "THAIS LUIZA AQUINO VELOSO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34650-260"
+    ],
+    "endereco": [
+        "Rua Atlético"
+    ],
+    "numero": [
+        "115"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Alvorada"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 99372-3500"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2004-10-17"
+    ],
+    "idade": [
+        "20"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "16675166638"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VGX "
+    ],
+    "funcao1": [
+        "ATENDENTE "
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "ESTA QUERENDO SAIR PORQUE E MUITO ESTRESSANTE "
+    ],
+    "salario1": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA DE TARDE- 15:00 AS 21:20 "
+    ],
+    "empresa2": [
+        "HOSPITAL DE CIENCIAS MEDICAS "
+    ],
+    "funcao2": [
+        "RECEPCIONISTA "
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PORQUE QUERIA RECEBER MAIS "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DA AMIGA- TAINARA \r\nEMPREGADA ATUALMENTE - QUERENDO SAIR DO EMPREGO ATUAL \r\nMORA COM A MÃE- CASA PROPRIA \r\nAPROVADA PARA MENSAGEIRA OU OUTRAS VAGAS ADMINISTRATIVAS. \r\nSEM PERFIL PORTARIA "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

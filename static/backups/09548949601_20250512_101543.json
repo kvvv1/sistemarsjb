@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        ""
+    ],
+    "bebida": [
+        ""
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "nome_completo": [
+        "VINICIUS DE SOUZA RIBEIRO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33205008"
+    ],
+    "endereco": [
+        "Rua CC"
+    ],
+    "numero": [
+        "110"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Vila Cruzeirinho"
+    ],
+    "cidade": [
+        "Vespasiano"
+    ],
+    "telefone": [
+        "(31) 98569-6138"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        ""
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1986-10-23"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09548949601"
+    ],
+    "cursos_realizados": [
+        "Info; basico - ligar e desligar "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Stilus"
+    ],
+    "funcao1": [
+        "Porteiro"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "Perdeu o setor"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "jb conservadora"
+    ],
+    "funcao2": [
+        "porteiro"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "redução de custos. "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "montanelli"
+    ],
+    "funcao3": [
+        "zelador"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "foi desligado por que teve confusão com a sindica. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "tem dificuldade com a mão esquerda, mas não tem laudo\r\nex funcionário - dez/2024 - foi desligado - quer voltar a trabalhar na jb por que gostou de trabalhar aqui.\r\ndeve ser recontrado por que é competente \r\nponto positivo: prestativo\r\nponto negativo: timidez"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "ex funcionario - consultado o historico - teve advertências verbais e escritas "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17384"
+    ],
+    "nome_completo": [
+        "WELLINGTON GOMES PRATES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33202670"
+    ],
+    "endereco": [
+        "AVENIDA CARLOS MURTA FILHO"
+    ],
+    "numero": [
+        "776"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "GÁVEA"
+    ],
+    "cidade": [
+        "VESPASIANO"
+    ],
+    "telefone": [
+        "(31) 99551-2908"
+    ],
+    "email": [
+        "wlimaprates.1@hotmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1986-03-13"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08546604614"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONDOMINIO DO EDIFICIO BUSINESS SANTO AGOSTINHO"
+    ],
+    "funcao1": [
+        "PORTEIRO- 02/07/2015-25/04/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "9"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DESLIGADO DEVIDO A NECESSIDADES FINANCEIRAS"
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        "PREDIO COMERCIAL;\r\nFLUXO MUITO ALTO DE PESSOAS;\r\nMONITORAMENTO CFTV;\r\nREGISTRO MANUAL."
+    ],
+    "empresa2": [
+        "IMPACTO CONSERVADORA-CONDOMINIO DO EDIFICIO BUSINESS SANTO AGOSTINHO"
+    ],
+    "funcao2": [
+        "PORTEIRO -06/2014-07/2015"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO PELA IMPACTO DEVIDO A PERCA DE SETOR E ELE FOI CONTRATADO PELO PRÉDIO."
+    ],
+    "salario2": [
+        "R$ 1.542,03"
+    ],
+    "atividades_empresa2": [
+        "PREDIO COMERCIAL;\r\nFLUXO MUITO ALTO DE PESSOAS;\r\nMONITORAMENTO CFTV;\r\nREGISTRO MANUAL."
+    ],
+    "empresa3": [
+        "APOIO SERVICO DE CONSERVACAO"
+    ],
+    "funcao3": [
+        "PORTEIRO- 12/2012-06/2013"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA FALIU"
+    ],
+    "salario3": [
+        "R$ 1.420,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "TRABALHOU NA JB DE 2012 A 2016; PRIMEIRA ENTREVISTA DENTRO DOS ULTIMOS ANOS;\r\nMORA SOMENTE ELE E A ESPOSA;\r\nSEM QUESTOES QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nDESDE 04/2024 ESTA COBRINDO FÉRIAS PELA IMPACTO- SEM CARTEIRA ASSINADA- PREDIO RESIDENCIAL;\r\nINFORMÁTICA INTERMEDIÁRIA- TEM EXPERIENCIA COM SISTEMAS DE REGISTRO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

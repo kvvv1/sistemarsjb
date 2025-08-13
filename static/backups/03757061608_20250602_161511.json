@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18699"
+    ],
+    "nome_completo": [
+        "LEONARDO RODRIGO DE MATOS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31515140"
+    ],
+    "endereco": [
+        "Rua Campo Alegre"
+    ],
+    "numero": [
+        "12"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Venda Nova"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98748-0103"
+    ],
+    "email": [
+        "leonardorodrigomato78@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1978-03-28"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03757061608"
+    ],
+    "cursos_realizados": [
+        "Curso de brigadista \r\nCurso básico de informatica - Ligar o computador. \r\nliderança"
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PUC - vai cumprir avisos ate o dia 01"
+    ],
+    "funcao1": [
+        "Porteiro"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "fez acordo por que segundo ele estava sofrendo  assedio"
+    ],
+    "salario1": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa1": [
+        "Portaria do prédio 4 \r\nentrega de chaves\r\nacesso de pessoas\r\nacesso aos elevadores\r\ncontrole de pessoas \r\nlivro de correspondência. \r\nCFTV"
+    ],
+    "empresa2": [
+        "Padaria e Confeitaria Irmãos Alves"
+    ],
+    "funcao2": [
+        "Pasteleiro"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "saiu para trabalhar na PUC."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "confecção de pasteis."
+    ],
+    "empresa3": [
+        "panificação santa tereza"
+    ],
+    "funcao3": [
+        "Aux de produção"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "saiu para trabalhar na Padaria - alega que era o mesmo dono"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "auxiliava na produção de pães"
+    ],
+    "observacoes": [
+        "Mora com a esposa e enteada\r\njá trabalhou noturno - consegue ficar a noite toda acordado. \r\nNão tem problema em pegar dois ônibus. \r\nPonto positivo: pontual\r\nPonto negativo: chato com organização; \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

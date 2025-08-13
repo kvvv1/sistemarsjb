@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "9229"
+    ],
+    "nome_completo": [
+        "IZABELLE CRISTINA SILVA SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31995060"
+    ],
+    "endereco": [
+        "210"
+    ],
+    "numero": [
+        "Rua Maria Guerzoni Fernandes"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "ACAIACA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99271-7295"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1992-10-24"
+    ],
+    "idade": [
+        "32"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11151658600"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RECOLHO- EMPRESA QUE FAZ RECOLHIMENTO DE ÓLEO USADO"
+    ],
+    "funcao1": [
+        "AUX ADM-10/2023-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, NAO SOUBE O MOTIVO"
+    ],
+    "salario1": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa1": [
+        "ATENDIMENTO AO CLIENTE;\r\nPAGAMENTOS MENSAIS E SEMANAIS;\r\nPREENCHIMENTO DE PLANILHAS;\r\nACIONAVA SEGURO;\r\nCONTROLE DE ESTOQUE;\r\nENTREGA E RECEBIMENTO DE MERCADORIAS."
+    ],
+    "empresa2": [
+        "CLINICA VETERINÁRIA DR MARCO ANTONIO"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS-01/2023-11/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS RECEBEU A PROPOSTA PARA TRABALHAR COMO AUX ADM."
+    ],
+    "salario2": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa2": [
+        "LAVAVA OS CONSULTÓRIOS;\r\nLIMPEZA DA LOJA;\r\nLIMPEZA DE VIDROS;\r\nLAVAVA TOALHAS."
+    ],
+    "empresa3": [
+        "SPE INOVA BH- TRABALHAVA NA PREFEITURA- ESCOLA"
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS-11/2015-08/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "7"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA, NAO SOUBE O MOTIVO."
+    ],
+    "salario3": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa3": [
+        "ENCERAMENTO COM MÁQUINA;\r\nLIMPEZA DE MESAS E SALAS NA ESCOLA;\r\nVARREÇÃO DE PÁTIO E QUADRA;\r\nMAQUINA JATEADORA."
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA; NUNCA TINHA FEITO ENTREVISTA NA JB;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMÁTICA INTERMEDIÁRIA;\r\nTEM DISPONIBILIDADE PARA DOBRAS E HORAS EXTRAS;\r\nCANDIDATA TEM BOA APRESENTAÇÃO PESSOAL E OTIMA COMUNICAÇÃO;\r\nDISPONIVEL PARA PORTARIA OU ASG."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

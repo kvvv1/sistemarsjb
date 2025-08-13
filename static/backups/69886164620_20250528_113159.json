@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17420"
+    ],
+    "nome_completo": [
+        "SEBASTIAO ALEIXO"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "30770110"
+    ],
+    "endereco": [
+        "RUA HEMATITA"
+    ],
+    "numero": [
+        "140"
+    ],
+    "complemento": [
+        "CASA A"
+    ],
+    "bairro": [
+        "CAIÇARAS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98116-4120"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "IPANEMA"
+    ],
+    "data_nasc": [
+        "1967-07-01"
+    ],
+    "idade": [
+        "57"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "LOZARTANA P PRESSA ALTA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "69886164620"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "JC ADMINISTRACAO DE SERVICOS- CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao1": [
+        "ZELADOR- 22/05/2024- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS TRABALHA 12X36 E BUSCA VAGAS 44H."
+    ],
+    "salario1": [
+        "R$ 2.463,28"
+    ],
+    "atividades_empresa1": [
+        "FAZ A LIMPEZA E MANUTENÇÃO DO CONDOMINIO;\r\nRECEBE PRESTADORES;\r\nATENDE A PORTARIA;"
+    ],
+    "empresa2": [
+        "IMPACTO- CONDOMINIO"
+    ],
+    "funcao2": [
+        "ZELADOR- 03/2024-05/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS SURGIU A VAGA NA JC."
+    ],
+    "salario2": [
+        "R$ 2.302,11"
+    ],
+    "atividades_empresa2": [
+        "MANUTENÇÃO ELETRICA, HIDRAULICA, PEQUENOS REPAROS EM CANOS, TROCAVA LAMPADAS, SENSORES."
+    ],
+    "empresa3": [
+        "CONDOMINIO PEDRO ALEIXO"
+    ],
+    "funcao3": [
+        "ENCARREGADO- 09/2017-12/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "6"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A NOVA SINDICANCIA QUE ENTROU, ELA TROUXE FUNCIONARIOS JA CONHECIDOS E DESLIGOU OS QUE ESTAVAM NO CONDOMINIO."
+    ],
+    "salario3": [
+        "R$ 2.603,70"
+    ],
+    "atividades_empresa3": [
+        "SUPERVISIONAVA A PORTARIA, LIMPEZA, TINHA CONTATO DIRETO COM O SINDICO E A PROSIND;\r\nCONTROLE DE PONTO;"
+    ],
+    "observacoes": [
+        "TRABALHOU NA JB DE 2012 A 2016- FOI DESLIGADO POIS TIRARAM O SUP PREDIAL PARA COLOCAR UM ZEALADOR, SEGUNDO ELE- ERA DO PRIME TOWER;\r\n2 FILHOS (27,17);\r\nMORA SOZINHO;\r\nNAO HA CIRURGIA AGENDADA;\r\nCONHECIMENTO DE MANUTENÇÃO ELETRICA E HIDRAULICA APENAS, NUNCA FEZ A PARTE DE ALVENARIA;\r\nINFORMÁTICA REPROVADO, NAO SOUBE UTILIZAR AS TECLAS, APRESENTOU MUITA DIFICULDADE."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "INFORMÁTICA REPROVADO, NAO SOUBE UTILIZAR AS TECLAS, APRESENTOU MUITA DIFICULDADE;\r\nCONHECIMENTO BEM BASICO DE MANUTENCAO"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

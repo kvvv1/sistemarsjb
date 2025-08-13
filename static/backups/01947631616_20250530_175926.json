@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,RECEPCIONISTA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13102"
+    ],
+    "nome_completo": [
+        "CAYLANE VITORIA EVANGELISTA LOPES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30285180"
+    ],
+    "endereco": [
+        "881"
+    ],
+    "numero": [
+        "Rua Itaipu"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "VERA CRUZ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98395-6997"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "2005-11-24"
+    ],
+    "idade": [
+        "19"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01947631616"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PROGEO ENGENHARIA "
+    ],
+    "funcao1": [
+        "AUXILIAR ADMINISTRATIVO "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, CONTRATO DE 1 ANO E 3 MESES "
+    ],
+    "salario1": [
+        "R$ 675,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA NO HORÁRIO DE 08:00 AS 12:00 "
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES NO SITE \r\nDESEMPREGADA- 10 DIAS \r\nMORA COM OS PAIS, NÃO TEM FILHOS - CASA PROPRIA \r\nDISPONIBILIDADE PARA INICIO IMEDIATO \r\nAPRESENTA UMA BOA COMUNICAÇÃO, FICARÁ NO BANCO DE TALENTOS PARA FUTURAS OPORTUNIDADES COMO JOVEM APRENDIZ RH/DP. \r\nQUER VAGA DE RECEPCIONISTA TAMBÉM, MENSAGERIA TAMBÉM ACHO QUE ATENDE A CANDIDATA "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

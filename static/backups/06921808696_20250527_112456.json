@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8006"
+    ],
+    "nome_completo": [
+        "TATIANE DE OLIVEIRA PACHECO DE ASSIS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32415388"
+    ],
+    "endereco": [
+        "52"
+    ],
+    "numero": [
+        "Rua Guará"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "RUA GUARÁ"
+    ],
+    "cidade": [
+        "IBIRITÉ"
+    ],
+    "telefone": [
+        "(31) 99582-6589"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1983-05-31"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06921808696"
+    ],
+    "cursos_realizados": [
+        "ENFERMAGEM - NÃO ATUOU"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SODEXO"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO POR FALTA DE OPORTUNIDADE DE CRESCIMENTO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "AUXILIAVA NA COZINHA\r\nSERVIA COMIDA NO RESTAURANTE\r\nE FAZIA LIMPEZA"
+    ],
+    "empresa2": [
+        "QUALITY"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU DEVIDO AO LOCAL DE TRABALHO"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "FAZIA CAFE\r\nHIGIENIZAÇÃO DA SALA E BANHEIRO "
+    ],
+    "empresa3": [
+        "SUPEMERCADO"
+    ],
+    "funcao3": [
+        "BALCONISTA"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO POR QUE FICOU CANSADA "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "ATENDAI  AÇOUGUE \r\nRECOLOCAVA PRODUTOS "
+    ],
+    "observacoes": [
+        "MORA COM A MÃE E TEM 3 FILHOS ( 20, 16 E 13 ANOS)\r\nPONTO POSITIVO: ESFORÇADA\r\nPONTO NEGATIVO: ANSIOSA\r\nHOBBY:  DORMIR E IR A PRAÇA."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

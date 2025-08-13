@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13089"
+    ],
+    "nome_completo": [
+        "THAYNARA HELOIZA FERREIRA DE PINHO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32807482"
+    ],
+    "endereco": [
+        "42"
+    ],
+    "numero": [
+        "Rua Dom Pedro II"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "RECREIO DO RETIRO"
+    ],
+    "cidade": [
+        "ESMERALDAS"
+    ],
+    "telefone": [
+        "(31) 98437-8112"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1998-11-03"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15714280628"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PAGUE POUCO VARIEDADE"
+    ],
+    "funcao1": [
+        "OPERADOR DE CAIXA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO POR INSATISFAÇÃO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ALEGA QUE ALEM DE OPERAR O  CAIXA, TINHA QUE FAZER LIMPEZA E FAZER CAFE E QUE CONSIDERAVA ISSO DESVIO DE FUNÇÃO"
+    ],
+    "empresa2": [
+        "SUPMERCADO NOVA CONTAGEM"
+    ],
+    "funcao2": [
+        "OP DE CAIXA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU POR QUE TEVE QUE MUDAR"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "FACILITYS"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU DEVIDO A DISTANCIA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM O MARIDO ( ESTA TRABALHANDO) E TE DOIS FILHOS ( 4 E 9 ANOS) - TEM REDE DE APOIO. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

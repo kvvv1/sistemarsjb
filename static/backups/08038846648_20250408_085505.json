@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "cpf": [
+        "08038846648"
+    ],
+    "recrutador": [
+        "Wilson Monteiro"
+    ],
+    "registro_id": [
+        "17454"
+    ],
+    "name": [
+        "ANDREZA APARECIDA VIEIRA DA ROCHA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34400000"
+    ],
+    "endereco": [
+        "RUA TOCANTINS"
+    ],
+    "numero": [
+        "632"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "MORRO DAS BICA"
+    ],
+    "cidade": [
+        "RAPOSOS"
+    ],
+    "telefone": [
+        "(31) 98742-4743"
+    ],
+    "email": [
+        "não tem"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1981-10-24"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "VITAMINAS, FEZ BARIÁTRICA"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Obesidade"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        "INFO: PLANILHAS E DIGITAÇÃO."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PREFEITURA MUNICIPAL DE RAPOSOS"
+    ],
+    "funcao1": [
+        "RECEPCIONISTA"
+    ],
+    "tempo_permanencia1_anos": [
+        "8"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "MUDOU DE PREFEITO E TODO MUNDO DA GESTÃO ANTERIOR FOI DESLIGADO."
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ENTRADA E SAÍDA DE PACIENTE \r\nRECEBIA ENCOMENDA"
+    ],
+    "empresa2": [
+        "HOSPITAL VILA DA SERRA"
+    ],
+    "funcao2": [
+        "TELEFONISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A MUDANÇA DE GESTÃO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "RECEBIA LIGAÇÃO E DIRECIONAVA\r\nAGENDAVA CONSULTAS\r\nINFORMAVA AGENDA AO MEDICO"
+    ],
+    "empresa3": [
+        "CONTEX"
+    ],
+    "funcao3": [
+        "TELEMARKETING"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA PELA EMPRESA TER SIDO VENDIDA"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "RECEBIA LIGAÇÃO"
+    ],
+    "observacoes": [
+        "MORA SOZINHA\r\nPONTO POSITIVO: PERSISTENTE\r\nPONTO NEGATIVO: PERFECCIONISTA."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "PERFIL NÃO ATENDE A JB - MOTIVO NO BLOCO DE (NÃO PERGUNTAR AO CANDIDATO)"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

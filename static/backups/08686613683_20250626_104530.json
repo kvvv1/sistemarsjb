@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19319"
+    ],
+    "nome_completo": [
+        "LUZILAINE DE FATIMA MALAQUIAS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30290210"
+    ],
+    "endereco": [
+        "Rua Monte Castelo"
+    ],
+    "numero": [
+        "80"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Conjunto Taquaril"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99212-4216"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1975-05-12"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08686613683"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "B2 SOLUCOES"
+    ],
+    "funcao1": [
+        "FAXINEIRA- 07/2022-08/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ENTROU COM RESCISAO INDIRETA POIS A EMPRESA ATRASAVA SALARIO E FGTS"
+    ],
+    "salario1": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE VIDROS, PAREDE, PISO;\r\nLIMPEZA DA GARAGEM."
+    ],
+    "empresa2": [
+        "GEANE PERONI"
+    ],
+    "funcao2": [
+        "DOMESTICA- 07/2016-02/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "6"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A DONA DA CASA ESTAVA FAZENDO REFORMA E NAO TERIA MAIS CONDICOES DE PAGA-LA."
+    ],
+    "salario2": [
+        "R$ 1.050,00"
+    ],
+    "atividades_empresa2": [
+        "LAVAR, PASSAR E COZINHAR."
+    ],
+    "empresa3": [
+        "CIBELE MARQUES"
+    ],
+    "funcao3": [
+        "DOMESTICA-08/2015-12/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS FOI COMBINADO UM HORARIO E TODOS OS DIAS ELA FICAVA ATÉ DE NOITE NO LOCAL."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA; VIU VAGAS NA INTERNET;\r\n4 FILHOS (31,27,24,21);\r\nMORA COM 2 FILHAS MAIS NOVAS;\r\nCIENTE DO SALARIO E BENEFICIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "MENCIONOU ESTAR NA"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

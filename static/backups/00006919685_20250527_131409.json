@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17659"
+    ],
+    "nome_completo": [
+        "RAQUEL OLIVEIRA SOUZA AGENOR"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30830-700"
+    ],
+    "endereco": [
+        "RUA ANAMBÉS"
+    ],
+    "numero": [
+        "101"
+    ],
+    "complemento": [
+        "CS B - ALUGADO"
+    ],
+    "bairro": [
+        "ALÍPIO DE MELO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99381-0672"
+    ],
+    "email": [
+        "raq_oliveira@outlock.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1972-01-05"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00006919685"
+    ],
+    "cursos_realizados": [
+        "INFO: DIGITAÇÃO. \r\nINFORMATICA -  NÃO SE RECORDA ONDE FEZ."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "M A"
+    ],
+    "funcao1": [
+        "ZELADORA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE SAIU POR QUE ENTROU NO LUGAR DE UMA PESSOA E ESSA PESSOA PEDIU PRA VOLTAR COM ISSO FOI DESLIGADA."
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "NA PARTE DA MANHA FAZIA A LIMPEZA DO CONDOMÍNIO E NA PARTE DA TARDE OPERAVA A PORTARIA."
+    ],
+    "empresa2": [
+        "COND DO ED LUXEMBURGO"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FOI DESLIGADA POR QUE TINHA MENOS TEMPO DE CASAA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "QUADRA, SALÃO DE FESTA."
+    ],
+    "empresa3": [
+        "INOVA"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO POR QUE ALEGA QUE FOI DESIGNADA PARA UM LUGAR MUITO GRANDE PARA TRABALHAR SOZINHA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM O MARIDO E TEM UM FILHO DE 18 ANOS E UMA DE 27 ANOS. \r\nPONTO POSITIVO: PERSISTENTE\r\nPONTO NEGATIVO: GOSTA DE CONVERSAR E FALAR DE DETALHES.\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

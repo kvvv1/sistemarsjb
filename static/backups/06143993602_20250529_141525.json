@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1840"
+    ],
+    "nome_completo": [
+        "ELIANE BATISTA DA SILVA TEIXEIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33125120"
+    ],
+    "endereco": [
+        "RUA UBIRAJARA"
+    ],
+    "numero": [
+        "360"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "SÃO BENEDITO"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98288-7177"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1981-12-07"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06143993602"
+    ],
+    "cursos_realizados": [
+        "INFO: BÁSICO  - PLANILHA  E CADASTROS\r\n\r\n"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "HOSPITAL SANTA RITA - PORT/RECEPÇÃO\r\n\r\nTRABALHOU NO VERDE MAR COM VINHO E COMEÇOU A CURSA O CURSO DE SOMELIER. "
+    ],
+    "empresa1": [
+        "PRESTORH"
+    ],
+    "funcao1": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO DEVIDO A ATRASOS NO SALÁRIO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Recebia entrega\r\n\r\ncadastrava morados e prestador de serviços. \r\n\r\ncontrrole de acesso\r\n\r\nmonitoramento de caamera."
+    ],
+    "empresa2": [
+        "LM"
+    ],
+    "funcao2": [
+        "VENDEDORA"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POIS QUANDO NÃO BATIA A META O SALÁRIO CAI MUITO E DEVIDO A REGIÃO ( CENTRO)"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "Vendas"
+    ],
+    "empresa3": [
+        "LUMINE"
+    ],
+    "funcao3": [
+        "VENDEDORA "
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "A EMPRESA ENCERROU AS ATIVIDADES"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "Vendia e operava o caixa"
+    ],
+    "observacoes": [
+        "MORA COM OS PAIS\r\n\r\n TEM 3 FILHOS ( 23 19 E 13 ANOS)\r\n\r\nTEM BOA COMUNICAÇÃO. \r\n\r\nPONTO POSITIVO: PERSISTÊNCIA\r\n\r\nPONTO NEGATIVO: ANSIEDADE \r\n\r\nHOBBY: ACADEMIA.  "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "GABRIELA ALVES GONCALVES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33204148"
+    ],
+    "endereco": [
+        "Rua Lima"
+    ],
+    "numero": [
+        " 301"
+    ],
+    "complemento": [
+        "APT 301 BL 12"
+    ],
+    "bairro": [
+        "Suely"
+    ],
+    "cidade": [
+        "Vespasiano"
+    ],
+    "telefone": [
+        "(31) 99442-4885"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Ribeirão das Neves"
+    ],
+    "data_nasc": [
+        "1999-12-04"
+    ],
+    "idade": [
+        "25"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14763090607"
+    ],
+    "cursos_realizados": [
+        "TEM CURSO DE CUIDADORA DE IDOSOS."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "INSTITUTO HERMES PARDINI"
+    ],
+    "funcao1": [
+        "ASG- 20/05/2024- ATUAL (CUMPRINDO AVISO ATÉ 22/05/2025)"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "CONVERSOU PARA SER DEMITIDA POIS MORAVA EM BETIM E SE MUDOU PARA VESPASIANO."
+    ],
+    "salario1": [
+        "R$ 1.518,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DAS SALAS;\r\nTIRA LIXOS;\r\nLAVA REFEITÓRIOS E LABORATÓRIOS;\r\nNAO BATE MÁQUINA, LIMPEZA MANUAL;\r\nJA COBRIU NA RECEPÇÃO, TIRANDO FICHA DE PACIENTE NO TOTEM E TIRANDO EXAME."
+    ],
+    "empresa2": [
+        "SLT SERVICOS- EMPRESA DE EQUIPAMENTOS"
+    ],
+    "funcao2": [
+        "AUX DE LINHA DE PRODUCAO-03/2023-11/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS ERA EMPRESA DA FAMÍLIA E NAO ESTAVA DANDO CERTO."
+    ],
+    "salario2": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa2": [
+        "OFERENCIA PRODUTOS PARA CLIENTES E FAZIA ATENDIMENTO NO WHATSAPP."
+    ],
+    "empresa3": [
+        "SAPORE S.A- TRABALHAVA NO RESTAURANTE DA MAGNESITA"
+    ],
+    "funcao3": [
+        "OFICIAL DE SERVICOS DE COZINHA-09/2022-03/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS TROCARAM O SEU TURNO PARA O NOTURNO E ELA NAO PODERIA, ENTAO PREFERIU SAIR."
+    ],
+    "salario3": [
+        "R$ 1.305,23"
+    ],
+    "atividades_empresa3": [
+        "AUXILIAVA NA COZINHA;\r\nPREPARACAO DE ALIMENTOS."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nDESEJA VAGA DE ASG OU PORTARIA;\r\n2 FILHOS (9,3);\r\nMORA SOMENTE ELA E OS FILHOS- OS FILHOS FICAM NA CRECHE INTEGRAL;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS SE NECESSÁRIO;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

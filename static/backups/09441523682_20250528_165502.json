@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6188"
+    ],
+    "nome_completo": [
+        "RODRIGO NORBERTO DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31170670"
+    ],
+    "endereco": [
+        "261"
+    ],
+    "numero": [
+        "RUA BOLIVAR"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "UNIÃO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98220-5454"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "SP"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1990-05-23"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Sim"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09441523682"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "REAL COMERCIO "
+    ],
+    "funcao1": [
+        "CAIXA / 04/2021-09/2021"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS MUDOU DE CASA E IRIA FICAR DISTANTE"
+    ],
+    "salario1": [
+        "R$ 1.219,31"
+    ],
+    "atividades_empresa1": [
+        "ATENDIMENTO AO CLIENTE, FAZIA DEVOLUÇÕES, DAVA TREINAMENTO PARA NOVATOS "
+    ],
+    "empresa2": [
+        "ROMA PLUS "
+    ],
+    "funcao2": [
+        "OPERADOR DE CAIXA / 11/2018-02/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE PEDIU DESLIGAMENTO DEVIDO AO HORÁRIO, NÃO ESTAVA CONSEGUINDO CONCILIAR COM OS ESTUDOS "
+    ],
+    "salario2": [
+        "R$ 1.050,47"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO AO CLIENTE, FECHAVA O CAIXA, ABERTURA DO CAIXA, RECOLHIMENTO DE PRODUTOS DA LOJA / ESCALA: 6X1 / LOCAL: SANTA INES "
+    ],
+    "empresa3": [
+        "CONSERVO SERVIÇOS "
+    ],
+    "funcao3": [
+        "PORTEIRO / 06/2016-05/2017"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA PERDA DE SETOR "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "SETOR: FARMACIA VENDA NOVA / ESCALA: 12X36 - DIURNO E NOTURNO / CONTROLE DE PESSOAS, ENTREGADORES, ABERTURA DE PORTAS E PORTÕES, ATENDIMENTO TELEFONICO, ACOMPANHAVA AS ENTREGAS. "
+    ],
+    "observacoes": [
+        "/FILHOS: 0 \r\n/MORA SOZINHO \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? PASSE LIVRE - PCD \r\n/ INFORMATICA INTERMEDIARIO: WORD, EXCEL, DIGITAÇÃO MAIS LENTA \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

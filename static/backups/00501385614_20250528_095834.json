@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17355"
+    ],
+    "nome_completo": [
+        "MARIA LUIZA DE PADUA NEPOMUCENO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32140240"
+    ],
+    "endereco": [
+        "RUA BRAÚNA"
+    ],
+    "numero": [
+        "120"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "JARDIM LAGUNA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 99792-1598"
+    ],
+    "email": [
+        "luizapadua3164@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1972-11-25"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMÉDIO PARA PRESSÃO ALTA"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00501385614"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ANGRA SERVICOS- SUPERMERCADO"
+    ],
+    "funcao1": [
+        "ASG-2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DEMITIDA POR JUSTA CAUSA, CONTOU QUE BRIGOU COM COLEGA DE TRABALHO."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "RUI BARBOSA- CASA DE FAMILIA"
+    ],
+    "funcao2": [
+        "DOMESTICA-2019-2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "CONVERSOU PARA SER DESLIGADA"
+    ],
+    "salario2": [
+        "R$ 998,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "CONSERVADORA CONSERVO"
+    ],
+    "funcao3": [
+        "ASG-05/2017-02/2018"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS ESTAVA FALTANDO MUITO DEVIDO A PROBLEMAS DE SAÚDE DO SEU MARIDO."
+    ],
+    "salario3": [
+        "R$ 1.044,73"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NÃO É EX FUNCIONARIA;\r\n1 FILHA (35);\r\nMORA SOMENTE ELA E O MARIDO;\r\nSEM QUESTÃO DE SAUDE OU CIRURGIA AGENDADA;\r\nDISPONÍVEL PARA DOBRAS E HORAS EXTRAS;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FOI DEMITIDA POR JUSTA CAUSA NO ULTIMO EMPREGO POIS BRIGOU COM UMA COLEGA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

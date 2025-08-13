@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "CLAUDIA NICELIA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30660360"
+    ],
+    "endereco": [
+        "Rua Jeribá"
+    ],
+    "numero": [
+        "35"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Olaria (Barreiro)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98643-6572"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1972-09-05"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIOS PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00538335629"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "G4S- TRABALHOU EM BOSTON CIENTIFICA QUE FAZIA VALVULA PARA O CORACAO"
+    ],
+    "funcao1": [
+        "ASG-23/08/2023-14/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, DEVIDO A CORTE DE FUNCIONARIOS"
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "ERA BANHEIRISTA."
+    ],
+    "empresa2": [
+        "CRISTIANO CASA E CONSTRUCAO"
+    ],
+    "funcao2": [
+        "ASG- 06/2023-08/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "45"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA, SEGUNDO ELA NAO HOUVE UM MOTIVO, APENAS NAO QUISERAM RENOVAR O CONTRATO DE 45 DIAS."
+    ],
+    "salario2": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "QUALLY LIMPEZA"
+    ],
+    "funcao3": [
+        "ASG- 06/2021-07/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA, SEGUNDO ELA A ENCARREGADA NAO GOSTOU DO SERVIÇO DELA."
+    ],
+    "salario3": [
+        "R$ 5,58"
+    ],
+    "atividades_empresa3": [
+        "RECEBIA 5,58$ POR HORA TRABALHADA"
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDESEJA VAGAS DE SEG A SABADO SOMENTE;\r\nOUTRAS EXPERIENICAS: 1 ANO E 03 MESES COMO ASG NA CONSERVADORA FERNANDES;TURILESSA ASG POR 2 ANOS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nCANDIDATA TEM VARIAS EXPERIENCIAS EM QUE FICOU DE 1 A 2 ANOS, CONFERI NA SUA CTPS DIGITAL"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

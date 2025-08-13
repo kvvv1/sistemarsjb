@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1784"
+    ],
+    "nome_completo": [
+        "CLEIDIANE GOMES DE OLIVEIRA MARIO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30290450"
+    ],
+    "endereco": [
+        "RUA ITAMARATI"
+    ],
+    "numero": [
+        "35"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "CONJUNTO TAQUARIL"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98225-0599"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1984-07-30"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07783834663"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "2024 FICOU FAZENDO FAXINA - 1000 + BOLSA FAMÍLIA"
+    ],
+    "empresa1": [
+        "SERRA DO CABRAL - 2023"
+    ],
+    "funcao1": [
+        "AJUDANTE DE COZINHA"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO POR QUE A IRMA FALECEU E  ELA QUIS VOLTAR PARA BELO HORIZONTE"
+    ],
+    "salario1": [
+        "None"
+    ],
+    "atividades_empresa1": [
+        "Cortava verdura\r\n\r\ncortava carne\r\n\r\nlimpava a cozinha\r\n\r\ncortava verdura\r\n\r\n12x36 de 6 as 18"
+    ],
+    "empresa2": [
+        "KTM"
+    ],
+    "funcao2": [
+        "VARREÇÃO"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DEMITIDA POR QUE A EMPRESA PERDEU O SETOR. "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "Varia rua "
+    ],
+    "empresa3": [
+        "None"
+    ],
+    "funcao3": [
+        "None"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "MORA COM UM FIHO E TEM MAIS 3\r\n\r\nFILHOS ( 24, 22, 19 E 15 ANOS) \r\n\r\nFUMA 6 CIGARROS POR DIA.\r\n\r\nPONTO POSITIVO: CONVERSAR\r\n\r\nPONTO NEGATIVO: ESTRESSADA \r\n\r\nAPROVADA COM RESLVA, CONVERSAR COM A XENIA, INDICAÇÃO DO FLAVIO."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

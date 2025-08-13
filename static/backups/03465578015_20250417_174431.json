@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,JOVEM APRENDIZ ADMINISTRATIVO,PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "nome_completo": [
+        "TESTE 005"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31030360"
+    ],
+    "endereco": [
+        "Rua João Carlos"
+    ],
+    "numero": [
+        "1107"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Sagrada Família"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99553-1183"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        ""
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1900-01-01"
+    ],
+    "idade": [
+        "125"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Nenhuma"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03465578015"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "a"
+    ],
+    "empresa1": [
+        "a"
+    ],
+    "funcao1": [
+        "a"
+    ],
+    "tempo_permanencia1_anos": [
+        "01"
+    ],
+    "tempo_permanencia1_meses": [
+        "02"
+    ],
+    "tempo_permanencia1_dias": [
+        "03"
+    ],
+    "motivo_saida1": [
+        "a"
+    ],
+    "salario1": [
+        "R$ 1,23"
+    ],
+    "atividades_empresa1": [
+        "a"
+    ],
+    "empresa2": [
+        "a"
+    ],
+    "funcao2": [
+        "a"
+    ],
+    "tempo_permanencia2_anos": [
+        "01"
+    ],
+    "tempo_permanencia2_meses": [
+        "02"
+    ],
+    "tempo_permanencia2_dias": [
+        "03"
+    ],
+    "motivo_saida2": [
+        "a"
+    ],
+    "salario2": [
+        "R$ 1,23"
+    ],
+    "atividades_empresa2": [
+        "a"
+    ],
+    "empresa3": [
+        "a"
+    ],
+    "funcao3": [
+        "a"
+    ],
+    "tempo_permanencia3_anos": [
+        "01"
+    ],
+    "tempo_permanencia3_meses": [
+        "02"
+    ],
+    "tempo_permanencia3_dias": [
+        "03"
+    ],
+    "motivo_saida3": [
+        "a"
+    ],
+    "salario3": [
+        "R$ 1,23"
+    ],
+    "atividades_empresa3": [
+        "a"
+    ],
+    "observacoes": [
+        "aa"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "aaa"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

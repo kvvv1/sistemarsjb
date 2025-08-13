@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17374"
+    ],
+    "nome_completo": [
+        "ELIANE APARECIDA MARTINS FERREIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31610450"
+    ],
+    "endereco": [
+        "RUA RONALDO FELIPE DE SENA"
+    ],
+    "numero": [
+        "32"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "MINASCAIXA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98831-4124"
+    ],
+    "email": [
+        "elianeaparecidamartins56@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1965-01-25"
+    ],
+    "idade": [
+        "60"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "95604014672"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CARITAS BRASILEIRA"
+    ],
+    "funcao1": [
+        "AUX SERVICOS GERAIS- 07/2024-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS NAO SE ADAPTOU COM O RAMO DA EMPRESA."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "PEMSE"
+    ],
+    "funcao2": [
+        "OFICIAL DE SERVICOS GERAIS- 06/2018-29/12/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "6"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS PEDIU PARA SER DEMITIDA PARA RECEBER O ACERTO."
+    ],
+    "salario2": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "L&J"
+    ],
+    "funcao3": [
+        "VIRADERIA-08/2016-11/2017"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 1.150,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\nPCD- MOVIMENTO DO BRACO DIREIRO LIMITADO, ROTACAO DO BRACO LIMITADA;\r\n1 FILHO (18 ANOS);\r\nMORA SOMENTE ELA E O FILHO;\r\nDISPONIVEL PARA VAGAS DE SEG A SEXTA SOMENTE;\r\nCIENTE DO SALARIO E BENEFICIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATA TEM RESTRIÇÕES DE HORARIO, ALEM DISSO NAO CONSEGUE MOVIMENTAR BEM O BRACO DIREITO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

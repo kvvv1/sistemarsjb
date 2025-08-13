@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO,PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "9927"
+    ],
+    "nome_completo": [
+        "MATHEUS KENNEDY MOURA QUINTAO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30250423"
+    ],
+    "endereco": [
+        "255"
+    ],
+    "numero": [
+        "Rua Transversal"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "FAZENDINHA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99264-7974"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1996-06-15"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12426021608"
+    ],
+    "cursos_realizados": [
+        "CURSOU ED FISICA - TRANCO NO 3º PERIODO - POR QUESTÕES FINANCEIROS\r\nCURSO DE PORTARIA\r\nINFORMÁTICA\r\nEXCEL\r\nHIDRAULICA: MEDIO\r\nELETRICA: MEDIO"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "HOTEL ROYAL CENTER"
+    ],
+    "funcao1": [
+        "MANUTENÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "MUDOU A GERENCIA E OPTARAM POR REDUZIR O QUADRO DE MANUNTENÇÃO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "MANUTENÇÃO \r\nPORTARIA\r\nLIMPEZA\r\nALVEIRARIA\r\nPINTURA "
+    ],
+    "empresa2": [
+        "MANIPULART"
+    ],
+    "funcao2": [
+        "ATENDIMETNO"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU DEVIDO AO HORARIO E FALTA DE OPORTUNIDADE DE CRESCIMENTO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "CONFECCIONAVA MEDICAMENTO\r\nLANÇAMENTO SISTEMA NO COMPUTADOR\r\nATENDIMENTO VIA WPP "
+    ],
+    "empresa3": [
+        "OAKBERRY"
+    ],
+    "funcao3": [
+        "ATENDIMETNO"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU PARA PROCURAR OUTRAS OPORTUNIDADES "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "ELABORAVA COPO DE AÇAÍ\r\nCONFERIA ESTOQUE "
+    ],
+    "observacoes": [
+        "MORA SOZINHO\r\nFUMA 2 CIGARROS POR DIA. \r\nPONTO POSITIVO: COMPROMETIMENTO\r\nPONTO NEGATIVO: ANSIEDADE\r\nHOBBY: TREINAR - ACADEMIA\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

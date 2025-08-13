@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "6487"
+    ],
+    "nome_completo": [
+        "RODNEY CANDIDO DA SILVA BRAGA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30230160"
+    ],
+    "endereco": [
+        "46"
+    ],
+    "numero": [
+        "Rua Flor de Maio"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "NOSSA SENHORA DE FÁTIMA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98417-3026"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1996-11-18"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13626962695"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "ATUALMENTE ESTA AUTONOMO, LAVANDO CARROS, E COMO AJUDANTE DE PEDREIRO."
+    ],
+    "empresa1": [
+        "PARQUE GUANABARA"
+    ],
+    "funcao1": [
+        "OPERADOR DE BRINQUEDO-12/2021-03/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO, POIS TINHA INTERESSE EM IR PARA OUTRA EMPRESA QUE ACABOU NAO DANDO CERTO"
+    ],
+    "salario1": [
+        "R$ 1.400,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "KTM"
+    ],
+    "funcao2": [
+        "VERREDOR-02/2017"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS FOI CONTRATADO TEMPORÁRIO PARA TEMPORADA DE CARNAVAL"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO CONHECIA A JB; NUNCA HAVIA FEITO ENTREVISTA ANTERIORMENTE;\r\nCANDIDATO NAO TROUXE CURRICULO, NEM CTPS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATO QUER VAGAS DE PORTARIA E RECEPÇÃO SOMENTE;\r\nINFORMÁTICA BASICA: DIZ SABER APENAS ENTRAR EM SITES;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

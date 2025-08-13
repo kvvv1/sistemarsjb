@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18947"
+    ],
+    "nome_completo": [
+        "NIVALDO LEAO COSTA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30668650"
+    ],
+    "endereco": [
+        "Rua José Xavier Paulo"
+    ],
+    "numero": [
+        "88"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Santa Rita (Barreiro)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98860-1253"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Águas Formosas"
+    ],
+    "data_nasc": [
+        "1973-05-20"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02689927624"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SERTA SERVICOS- TRABALHAVA NA ESTACAO DE ENERGIA"
+    ],
+    "funcao1": [
+        "ASG> CAPINEIRO- 12/2021-17/02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE CONTRATO."
+    ],
+    "salario1": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa1": [
+        "RECEBIA INSALUBRIDADE;\r\nCAPINERO POR 1 ANO E 08 MESES, UTILIZAVA ROÇADEIRA;\r\nLAVAVA BANHEIRO E LIMPAVA ESCRITÓRIOS."
+    ],
+    "empresa2": [
+        "CONSERVADORA CAMPOS-  TRABALHAVA NA ESTACAO DE ENERGIA"
+    ],
+    "funcao2": [
+        "ASG- 08/2018-30/11/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PERCA DE LICITACAO E ELE ENTROU NA SERTA NOVAMENTE."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LAVAVA BANHEIRO E LIMPAVA ESCRITÓRIOS;\r\nBATIA MAQUINA ENCERADEIRA E LAVA E SECA."
+    ],
+    "empresa3": [
+        "SERTA SERVICOS- TRABALHAVA NA ESTACAO DE ENERGIA"
+    ],
+    "funcao3": [
+        "ASG-02/2016-18/08/2018"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PERCA DE LICITACAO E ELE ENTROU NA CAMPOS QUE ENTROU NA ESTACAO DE ENERGIA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "LAVAVA BANHEIRO E LIMPAVA ESCRITÓRIOS;\r\nBATIA MAQUINA ENCERADEIRA E LAVA E SECA."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHAS (MAIORES DE 21 ANOS);\r\nCASADO COM REGISTRO CIVIL- MORA SOMENTE ELE E A ESPOSA;\r\nFUMA 4 CIGARROS POR DIA- ALEGA FUMAR SOMENTE NO HORARIO DO ALMOÇO, NAO FUMA NO HORARIO DE TRABALHO DE JEITO NENHUM SEGUNDO ELE.\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nCIENTE DO SALARIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Warlley Martins"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

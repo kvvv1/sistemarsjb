@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "16313"
+    ],
+    "nome_completo": [
+        "CARLOS LEANDRO MACHADO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31650170"
+    ],
+    "endereco": [
+        "215"
+    ],
+    "numero": [
+        "Rua Antônio Ribeiro de Resende"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "JARDIM DOS COMERCIÁRIOS (VENDA NOVA)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97263-1381"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1973-03-26"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "86969900649"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR INCOMPLETO EM ADM- TRANCADO. \r\nCURSANDO TÉCNICO SEMIPRESENCIAL- ELETROTECNICA E SEGURANÇA DO TRABALHO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GRUPO DELTA- CONDOMINIO INCOFIDENTES"
+    ],
+    "funcao1": [
+        "VIGIA- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTA CUMPRINDO AVISO PRÉVIO ATUALMENTE, POIS A EMPRESA PERDEU CONTRATO NO CONDOMÍNIO."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO DE PESSOAS;\r\nMONITORAMENTO CFTV;\r\nACENDER E APAGAR LUZES E FAZER VIGILANCIA;\r\nCONTROLE DO ESTACIONAMENTO."
+    ],
+    "empresa2": [
+        "CONDOMINIO RESIDENCIAL SOLDADO WILSON TRINDADE"
+    ],
+    "funcao2": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU PARA SER DEMITIDO, POIS RECEBEU A PROPOSTA PARA IR PARA O INCONFIDENTES POIS A PROPOSTA SERIA MELHOR"
+    ],
+    "salario2": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "WL- EMPRESA DE VIGILANCIA"
+    ],
+    "funcao3": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS É PROFESSOR DE ARTES MARCIAIS E RECEBEU UMA PROPOSTA COMO ACESSOR DA FEDERAÇÃO."
+    ],
+    "salario3": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa3": [
+        "ESCOLTA ARMADA;\r\nVIGILANTE LIDER;\r\nLIDEROU EQUIPES DE VIGILANTES E ERA SUPERVISOR DE ROTAS."
+    ],
+    "observacoes": [
+        "JA CONHECIA A JB POIS SEMPRE TRABALHOU NA ÁREA; PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n3 FILHOS (29,23,16);\r\nMORA COM A ESPOSA E A FILHA MAIS NOVA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDESLOCAMENTO SERIA DE ÔNIBUS;\r\nNO FINAL DE SEMANA ELE SE LOCOMOVE DE CARRO;\r\nCANDIDATO TEM BOA COMUNICAÇÃO E BOA APRESENTAÇÃO PESSOAL.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

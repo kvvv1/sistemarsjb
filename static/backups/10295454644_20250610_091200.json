@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19004"
+    ],
+    "nome_completo": [
+        " ROSARIA MARIA DA PAZ SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30270-380"
+    ],
+    "endereco": [
+        "Rua Fluorina"
+    ],
+    "numero": [
+        "1430"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "Paraíso"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98295-6887"
+    ],
+    "email": [
+        "rosariamaria0887@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1987-08-15"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10295454644"
+    ],
+    "cursos_realizados": [
+        "Info: basico - digitar."
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Nossa casa"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Quer sair por não ter benefícios  "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "Atende paciente, entrada no sistema, serve almoço, limpa os ambientes"
+    ],
+    "empresa2": [
+        "GEMA ZANDANADI"
+    ],
+    "funcao2": [
+        "DOMESTICA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Pediu demissão devido aos maltrato que a aconteciam com as irmas"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "Almoço, limpava a casa, lavava as roupas, acompanhava em medico."
+    ],
+    "empresa3": [
+        "europa moda"
+    ],
+    "funcao3": [
+        "vendedora"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "20"
+    ],
+    "motivo_saida3": [
+        "alega que entrou para cobrir férias. "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "Atendimento ao público. "
+    ],
+    "observacoes": [
+        "Mora com 3 filhos de 19, 16 e 1 ano e 4 meses - tem rede de apoio (escolar e o filho ajuda) \r\ntem disponibilidade para inicio imediato. \r\ntem interesse no vila da serra\r\nnão tem problema em pegar dois ônibus. \r\nciente da localização e dos horários. (segunda a sábado)"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

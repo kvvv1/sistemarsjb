@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17616"
+    ],
+    "nome_completo": [
+        "FABRICIO SOUZA DE MENEZES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32816594"
+    ],
+    "endereco": [
+        "RUA LAGOA DOURADA"
+    ],
+    "numero": [
+        "491"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "QUINTAS SÃO JOSÉ (MELO VIANA)"
+    ],
+    "cidade": [
+        "ESMERALDAS"
+    ],
+    "telefone": [
+        "(31) 99301-7232"
+    ],
+    "email": [
+        "fabriciosouzamenezes54@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "TEÓFILO OTONI"
+    ],
+    "data_nasc": [
+        "1979-05-09"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03790724670"
+    ],
+    "cursos_realizados": [
+        "INFO: INTERMEDIÁRIO - EXCEL, NOTA FISCAL. \r\nCURSO DE VIGILANTE E ESCOLTA ARMADA - VALIDO ATE O FINAL DO ANO."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ANJOS DA GUARDA"
+    ],
+    "funcao1": [
+        "PORTEIRO NOTURNO"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER CONCILIAR"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "IDENTIFICA O MOTORISTA\r\nLANÇA NO CORPORATIVO DA EMPRESA"
+    ],
+    "empresa2": [
+        "GLOBAL"
+    ],
+    "funcao2": [
+        "CONTROALDOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "7"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE A EMPRESA DECRETOU FALENCIA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "TOP SERVIÇOS"
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PERDEU O SETOR PARA  O ANJOS DA GUARDA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "ANDERSON FERNANDES DE PAULA - MN - PORTARIA NOTURNA. \r\nMORA COM A ESPOSA E TEM 2 FILHOS ( 22 E 20 ANOS)"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "QUER CONCILIAR E FICOU AGRESSIVO QUANDO INFORMADO SOBRE NÃO PODER CONCILIAR."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

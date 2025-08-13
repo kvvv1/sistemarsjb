@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO PAMPULHA,REGIÃO VENDA NOVA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17634"
+    ],
+    "nome_completo": [
+        "LETICIA MARTINS DE LIMA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33170500"
+    ],
+    "endereco": [
+        "RUA FLOR DO CAMPO"
+    ],
+    "numero": [
+        "149"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "DUQUESA II (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98840-9533"
+    ],
+    "email": [
+        "letlima7@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1977-03-10"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03928583638"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ALUSERVES SERVIÇOS"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PERDEU O SETOR E ELA NÃO QUIS PASSAR PRA OUTRA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPAVA A PARTE ADMINISTRATIVA\r\nSALAS, MESAS.\r\nFEZ SERVIÇOS DE COPA"
+    ],
+    "empresa2": [
+        "CHERVENY APARTE HOTEL"
+    ],
+    "funcao2": [
+        "CAMARERIA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU DEVIDO A PANDEMIA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "ARRUMAVA O QUARTOS, ORGANIZAVA E LIMPEZA.\r\nLAVAR BANHEIRO, LIMPAR O QUARTO, ARRUMAR A CAMA."
+    ],
+    "empresa3": [
+        "ELMO CALÇADOS"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "EMPRESA TERCEIRIZOU O SERVIÇO DE LIMPEZA"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DA LOJA E AS VEZES FAZIA UMA FAXINA MAIS PESADA."
+    ],
+    "observacoes": [
+        "MORA COM UM FILHO DE 14 ANOS \r\nPONTO POSITIVO: TRANQUILA\r\nPONTO NEGATIVO: TEM DIFICULDADE EM FALAR NÃO. \r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS ATE O SETOR. \r\nDE ACORDO COM SALÁRIO E BENEFICIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

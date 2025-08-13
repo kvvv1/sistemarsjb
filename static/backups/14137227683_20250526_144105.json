@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7267"
+    ],
+    "nome_completo": [
+        " DANIEL GONCALVES PEREIRA DOS SANTOS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31845350"
+    ],
+    "endereco": [
+        "68"
+    ],
+    "numero": [
+        "Rua Edgar Bispo dos Santos"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "NOVO AARÃO REIS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99187-7758"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "2001-12-02"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14137227683"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EFICIENCIA SERVIÇOS"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS- JAN 2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS TRABALHA EM 2 EMPRESAS MEIO PERIODO E QUER NO MOMENTO UM EMPREGO MELHOR."
+    ],
+    "salario1": [
+        "R$ 750,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA 08:30 AS 12:30\r\nLIMPEZA DO SETOR DOS CORREIOS"
+    ],
+    "empresa2": [
+        "EXCLUSIVA SERVIÇOS"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS- JAN 2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "25"
+    ],
+    "motivo_saida2": [
+        "DESEJA SAIR POIS TRABALHA EM 2 EMPRESAS MEIO PERIODO E QUER NO MOMENTO UM EMPREGO MELHOR."
+    ],
+    "salario2": [
+        "R$ 750,00"
+    ],
+    "atividades_empresa2": [
+        "TRABALHA DE 14 AS 17H;\r\nLIMPEZA DO SETOR DOS CORREIOS"
+    ],
+    "empresa3": [
+        "POTENZA - TRABALHA NO CORREIOS"
+    ],
+    "funcao3": [
+        "AUX OPEP LOGISTICA- 03/10/2024 - 22/10/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "20"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS O SERVIÇO ESTAVA PESADO, SEGUNDO ELE."
+    ],
+    "salario3": [
+        "R$ 2.002,00"
+    ],
+    "atividades_empresa3": [
+        "CARREGAVA CAIXAS;\r\nAUXILIAVA A ORGANIZAÇÃO DO ESTOQUE."
+    ],
+    "observacoes": [
+        "NUNCA FEZ ENTREVISTA NA JB; NÃO É EX FUNCIONÁRIO;\r\nMORA SOZINHO;\r\nCANDIDATO ENVIOU A CTPS DIGITAL E FOI CONFERIDA ULTIMAS 5 EXPERIÊNCIAS, O CANDIDATO TEM  POUCA ESTABILIDADE;\r\nDESEJA UMA VAGA NA ÁREA DE PORTARIA OU RECEPÇÃO POIS QUER SAIR DA ÁREA DE LIMPEZA PARA TER MAIS TEMPO DE ESTUDAR;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "ROSELI DE ANDRADE RODRIGUES BRAGANCA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        " 31535050 "
+    ],
+    "endereco": [
+        "Rua Dante Grassi"
+    ],
+    "numero": [
+        "834"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Rio Branco"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99143-0281"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1978-12-18"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01479788660"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "CASA DE FAMILIA- 1 ANO E 02 MESES COMO CUIDADORA DE IDOSOS-11/2023-01/2025"
+    ],
+    "empresa1": [
+        "LABORATORIO SAO MARCOS"
+    ],
+    "funcao1": [
+        "ASG-06/2022-06/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS ELA TEVE COVID E PREFERIU SAIR DO TRABALHO."
+    ],
+    "salario1": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa1": [
+        "FAZIA CAFÉ;\r\nTIRAVA LIXO;\r\nLIMPAVA SALAS E BANHEIROS"
+    ],
+    "empresa2": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao2": [
+        "FAXINEIRA-18/03/2019-06/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS TEVE UM PROBLEMA DE FERIDA NO PÉ, QUE TROUXE PROBLEMAS A ELA, NA ÉPOCA, SEGUNDO ELA. POR ISSO PREFERIU SAIR."
+    ],
+    "salario2": [
+        "R$ 1.053,00"
+    ],
+    "atividades_empresa2": [
+        "FAZIA CAFÉ;\r\nLAVAVA BANHEIROS;\r\nRETIRAVA LIXO."
+    ],
+    "empresa3": [
+        "PADARIA PAMPULHA"
+    ],
+    "funcao3": [
+        "ATENDENTE- 01/12/2018-27/12/2018"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "26"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS SAIA DO EMPREGO TARDE E FOI ROUBADA."
+    ],
+    "salario3": [
+        "R$ 900,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nIZAURA- 2 ANOS- ASG- SAIU POIS A PADARIA FALIU ENTAO ELA FOI DESLIGADA;\r\nDISPONIVEL PARA HORAS EXTRAS;\r\nATUALMENTE ESTÁ SEM TRABALHAR DESDE O INICIO DO ANO QUANDO SAIU DA CASA DE FAMILIA, ONDE OLHAVA UM IDOSO- JANEIRO;\r\nTAMBEM TEM UMA RENDA EXTRA FAZENDO UNHA."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CONVIDADA PARA ETAPA COM GESTOR DIA 14/05 MAS NAO TEM INTERESSE POIS J"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

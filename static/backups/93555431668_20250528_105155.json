@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17386"
+    ],
+    "nome_completo": [
+        "MARIA NILDE GONCALVES DIAS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32687086"
+    ],
+    "endereco": [
+        "RUA DONA MARIA CÂNDIDA"
+    ],
+    "numero": [
+        "100"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "ALVORADA"
+    ],
+    "cidade": [
+        "BETIM"
+    ],
+    "telefone": [
+        "(31) 98268-9244"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "JACINTO"
+    ],
+    "data_nasc": [
+        "1967-05-16"
+    ],
+    "idade": [
+        "58"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "93555431668"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "IMPACTO- CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao1": [
+        "ZELADORA-18/03/2025- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "15"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS ESTA PEGANDO MUITO PESO, E SOZINHA."
+    ],
+    "salario1": [
+        "R$ 2.463,29"
+    ],
+    "atividades_empresa1": [
+        "RODA EM VARIOS SETORES;\r\nFAZIA LIMPEZA;\r\nACOMPANHA A EQUIPE;\r\nORIENTACAO E TREINAMENTO PARA A EQUIPE;"
+    ],
+    "empresa2": [
+        "IPIRANGA- TEATRO SESC"
+    ],
+    "funcao2": [
+        "ENCARREGADA- 09/2024-12/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A PERCA DE SETOR DA IPIRANGA NO SESC."
+    ],
+    "salario2": [
+        "R$ 2.302,14"
+    ],
+    "atividades_empresa2": [
+        "FAZIA LIMPEZA;\r\nACOMPANHA A EQUIPE;\r\nORIENTACAO E TREINAMENTO PARA A EQUIPE;"
+    ],
+    "empresa3": [
+        "PLANSUL PLANEJAMENTO- MINISTÉRIO PUBLICO"
+    ],
+    "funcao3": [
+        "ENCARREGADA- 05/2023-05/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A CONTRATACAO DE UMA NOVA PESSOA E POR ISSO DESLIGARAM A QUE ESTAVA A MENOS TEMPO, SEGUNDO ELA."
+    ],
+    "salario3": [
+        "R$ 2.762,46"
+    ],
+    "atividades_empresa3": [
+        "FAZIA LIMPEZA;\r\nACOMPANHA A EQUIPE;\r\nORIENTACAO E TREINAMENTO PARA A EQUIPE;"
+    ],
+    "observacoes": [
+        "VEIO INTERESSADA EM VAGAS DE ENCARREGADA DE LIMPEZA OU ZELADORA;\r\n3 FILHOS (43,40,39);\r\nSEM QUESTOES DE SAUDE- SEM CIRURGIA AGENDADA;\r\nOUTRA EXPERIENICA: 6 MESES CONSERVO;\r\nCIENTE DO SALARIO E BENEFÍCIOS"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

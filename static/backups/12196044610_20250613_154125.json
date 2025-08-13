@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19092"
+    ],
+    "nome_completo": [
+        "LUCAS RODRIGUES GONZAGA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30260420"
+    ],
+    "endereco": [
+        "Rua Doutor José Severino de Lima Júnior"
+    ],
+    "numero": [
+        "429"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "São Lucas"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98666-0770"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Caratinga"
+    ],
+    "data_nasc": [
+        "1993-08-05"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12196044610"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VERZANI & SANDRINI- TRABALHAVA EM SHOPPING"
+    ],
+    "funcao1": [
+        "AGENTE DE HIGIENIZACAO- 05/2024-05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "TROCARAM ELE PARA 12X36 DIA E ELE ERA NOTURNO ENTAO PEDIU DEMISSAO."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DAS ÁREAS DE ALIMENTACAO DO SHOPPING;\r\nBATIA MAQUINA;\r\nLIMPEZA DOS PISOS E MESAS."
+    ],
+    "empresa2": [
+        "MS PROMOCOES"
+    ],
+    "funcao2": [
+        "PROMOTOR DE VENDAS- 11/2023-01/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO, NAO SOUBE O MOTIVO."
+    ],
+    "salario2": [
+        "R$ 1.470,00"
+    ],
+    "atividades_empresa2": [
+        "ORGANIZACAO DE MERCADORIAS;\r\nVENDAS;\r\nATENDIMENTO."
+    ],
+    "empresa3": [
+        "SENDAS DISTRIBUIDORA"
+    ],
+    "funcao3": [
+        "AUX ACOUGUE- 05/2023-07/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS QUEBROU O DEDO E FICOU AFASTADO, QUANDO RETORNOU, FOI DESLIGADO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "MANIPULACAO DE CARNES;\r\nATENDIMENTO AO CLIENTE."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; VEIO POR RECOMENDACAO DA ESPOSA QUE TRABALHA NA JB- KATHRINE LIMA MOREIRA;\r\n3 FILHOS (10,7,2);\r\nMORA COM A COMPANHEIRA E OS FILHOS;\r\nFUMA 3 CIGARROS POR DIA EM MEDIA;\r\nINFORMATICA: BASICO, JA UTILIZOU, MAS POUCAS VEZES, SEGUNDO ELE;\r\nSEM QUESTOES DE SAUDE OU DE MOBILIDADE;\r\nTOTAL DISPONIBILIDADE DE HORARIO;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nCANDIDATO ESTAVA BEM VESTIDO, MAS TEM UMA COMUNICACAO MAIS SIMPLES, DARIA PARA SETORES PEQUENOS.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Warlley Martins"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

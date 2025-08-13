@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        ""
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17418"
+    ],
+    "nome_completo": [
+        "GRECIENE DA CONCEICAO SILVA DE JESUS"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "33202602"
+    ],
+    "endereco": [
+        "RUA SERRA DA PIEDADE"
+    ],
+    "numero": [
+        "40"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SERRA DOURADA"
+    ],
+    "cidade": [
+        "VESPASIANO"
+    ],
+    "telefone": [
+        "(31) 9508-2955"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "ÁGUA BOA"
+    ],
+    "data_nasc": [
+        "1976-12-20"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06068310612"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "JB CONSERVADORA- TRABALHOU EM CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao1": [
+        "ASG-08/07/2023-04/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO PARA MORAR EM OUTRO PAIS, IA SE MUDAR."
+    ],
+    "salario1": [
+        "R$ 1.440,40"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE ESCADAS, SALAO DE FESTAS E AREA EXTERNA;\r\nNAO BATIA MAQUINA;\r\nLIMPEZA MANUAL."
+    ],
+    "empresa2": [
+        "OIAPOQUE"
+    ],
+    "funcao2": [
+        "ASG-09/2019-02/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO PARA MORAR EM OUTRO PAIS, FOI A PRIMEIRA VEZ QUE FOI PARA FORA."
+    ],
+    "salario2": [
+        "R$ 1.329,00"
+    ],
+    "atividades_empresa2": [
+        "LAVAVA ESCADAS;\r\nBATIA MAQUINA;\r\nLIMPEZA DOS CORREDORES;\r\nRECOLHIA LIXO;"
+    ],
+    "empresa3": [
+        "CONCRETO EMPREENDIMENTO"
+    ],
+    "funcao3": [
+        "SERVENTE- 24/06/2013-09/07/2013"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "15"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO, POIS NAO SE ADAPTOU COM A ÁREA."
+    ],
+    "salario3": [
+        "R$ 780,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "TRABALHOU NA JB HÁ 1 ANO, PEDIU DESLIGAMENTO POIS FOI EMBORA DO BRASIL- SUPERVISOR RONALDO;\r\n2 FILHOS (MAIORES DE 21);\r\nMORA ATUALMENTE COM O COMPANHEIRO APENAS;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDA;\r\nDESLOCAMENTO DE ONIBUS- 1 HORA EM MÉDIA É OK PARA ELA;\r\nJA BATEU MAQUINA, JATEADORA, LAVA E SECA E ENCERADEIRA;\r\nOUTRA EXPERIENCIA: 1 ANO E 04 MESES NA IMPACTO-PEDIU DEMISSAO POIS FOI REMANEJADA PARA SETOR EM NOVA LIMA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA HORA EXTRA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

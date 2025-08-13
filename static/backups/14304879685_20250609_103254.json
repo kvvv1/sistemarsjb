@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18994"
+    ],
+    "nome_completo": [
+        "BRUNO MARTINS MIRANDA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32242450"
+    ],
+    "endereco": [
+        "Rua Moacir de Andrade"
+    ],
+    "numero": [
+        "128"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Parque Duval de Barros"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 99541-9355"
+    ],
+    "email": [
+        "brunosmartinsviverrr@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1997-11-05"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14304879685"
+    ],
+    "cursos_realizados": [
+        "Info: básico - registro, cadastro.\r\nCurso de vigilante  - não esta reciclado. \r\ncurso técnico - informatica"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "trabalhou informal durante 4 anos. \r\nperfect 2 anos 6 meses - Perdeeu o se"
+    ],
+    "empresa1": [
+        "Resolve"
+    ],
+    "funcao1": [
+        "Porteiro"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Quer sair por que alega que gosta de trabalhar como vigia"
+    ],
+    "salario1": [
+        "R$ 2.144,00"
+    ],
+    "atividades_empresa1": [
+        "Registrar entrada e saida de visitante \r\nguardar o patrimônio\r\nreceber encomenda\r\n2 torres "
+    ],
+    "empresa2": [
+        "Cintia"
+    ],
+    "funcao2": [
+        "Auxiliar loja"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Pediu demissão por trabalhar muito e receber pouco"
+    ],
+    "salario2": [
+        "R$ 1.300,00"
+    ],
+    "atividades_empresa2": [
+        "mostra equipamento, "
+    ],
+    "empresa3": [
+        "Manserve"
+    ],
+    "funcao3": [
+        "Oficia de denagrem"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "perdeu o contrato"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "fazia drenagem. "
+    ],
+    "observacoes": [
+        "mora com uma companheira (esta trabalhando ) e te uma filha ( 8 anos) - tem rede de apoio. \r\npega apenas um ônibus (1001/1000)\r\nquer vaga noturno por ja esta trabalhando noturno. \r\nnão se comunica bem, não desenvolveu durante a entrevista, falou pouco sobre suas experiências mesmo depois de ter sido confortado.\r\ntem barba, porte fisico médio.   "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "não se comunica bem, não desenvolveu durante a entrevista, falou pouco sobre suas experiências mesmo depois de ter sido confortado.\r\ntem barba, porte físico médio.   "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

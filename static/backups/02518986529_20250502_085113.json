@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "DELIANE NOGUEIRA SOUZA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33045170"
+    ],
+    "endereco": [
+        "Avenida Doutor Ângelo Teixeira da Costa"
+    ],
+    "numero": [
+        "452"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Frimisa"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 99897-1539"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "BA"
+    ],
+    "cidade_nasc": [
+        "Encruzilhada"
+    ],
+    "data_nasc": [
+        "1985-03-27"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "ESCITALOPRAN"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02518986529"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VERA LUCIA RODRIGUES"
+    ],
+    "funcao1": [
+        "EMPREGADA DOMÉSTICA-06/2014-02/2015"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS PRECISAVA DE FÉRIAS ANTES DE 01 ANO E A PATROA NAO QUIS CONCEDER."
+    ],
+    "salario1": [
+        "R$ 1.209,00"
+    ],
+    "atividades_empresa1": [
+        "LAVAVA, PASSAVA, COZINHAVA;\r\nLIMPEZA DA CASA."
+    ],
+    "empresa2": [
+        "CERA INGLEZA"
+    ],
+    "funcao2": [
+        "AUX DE PRODUCAO- 02/2014-03/2014"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS ELA PEGOU UMA GRIPE FORTE NA ÉPOCA, E ASSIM QUE SE RECUPEROU FOI DEMITIDA, SEGUNDO ELA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n2 FILHOS (12,9);\r\nMORA COM OS FILHOS E O MARIDO;\r\nDESDE 2015 TRABALHA COMO DIARISTA- RENDA MEDIA MENSAL DE 1500$;\r\nTEM 2 DIÁRIAS FIXAS EM CASA DE FAMÍLIA- LAVA, PASSA E COZINHA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FORA DO MERCADO DESDE 2015."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

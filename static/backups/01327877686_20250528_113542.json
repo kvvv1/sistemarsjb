@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17423"
+    ],
+    "nome_completo": [
+        "MAURICIO SANTOS COSTA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31060530"
+    ],
+    "endereco": [
+        "RUA ALGAS"
+    ],
+    "numero": [
+        "159"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "BOA VISTA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99136-7763"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1981-08-25"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01327877686"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "TAXI COMPANY"
+    ],
+    "funcao1": [
+        "MOTORISTA- 06/2019-06/2020"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS QUERIA TRABALHAR COMO UBER."
+    ],
+    "salario1": [
+        "R$ 1.260,00"
+    ],
+    "atividades_empresa1": [
+        "MOTORISTA DE TAXI"
+    ],
+    "empresa2": [
+        "SPE- OBRA"
+    ],
+    "funcao2": [
+        "PORTEIRO-01/2019-07/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A VAGA ERA TEMPORÁRIA SEGUNDO ELE ATÉ A OBRA DO PRÉDIO FINALIZAR."
+    ],
+    "salario2": [
+        "R$ 599,32"
+    ],
+    "atividades_empresa2": [
+        "VIGILANCIA DA OBRA."
+    ],
+    "empresa3": [
+        "INTERATIVA"
+    ],
+    "funcao3": [
+        "PORTEIRO- 01/09/2011-12/02/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA QUE ENTROU, CONTRATOU VIGILANTES E NAO TERIA MAIS PORTEIROS"
+    ],
+    "salario3": [
+        "R$ 787,00"
+    ],
+    "atividades_empresa3": [
+        "CONTROLE DE ACESSO;\r\nRECEPCAO NO CENTRO DE SAUDE."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; ENTROU NO SITE E VIU VAGAS DA JB;\r\n1 FILHO (9 ANOS);\r\nPERFIL PARA PORTEIRO OSTENSIVO;\r\nMORA COM A ESPOSA E O FILHO;\r\nSEM INFORMATICA, NUNCA UTILIZOU COMPUTADOR;\r\nPREFERENCIA 12X36 NOTURNO- DISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

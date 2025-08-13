@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13649"
+    ],
+    "nome_completo": [
+        "PALOMA FERREIRA DINIZ"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31872670"
+    ],
+    "endereco": [
+        "200"
+    ],
+    "numero": [
+        "Rua Izabel Glansman"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "MONTE AZUL"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97563-8072"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1994-03-19"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "AMOXILINA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11554645670"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MAPA CAFE ( ATUAL)"
+    ],
+    "funcao1": [
+        "ATENDENTE DE LANCHONTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR POR QUE TRABALHA DOMINGO E FERIADO E NEM SEMPRE A BABA TEM DISPONIBILIDADE PARA OLHAR O FILHOS."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "ATENDE CLIENTE\r\nFAZ CAFE\r\nSALGADOS\r\n"
+    ],
+    "empresa2": [
+        "SUPEMERCADO DIA"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU PORQUE A EMPRESA DECRETOU FALÊNCIA. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "ATENDIA CLIENTE\r\nOPERAVA CAIXA\r\nAUXILIAR A PADARIA\r\nREPONHA"
+    ],
+    "empresa3": [
+        "CINEART"
+    ],
+    "funcao3": [
+        "BOMBONIERE"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU POR QUE O FILHO NASCEU E ELA PEDIU PRA SER MANDADA EMBORA"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "BILHETERIA E BOMBONIEIRE. "
+    ],
+    "observacoes": [
+        "MORA COM 3 FILHOS ( 5, 6 E 8 ANOS) - REDE DE APOIO.\r\nPONTO POSITIVO: COMUNICATIVA. \r\nPONTO NEGATIVO: ANSIOSA\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ONIBUS\r\nHOBBY: LER - CONFIE.\r\nPREFERENCIA DE SEGUNDA A SÁBADO (44HRS)"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

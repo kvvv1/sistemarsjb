@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7426"
+    ],
+    "nome_completo": [
+        "GLEICELLE FERREIRA CONCALVES DOS SANTOS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31255160"
+    ],
+    "endereco": [
+        "244"
+    ],
+    "numero": [
+        " Rua Viana do Castelo "
+    ],
+    "complemento": [
+        "PRORPIO"
+    ],
+    "bairro": [
+        "SÃO FRANCISCO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99212-5991"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1997-01-17"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "ANTICONCEPCIONAL "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01844744698"
+    ],
+    "cursos_realizados": [
+        "INFO: BÁSICO - PLANILHA E WORD"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "BOTIPASAR"
+    ],
+    "funcao1": [
+        "CONFERENTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "CORTE DE GASTOS. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "ATENDA CLIENTE\r\nFAZIA TROCA DE PEÇAS\r\nATENDIA TELEFONE\r\nCONFERIA MERCADORIA\r\nEMBALAVA E DESPACHA\r\nRECEBIA MERCADORIA"
+    ],
+    "empresa2": [
+        "LWM"
+    ],
+    "funcao2": [
+        "CONFERENTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FOI DISPENSADA POR QUE NO SETOR SÓ TINHA HOMEM E O SUPERVISO QUERIA SÓ HOMEM "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "CONFERIA MERCADORIA \r\nSEPARAVA MERCADORIA "
+    ],
+    "empresa3": [
+        "SUPERMERCADOS BH"
+    ],
+    "funcao3": [
+        "ATENDENTE DE CAIXA"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO PARA IR PARA LWM - QUIS MUDAR DEVIDO AO RAMO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "ATENDIA CLIENTE\r\nREGISTRAVA MERCADORIA \r\n"
+    ],
+    "observacoes": [
+        "MORA COM A MÃE E TEM UMA FILHA ( 7 ANO) - TEM REDE DE APOIO\r\nPONTO POSITIVO: RESPONSÁVEL\r\nPONTO NEGATIVO: FALAR MENOS\r\nHOBBY: FICAR COM A FILHA.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

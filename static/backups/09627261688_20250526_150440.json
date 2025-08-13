@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7351"
+    ],
+    "nome_completo": [
+        "EDVAL DONILO SOUZA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32807102"
+    ],
+    "endereco": [
+        "295"
+    ],
+    "numero": [
+        "Rua das Jaboticabeiras"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "RETIRO"
+    ],
+    "cidade": [
+        "ESMERALDAS"
+    ],
+    "telefone": [
+        "(31) 99225-1003"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1989-02-02"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09627261688"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FRELANCESS- AJUDANTE DE PEDREIRO, ENTREGAS DE MERCADORIAS "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- MERCANTIL LAGUNA "
+    ],
+    "funcao1": [
+        "FRENTISTA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, DONO TINHA CONTRATADO PORQUE TAVA TENDO MUITO MOVIMENTO, E DE REPENTE INFORMARAM QUE O MOVIMENTO TAVA FRACO "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA 12X36- 10:00 AS 22:00 "
+    ],
+    "empresa2": [
+        "CONFECÇÃO EIRELLI (PAG MENOS) "
+    ],
+    "funcao2": [
+        "FISCAL DE LOJA "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, A MÃE ESTAVA DOENTE E PRECISOU CUIDAR DELA. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DA VAGA ATRAVES DE GRUPO DE EMPREGOS- \r\nDESEMPREGADO- 7 MESES \r\nCONHECIMENTO BÁSICO: INTERNET "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM CONHECIMENTO EM INFORMÁTICA, PERFIL SIMPLES, DIFICULDADE PARA ASSOCIAR AS INFORMAÇÕES.\r\nNÃO TROUXE A CTPS, NÃO SABE FALAR SOBRE AS INFORMAÇÕES; "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

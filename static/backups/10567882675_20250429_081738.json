@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        " TATIANA MACHADO RODRIGUES DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        " 30421-677"
+    ],
+    "endereco": [
+        "215"
+    ],
+    "numero": [
+        "Beco Aguiar"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "VENTOSA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99106-4339"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "ES"
+    ],
+    "cidade_nasc": [
+        "VILA VELHA"
+    ],
+    "data_nasc": [
+        "1991-04-07"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10567882675"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "BURITIS ESPAÇO KIDS"
+    ],
+    "funcao1": [
+        "COZINHEIRA- 08/2024-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS SAIU PARA BUSCAR VAGA QUE PAGUE MELHOR E COM MAIS BENEFÍCIOS (NAO TINHA V.A)"
+    ],
+    "salario1": [
+        "R$ 1.700,00"
+    ],
+    "atividades_empresa1": [
+        "PREPARAÇÃO DE ALIMENTOS;\r\nLIMPEZA DA COZINHA."
+    ],
+    "empresa2": [
+        "FUNCAÇÃO LUCAS MACHADO"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS- 06/2024-07/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA, NAO LEMBRA O MOTIVO"
+    ],
+    "salario2": [
+        "R$ 1.606,01"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "HOSPITAL SAO FRANCISCO DE ASSIS"
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA 12X36 E NAO SE ADAPTOU."
+    ],
+    "salario3": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONÁRIA; JA FEZ ENTREVISTA NA JB HÁ 11 MESES. SEGUNDO ELA;\r\n2 FILHOS (08 E 18 ANOS);\r\nMORA SOMENTE ELA E OS FILHOS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA HORAS EXTRAS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATA SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

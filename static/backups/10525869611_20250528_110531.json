@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12143"
+    ],
+    "nome_completo": [
+        "JAQUELINE LOPES DE PAIVA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30250030"
+    ],
+    "endereco": [
+        "RUA RITMO"
+    ],
+    "numero": [
+        "288"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SANTANA DO CAFEZAL"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99174-0066"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1991-10-03"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10525869611"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "FUNDAÇÃO OURO BRANCO- HOSPITAL"
+    ],
+    "funcao1": [
+        "AUXILIAR DE ROUPARIA- 09/05/2023-31/12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS SE MUDOU PARA BH, A EMPRESA ERA DE OURO BRANCO, ONDE ELA MORAVA."
+    ],
+    "salario1": [
+        "R$ 1.550,00"
+    ],
+    "atividades_empresa1": [
+        "RECEBIMENTO DE ROUPAS, ARMAZENAMENTO DAS ROUPAS E DISTRIBUIÇÃO DE ROUPAS NOS SETORES."
+    ],
+    "empresa2": [
+        "SUPERMERCADOS BH"
+    ],
+    "funcao2": [
+        "REPOSITORA-01/12/2021-21/05/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS O HORÁRIO ERA TARDE E ELA CHEGAVA EM CASA POR VOLTA DE 00HRS, ALEGA QUE JA SABIA QUE O HORÁRIO DE TRABALHOU SERIA ATÉ AS 22H MAS HAVIA DEMANDA DE HORA EXTRA VARIOS DIAS DO MES ENTÃO DEVIDO A ISSO ELA CHEGAVA EM CASA DEPOIS DAS 00HRS."
+    ],
+    "salario2": [
+        "R$ 1.312,00"
+    ],
+    "atividades_empresa2": [
+        "REPOSIÇÃO DE PRODUTOS NAS GONDOLAS."
+    ],
+    "empresa3": [
+        "LD SUCOS"
+    ],
+    "funcao3": [
+        "ATENDENTE- 02/2021-06/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS ALEGA QUE A LANCHONETE FECHOU E POR ISSO DESLIGOU AS FUNCIONARIAS."
+    ],
+    "salario3": [
+        "R$ 1.200,00"
+    ],
+    "atividades_empresa3": [
+        "ATENDIMENTO AO CLIENTES;\r\n\r\nFAZIA VITAMINAS, SUCOS;\r\n\r\nVENDIA SALGADOS."
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONÁRIA; NAO HAVIA FEITO ENTREVISTA NA JB ANTERIORMENTE;\r\n\r\n3 FILHOS (7,9,12);\r\n\r\nMORA COM O MARIDO E 2 FILHOS;\r\n\r\nA CANDIDATA DIZ SER UMA PESSOA PONTUAL, QUE NUNCA TEVE INIMIZADE NO TRABALHO, FAZ TUDO QUE É SOLICITADO A ELA, AJUDA SEMPRE QUE PRECISA, ATÉ MESMO SE PRECISAR EM OUTRO SETOR, GOSTA DE TRABALHAR COM OUTRAS PESSOAS.\r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\n\r\nBOA APRESENTAÇÃO PESSOAL, CANDIDATA MUITO EDUCADA, SIMPÁTICA, BOA COMUNICAÇÃO."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

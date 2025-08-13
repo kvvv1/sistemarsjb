@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "curriculo": [
+        "GERALDO SERGIO GONCALVES DOS SANTOS.pdf"
+    ],
+    "nome_completo": [
+        "GERALDO SERGIO GONCALVES DOS SANTOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31050165"
+    ],
+    "endereco": [
+        "Rua Souza Aguiar"
+    ],
+    "numero": [
+        "2166"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Caetano Furquim"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99810-2048"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1979-11-30"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06086324654"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "WCA- TRABALHAVA NO ZE DELIVERY"
+    ],
+    "funcao1": [
+        "REPOSITOR- 05/2022-08/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA SAIR DEVIDO A PROBLEMAS PESSOAIS."
+    ],
+    "salario1": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa1": [
+        "REPOSICAO DE MERCADORIAS."
+    ],
+    "empresa2": [
+        "ZAMEF"
+    ],
+    "funcao2": [
+        "SERVENTE DE OBRAS- 09/2019-06/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A TÉRMINO DE OBRA, SEGUNDO ELE."
+    ],
+    "salario2": [
+        "R$ 1.050,00"
+    ],
+    "atividades_empresa2": [
+        "AUXILIAR EM OBRAS;\r\nLIMPEZA DO LOCAL."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n2 FILHOS (21,14);\r\nMORA COM O PAI;\r\nFUMANTE- TEM MAL CHEIRO- ALEGA NAO FUMAR, MAS QUANDO FUMAVA ERA 10 A 12 CIGARROS POR DIA;\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FUMANTE- TEM MAL CHEIRO- ALEGA NAO FUMAR, MAS QUANDO FUMAVA ERA 10 A 12 CIGARROS POR DIA;\r\n"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

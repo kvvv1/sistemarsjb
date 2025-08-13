@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17513"
+    ],
+    "nome_completo": [
+        "TAINAN GONÇALVES JUSTINA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31050570"
+    ],
+    "endereco": [
+        "RUA LASSANCE"
+    ],
+    "numero": [
+        "444"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SÃO GERALDO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99290-9287"
+    ],
+    "email": [
+        "tainanjgoncalves@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1990-01-30"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09119924640"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao1": [
+        "REPOSITORA-04/2023-ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS TRABALHA DE DOM A DOM COM 1 FOLGA ESCALADA."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "REPOSICAO DE MERCADORIAS."
+    ],
+    "empresa2": [
+        "DROGARIA ARAUJO"
+    ],
+    "funcao2": [
+        "REPOSITORA- 01/2016- 04/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS NA ÉPOCA ESTAVA GRÁVIDA E OPTOU POR FICAR EM CASA."
+    ],
+    "salario2": [
+        "R$ 1.150,00"
+    ],
+    "atividades_empresa2": [
+        "REPOSITORA DE MERCADORIA"
+    ],
+    "empresa3": [
+        "CLINICA VETERINARIA"
+    ],
+    "funcao3": [
+        "BANHISTA DE ANIMAIS- 11/2012-02/2013"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO DEVIDO AO FALECIMENTO DA MÃE."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "DAVA BANHOS EM ANIMAIS."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA;\r\n1 FILHO (5 ANOS)- O FILHO FICA NA ESCOLA O DIA INTEIRO DE 08 AS 17H- O PAI BUSCA NA ESCOLA;\r\nDE 2019 A 2023 FICOU SEM TRABALHAR PARA FICAR COM O FILHO;\r\nMORA COM O ESPOSO E O FILHO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nA CANDIDATA ACREDITA QUE SEUS PONTOS DE DESTAQUE SEJAM SER PACIENTE, TER MUITA VONTADE DE APRENDER E SER MUITO COMUNICATIVA;\r\nALEGA QUE APESAR DE NAO TER EXPERIENCIA COMO ASG TEM TOTAL VONTADE DE APRENDER TUDO QUE FOR NECESSÁRIO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "DESISTIU DA VAGA EM PROCESSO DE ADMISSÃO DIA 15/04/2025 "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARCOS PAULO ALVES MARRIEL "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30451428"
+    ],
+    "endereco": [
+        "Beco Jatobá"
+    ],
+    "numero": [
+        "45"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Santa Sofia"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99342-5966"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1997-12-06"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12096737621"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao1": [
+        "REPOSITOR- 04/2024-30/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS ELE JA FEZ CIRURGIA DE HERNIA IGNAL EM 2023 E NAO PODE PEGAR PESO."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "REPOSICAO DE GONDOLAS;\r\n"
+    ],
+    "empresa2": [
+        "MEGA EXITO"
+    ],
+    "funcao2": [
+        "INSTALADOR DE GÁS-11/2022-02/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A VAGA ERA TEMPORÁRIA, SEGUNDO ELE."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "INSTALACAO DE GÁS DE OXIGENIO,"
+    ],
+    "empresa3": [
+        "BENASSI MINAS"
+    ],
+    "funcao3": [
+        "REPOSITOR"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS IRIA PRECISAR FAZER UMA CIRURGIA DE HÉRNIA ENTAO PREFERIU PEDIR PARA SAIR."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "REPOSITOR DE PRODUTOS NO SUPERMECADO."
+    ],
+    "observacoes": [
+        "VEIO POR RECOMENDACAO DO PAI QUE VIU VAGAS DA JB NA INTERNET;\r\nPRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n1 FILHO (1 ANO);\r\nATUALMENTE MORA SOMENTE COM OS AVÓS PATERNOS;\r\nFUMA 4 CIGARROS POR DIA, SEGUNDO ELE;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

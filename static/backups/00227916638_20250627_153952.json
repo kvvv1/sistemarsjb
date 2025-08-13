@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19353"
+    ],
+    "nome_completo": [
+        "CLAUDIA BARBOSA "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "RUA PADRE ORREIA DE ALMEIDA"
+    ],
+    "numero": [
+        "341"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SANTA EFIGENIA "
+    ],
+    "cidade": [
+        "BELO HORIZONTE "
+    ],
+    "telefone": [
+        "(31) 98695-6410"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1969-05-04"
+    ],
+    "idade": [
+        "56"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00227916638"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "INSINUANTE CONSERVACAO"
+    ],
+    "funcao1": [
+        "ASG-01/2024-21/06/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS RECEBIA APENAS 800$ E TRABALHAVA EM DOIS PREDIOS."
+    ],
+    "salario1": [
+        "R$ 800,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE ESCADAS, CORRIMOES, GARAGEM, LIMPEZA NA PORTARIA."
+    ],
+    "empresa2": [
+        "CAMARGO E VALLADARES"
+    ],
+    "funcao2": [
+        "SALGADEIRA-2013-2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "7"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DEMITIDA DEVIDO A PANDEMIA DA COVID."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "PRODUCAO DE SALGADOS"
+    ],
+    "empresa3": [
+        "ABIGAIL SOARES"
+    ],
+    "funcao3": [
+        "AJUDANTE DE SALGADEIRA"
+    ],
+    "tempo_permanencia3_anos": [
+        "9"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS ESTAVA COM FILHO PEQUENO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "AUXILIAVA NA PRODUCAO DE SALGADOS."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n2 FILHOS (21,21,27)\r\nMORA SOMENTE ELA E OS FILHOS;\r\nNUNCA BATEU MAQUINA;\r\nSEM RESTRICAO COM LIMPEZA PESADA;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nDISPONIVEL PARA HORAS EXTRAS;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nPERFIL BEM SIMPLES, NAO ENTENDE ALGUMAS PALAVRAS QUE É PERGUNTADA COMO \"O QUE É HORA EXTRA\", CONTUDO TEM BOM PERFIL DE ESTABILIDADE.\r\n "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

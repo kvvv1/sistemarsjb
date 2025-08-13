@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "JANAINA PIRES DOS SANTOS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33822805"
+    ],
+    "endereco": [
+        "Rua Dezoito"
+    ],
+    "numero": [
+        "14"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Liberdade"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 97174-2197"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1991-12-23"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01765314674"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONFIARE- TRABALHOU EM UMA CAFETERIA"
+    ],
+    "funcao1": [
+        "ASG-01/2023-02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA EM UM SETOR MUITO LONGE DE CASA."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DA CAFETERIA."
+    ],
+    "empresa2": [
+        "ENCOBRAS- EMPRESA DE ASFALTO"
+    ],
+    "funcao2": [
+        "AUX DE PRODUCAO-06/2021-12/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU PARA SER DEMITIDA, POIS TRABALHAVA NO SOL O DIA INTEIRO"
+    ],
+    "salario2": [
+        "R$ 0,01"
+    ],
+    "atividades_empresa2": [
+        "PRODUCAO DE ASFALTO."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\nNAO TROUXE CURRICULO E NEM CONSEGUIU ABRIR A CTPS- ANOTEI AS EXPERIENCIAS QUE A CANDIDATA LEMBROU APENAS\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "15430"
+    ],
+    "nome_completo": [
+        "BIANCA ALIOTE DE ASSIS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30626485"
+    ],
+    "endereco": [
+        "147"
+    ],
+    "numero": [
+        "Rua Odete Fernandes Campos"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "NOVO SANTA CECÍLIA (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99275-3473"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1984-05-03"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "PRESSÃO ALTA- INALAPRIL "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05758835617"
+    ],
+    "cursos_realizados": [
+        "RADIOLOGIA- TRANCADO 1° PERIODO (EAD) "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "DIARISTA- DELTA ( FREELANCES) "
+    ],
+    "empresa1": [
+        "- INSTITUTO MINEIRO DE ULTRASONOGRAFIA LTDA"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO, TEVE UM PROBLEMA PESSOAL, PRECISOU SAIR PARA RESOLVER. "
+    ],
+    "salario1": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa1": [
+        "VARREÇÃO, PASSAR, PANO, LIMPEZA DE SALAS, PREPARO CAFÉ, COLETA DE LIXOS, LIMPEZADA DE VIDROS. \r\n"
+    ],
+    "empresa2": [
+        "APRIGIO RESTAURANTE E LANCHONETE LTDA"
+    ],
+    "funcao2": [
+        "ATENDENTE/ LIMPEZA "
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, OPORTUNIDADE MELHOR NA INSTITUTO MINEIRO "
+    ],
+    "salario2": [
+        "R$ 1.100,00"
+    ],
+    "atividades_empresa2": [
+        "FICAVA NA COZINHA, CAIXA, LIMPEZA DO LUGAR "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "DESEMPREGADA- 10 MESES \r\n2 FILHAS ( 4,10 ANOS_ ESCOLA INTEGRAL, QUANDO NÃO ESTA NA ESCOLA FICARIA COM A MÃE/AVÓ \r\nEXPERIENCIA COM MAQUINARIOS DE HIGIENIZAÇÃO. \r\nDISPONIBILIDADE PARA INICIO IMEDIATO- HORAS EXTRAS. \r\nBOA COMUNICAÇÃO, BOA EXPERIENCIA, APRESENTAÇÃO PESSOAL. \r\nENTREVISTADA PELO JEFFERSON- FOI APROVADA PARA A VAGA 12X36, PREFERE 44 H SEMANAIS"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

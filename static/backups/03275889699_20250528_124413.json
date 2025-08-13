@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17447"
+    ],
+    "nome_completo": [
+        "ISSAMUS SANTOS SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33140-830"
+    ],
+    "endereco": [
+        "RUA INÁCIO LOYOLA DE OLIVEIRA"
+    ],
+    "numero": [
+        "71"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "MARIA ANTONIETA MELLO AZEVEDO (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98548-1027"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1976-09-10"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03275889699"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PLUMA TERCEIRIZACAO- TRABALHAVA PARA O MINISTÉRIO DA SAUDE"
+    ],
+    "funcao1": [
+        "ALMOXARIFADO- 2021-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE CONTRATO COM O MS."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "PLUMA TERCEIRIZACAO- TRABALHAVA PARA O MINISTÉRIO DA SAUDE"
+    ],
+    "funcao2": [
+        "ALMOXARIFADO- 2018-2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A MOTIVOS FINANCEIROS DA EMPRESA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "LOGOS ASSESSORIA"
+    ],
+    "funcao3": [
+        "ALMOXARIFADO -07/2017- 2018"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A EMPRESA FALIU MAS NAO RESCINDIU COM OS FUNCIONARIOS, ESTÁ COM O CONTRATO EM ABERTO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nBEBE DIARIAMENTE;\r\nMORA SOMENTE ELE E O PAI;\r\nCANDIDATO TEM COMUNICACAO RUIM;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDESEJA VAGAS DE ZELADOR SOMENTE, MAS SEM PERFIL PARA ZELADOR."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "CONTRATO EM ABERTO DEVIDO A RESCISAO INDIRETA;\r\nBEBE DIARIAMENTE;\r\nDESEJA VAGAS DE ZELADOR SOMENTE, MAS SEM PERFIL PARA ZELADOR."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

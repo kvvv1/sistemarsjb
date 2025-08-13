@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8431"
+    ],
+    "nome_completo": [
+        "KEILA MARQUES DE ALMEIDA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30620510"
+    ],
+    "endereco": [
+        "24"
+    ],
+    "numero": [
+        "Rua Jericó"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Barreiro"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 97237-4877"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1983-12-28"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06263562617"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EMPREGO ATUAL- RESTAURANTE SPIGA 23/09/2023"
+    ],
+    "funcao1": [
+        "COPEIRA "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTÁ QUERENDO SAIR PORQUE NÃO TEM BENEFICIOS "
+    ],
+    "salario1": [
+        "R$ 1.418,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA DE 08:00 AS 20:00- 12X36 \r\nLAVAÇÃO DE VASILHAS, TALHERES, PRATOS, TAÇAS, FAZ SUCO, ARRUMA AS COMIDAS- BUFFET \r\n"
+    ],
+    "empresa2": [
+        "COMERCIAL CAETER EIRELI 16/08/2022-07/02/2023"
+    ],
+    "funcao2": [
+        "AUXILIAR DE LOJA "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, PORQUE ARRUMOU NO HOSPITAL "
+    ],
+    "salario2": [
+        "R$ 1.378,72"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "CLINICA ODONTOLOGICA SANTA LUZIA 01/02/2019-14/07/2021"
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "DEMITIDA, EMPRESA FALIU "
+    ],
+    "salario3": [
+        "R$ 1.184,90"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "GRUPO DE EMPREGOS \r\nEMPREGADA ATUALMENTE- ESTÁ QUERENDO SAIR \r\nDISPONIBILIDADE PARA INICIO IMEDIATO - \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "DESISTIU DA VAGA NO DIA DE ASSINAR O CONTRATO DE TRABALHO  10/02"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

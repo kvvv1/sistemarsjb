@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "18921"
+    ],
+    "nome_completo": [
+        "GERALDO DE PAULA JUNIOR"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32310370"
+    ],
+    "endereco": [
+        "Rua Acácias"
+    ],
+    "numero": [
+        "2132"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Eldorado"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 97135-9707"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1970-07-08"
+    ],
+    "idade": [
+        "54"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "LOZARTANA PARA PRESSAO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "74487752604"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "TOP SERVICE SERVICOS- TRABALHOU NA VLI"
+    ],
+    "funcao1": [
+        "VIGIA- 07/08/2023-07/05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITACAO"
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "VIGILANCIA E RONDAS."
+    ],
+    "empresa2": [
+        "MAXCOR INDUSTRIA"
+    ],
+    "funcao2": [
+        "PORTEIRO- 03/2023-08/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A VAGA ERA FERISTA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "MODERNA INDUSTRIA"
+    ],
+    "funcao3": [
+        "PORTEIR"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "JA FEZ PROCESSO SELETIVO NA JB EM 2017 E FOI CHAMADO MAS OUTRA EMPRESA CHAMOU PRIMEIRO; NAO É EX FUNCIONARIO;\r\nPOSSUI UNIAO ESTÁVEL, NAO É CASADO COM REGISTRO;\r\nMORA SOMENTE ELE E A COMPANHEIRA;\r\nINFORMÁTICA BASICO;\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

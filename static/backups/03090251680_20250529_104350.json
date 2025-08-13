@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17504"
+    ],
+    "nome_completo": [
+        "ANDRE LUIZ PEREIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30250435"
+    ],
+    "endereco": [
+        "RUA SANTA RITA"
+    ],
+    "numero": [
+        "4416"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "FAZENDINHA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98624-2301"
+    ],
+    "email": [
+        "alp251206@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1976-11-16"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03090251680"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ENGESEG- FAZIA ESCOLTA ARMADA- FERROVIÁRIA"
+    ],
+    "funcao1": [
+        "VIGILANTE- 11/05/2022-14/03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "CONVERSOU PARA SER DESLIGADO POIS ERA VIGILANTE PATRIMONIAL E PASSOU PARA ESCOLTA ARMADA MAS NAO SE ADAPTOU"
+    ],
+    "salario1": [
+        "R$ 2.858,10"
+    ],
+    "atividades_empresa1": [
+        "ESCOLTA ARMADA EM LINHAS DE TREM."
+    ],
+    "empresa2": [
+        "PORTAL NORTE"
+    ],
+    "funcao2": [
+        "VIGILANTE- 03/2022-05/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A VAGA SER TEMPORARIA APENAS PARA COBRIR FÉRIAS."
+    ],
+    "salario2": [
+        "R$ 9,37"
+    ],
+    "atividades_empresa2": [
+        "RECEBIA 9,37 POR HORA TRABALHADA\r\nVIGILANCIA NO MINEIRINHO, TRT E CRB."
+    ],
+    "empresa3": [
+        "ANJOS DA GUARDA- TRABALHOU NO GALPAO DA MAGAZINE LUIZA"
+    ],
+    "funcao3": [
+        "VIGILANTE- 03/2018-05/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PERCA DE SETOR."
+    ],
+    "salario3": [
+        "R$ 1.669,28"
+    ],
+    "atividades_empresa3": [
+        "SEGURANCA DO PATRIMONIO;\r\nSEGURANCA DE PESSOAS;\r\nPRESERVACAO DO PATRIMONIO;\r\nREVISTAS NA PORTA DETECTORA DE METAL."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nDISPONIVEL PARA COMECAR A TRABALHAR DAQUI 2 MESES APENAS, POIS ESTA RECEBENDO SEGURO DESEMPREGO ATUALMENTE- FALTA 4 PARCELAS;\r\n2 FILHOS (21,23);\r\nMORA SOMENTE ELE E A ESPOSA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nINFORMÁTICA BASICA: HABITUADO A UTILIZAR O COMPUTADOR."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

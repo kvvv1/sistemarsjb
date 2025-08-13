@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "WANDERSON ERICK SOUZA ROCHA SILVA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "34012850"
+    ],
+    "endereco": [
+        "Rodovia MG-030"
+    ],
+    "numero": [
+        "2900"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Santa Rita"
+    ],
+    "cidade": [
+        "Nova Lima"
+    ],
+    "telefone": [
+        "(31) 98317-1585"
+    ],
+    "email": [
+        "wandersonerick605@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Nova Lima"
+    ],
+    "data_nasc": [
+        "1992-09-17"
+    ],
+    "idade": [
+        "32"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Obesidade"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12774372623"
+    ],
+    "cursos_realizados": [
+        "Vigilante\r\ntransporte de valores\r\nInfo: Avançado - Digitação, corew e word"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Conterplan"
+    ],
+    "funcao1": [
+        "Vigia"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "era organico e foi tercerizado"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "rondas e segurança dos bens\r\ncontrole de acesso - visual"
+    ],
+    "empresa2": [
+        "Anglo"
+    ],
+    "funcao2": [
+        "Vigia"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "perdeu o contrato"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "vigiava a obra durante a noite."
+    ],
+    "empresa3": [
+        "Equilibrio fitnes"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "Pediu demissão por que queria mudar de area"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "alimentava fornalha para a fundição de ferro "
+    ],
+    "observacoes": [
+        "mora com a esposa e não tem filhos\r\nponto positivo: boa comunicação\r\nponto negativo: perfeccionista\r\nnão tem problema em pegar dois ônibus ate o setor.  "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "sobrepeso. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

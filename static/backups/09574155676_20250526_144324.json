@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6792"
+    ],
+    "nome_completo": [
+        "JOSIANE CRISTINA DE ALMEIDA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30692170"
+    ],
+    "endereco": [
+        "130"
+    ],
+    "numero": [
+        "Rua Professor José Maurício"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "LINDÉIA (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98467-7206"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1985-10-01"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09574155676"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MARCOS ROCHA- LOJA DE ROUPA"
+    ],
+    "funcao1": [
+        "VENDEDORA- 2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS O CONTRATO ERA TEMPORÁRIO PARA FINAL DE ANO"
+    ],
+    "salario1": [
+        "R$ 1.639,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "CAMPOS SALES- TRABALHAVA NO CORREIOS"
+    ],
+    "funcao2": [
+        "OPERADORA DE CAIXA-04/2011-06/2012"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS NAO TINHA COM QUEM DEIXAR A FILHA."
+    ],
+    "salario2": [
+        "R$ 560,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DE VAGAS ATRAVÉS DE ADELOIR DO GALPÕES SINDI;\r\nNUNCA FEZ ENTREVISTA NA JB; NÃO É EX FUNCIONÁRIA;\r\n1 FILHA (13)\r\nMORA SOMENTE ELA E A FILHA;\r\nDE 2012 A 2024 ERA AUTONOMA, VENDENDO ROUPAS;\r\nJA TRABALHOU EM UMA LOJA DE CELULAR, POR 08 MESES, COMO VENDEDORA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATA FORA DO MERCADO DE TRABALHO;\r\nSEM PERFIL PARA AS VAGAS QUE DESEJA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

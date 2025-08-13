@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18479"
+    ],
+    "nome_completo": [
+        "JEAN CARLOS OLIVEIRA SANTOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33231048"
+    ],
+    "endereco": [
+        "Rua Pérola"
+    ],
+    "numero": [
+        "82"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Por do Sol"
+    ],
+    "cidade": [
+        "Lagoa Santa"
+    ],
+    "telefone": [
+        "(31) 99531-8086"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Pedro Leopoldo"
+    ],
+    "data_nasc": [
+        "1997-09-08"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14329686619"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR INCOMPLETO- TRANCADO NO CURSO DE DIREITO- AINDA SEM PREVISAO DE QUANDO VOLTA A ESTUDAR"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RESIDENCIAL GRAND PARK- CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao1": [
+        "VIGIA- 03/2024-ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA CONCILIAR, CASO A VAGA DE LAGOA SANTA SEJA MAIS INTERESSANTE ELE TERIA INTERESSE EM SAIR E VIR PARA A JB, ALEGA QUE IRÁ ANALISAR A PROPOSTA."
+    ],
+    "salario1": [
+        "R$ 1.656,00"
+    ],
+    "atividades_empresa1": [
+        "VIGILANCIA DO CONDOMINIO- QUE AINDA EM CONSTRUÇÃO;\r\nUTILIZA O COMPUTADOR PARA CONTROLE DE ACESSO E MONITORAMENTO CFTV."
+    ],
+    "empresa2": [
+        "PANIFICADORA"
+    ],
+    "funcao2": [
+        "REPOSITOR DE MERCADORIAS- 08/2023-09/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI UMA VAGA TEMPORÁRIA POIS ELE TRABALHAVA DE UBER E ESTAVA SEM CARRO."
+    ],
+    "salario2": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa2": [
+        "REPOSITOR DE PRODUTOS.\r\n"
+    ],
+    "empresa3": [
+        "PARANAIBA"
+    ],
+    "funcao3": [
+        "AÇOUGUEIRO-07/2021-02/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POR QUESTOES DE SAÚDE DELE NA ÉPOCA."
+    ],
+    "salario3": [
+        "R$ 1.383,00"
+    ],
+    "atividades_empresa3": [
+        "SEPARACAO DE CARNES;\r\nATENDIMENTO AOS CLIENTES."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nATUALMENTE MORA SOMENTE ELE E A ESPOSA;\r\nNAO TEM FILHOS;\r\nTRABALHA ATUALMENTE- 12X36 DE 18H AS 06H;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMÁTICA BASICA- HABITUADO A UTILIZAR O COMPUTADOR NO DIA A DIA;\r\nCANDIDATO TEM DISPONIBILIDADE PARA DOBRAS E HORAS EXTRAS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "TEM UM BOM PERFIL MAS SEM DISPONIBILIDADE DE HORARIO, QUER CONCILIAR COM O EMPREGO ATUAL. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

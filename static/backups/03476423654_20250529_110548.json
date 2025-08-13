@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17520"
+    ],
+    "nome_completo": [
+        "HARRISON ALFRED CAPTEIN"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31995265"
+    ],
+    "endereco": [
+        "RUA ARAÇÁ-DO-CAMPO"
+    ],
+    "numero": [
+        "31"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "PAULO VI"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99841-2312"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1976-04-07"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "TÉCNICO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03476423654"
+    ],
+    "cursos_realizados": [
+        "CURSO TECNICO COMPLETO EM SEGURANCA DO TRABALHO."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "BENASSI MINAS"
+    ],
+    "funcao1": [
+        "REPOSITOR- 11/12/2024- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS ENTROU TRABALHANDO DE 07 AS 15H E AGORA MUDARAM O HORARIO DELE PARA NOTURNO."
+    ],
+    "salario1": [
+        "R$ 1.700,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "C&A"
+    ],
+    "funcao2": [
+        "FISCAL- 10/10/2024- 06/12/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS TRABALHAVA DE DOM A DOMINGO COM 1 FOLGA ESCALADA"
+    ],
+    "salario2": [
+        "R$ 1.578,25"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "VITAL SEGURANCA"
+    ],
+    "funcao3": [
+        "TEC DE SEGURANCA DO TRABALHO-"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO NO PERIODO DE EXPERIENCIA DEVIDO A NAO TER SE ADAPTADO AO SERVICO DE TST."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\nDISPONIVEL PARA HORA EXTRA SE NECESSÁRIO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO NAO POSSUI ESTABILIDADE (VERIFIQUEI ULTIMAS 4 EXPERIENCIAS NA CTPS DIGITAL);"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

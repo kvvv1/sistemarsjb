@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18678"
+    ],
+    "nome_completo": [
+        "LEONARDO HENRIQUE GOULART ALCANTRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30692675"
+    ],
+    "endereco": [
+        "Avenida Expedito de Faria Tavares"
+    ],
+    "numero": [
+        "397"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "Jatobá (Barreiro)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98628-9472"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Betim"
+    ],
+    "data_nasc": [
+        "1998-08-04"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02088451609"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADOS BH "
+    ],
+    "funcao1": [
+        "FISCAL DE LOJA- 05/2022-12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "CONVERSOU PARA SER DEMITIDO, POIS A VAGA FICOU LONGE DE CASA, POIS ELE SE MUDOU, ALÉM DISSO ERA 6X1."
+    ],
+    "salario1": [
+        "R$ 1.844,00"
+    ],
+    "atividades_empresa1": [
+        "FISCAL DE PREVENCAO E PERDAS."
+    ],
+    "empresa2": [
+        "CONSORCIO AGUA PARAOPEBA"
+    ],
+    "funcao2": [
+        "AJUDANTE- 11/2020-11/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A ENCERRAMENTO DE CONTRATO."
+    ],
+    "salario2": [
+        "R$ 1.284,80"
+    ],
+    "atividades_empresa2": [
+        "AJUDANTE DE PEDREIRO;\r\nAJUDANTE DE CARGA;\r\nCARPINTARIA."
+    ],
+    "empresa3": [
+        "CONSTRUTORA ARTEPA"
+    ],
+    "funcao3": [
+        "AJUDANTE- 02/2020-04/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PANDEMIA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "AJUDANTE DE OBRA."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nCASADO COM REGISTRO CIVIL;\r\nMORA COM A ESPOSA- ESTÁ GRAVIDA;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

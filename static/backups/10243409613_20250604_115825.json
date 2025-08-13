@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18927"
+    ],
+    "nome_completo": [
+        "HIGOR FELIPE CARDOSO PEREIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32310380"
+    ],
+    "endereco": [
+        "Rua Mulungu"
+    ],
+    "numero": [
+        "314"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "Eldorado"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 99393-5593"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Jeceaba"
+    ],
+    "data_nasc": [
+        "1993-03-14"
+    ],
+    "idade": [
+        "32"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10243409613"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PROSEGUR "
+    ],
+    "funcao1": [
+        "MONITOR DE SEGURANCA- 12/2023-04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS O SETOR DE MONITORAMENTO QUE ELE ESTAVA FOI PARA SAO PAULO."
+    ],
+    "salario1": [
+        "R$ 2.990,00"
+    ],
+    "atividades_empresa1": [
+        "MONITORAMENTO DE BASES;\r\nCONFERENCIA DE ESCALAS DE VIGILANTE;\r\nCONTROLE DE ACESSO;"
+    ],
+    "empresa2": [
+        "ARAUJO"
+    ],
+    "funcao2": [
+        "FISCAL DE LOJA- 03/2023-12/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS SURGIU A VAGA NA PROSSEGUR."
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "FISCAL DE PREVENCAO E PERDAS"
+    ],
+    "empresa3": [
+        "SEGEX- TRABALHOU EM ORGAOS PUBLICOS, RODOVIARIA, CONDOMINIO"
+    ],
+    "funcao3": [
+        "VIGILANTE- 08/2020-08/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PERCA DE LICITACAO"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "VIGILANCIA E RONDAS"
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n1 FILHO (5 ANOS);\r\nMORA COM A COMPANHEIRA- SEU FILHO MORA COM A MÃE (OUTRO RELACIONAMENTO);\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nESTA RECEBENDO O SEGURO DESEMPREGO ATUALMENTE- MAS JA QUER INICIAR O TRABALHO CASO SEJA APROVADO\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

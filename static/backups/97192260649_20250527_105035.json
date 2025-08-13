@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17593"
+    ],
+    "nome_completo": [
+        "ADILSON GOMES DE SOUZA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30330360"
+    ],
+    "endereco": [
+        "RUA BOLÍVIA"
+    ],
+    "numero": [
+        "664"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "SÃO PEDRO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99671-7581"
+    ],
+    "email": [
+        "ag4498659@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1973-11-18"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "OMEPRAZOL"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "97192260649"
+    ],
+    "cursos_realizados": [
+        "INFO: DIGITAÇÃO - TEM DIFICULDADE PARA DIGITAR. \r\nNÃO TEM OUTROS CURSOS."
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MINAS TENIS CLUB"
+    ],
+    "funcao1": [
+        "APOIO SOCIAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "NÃO SE ADAPTOU - FOI DESLIGADO NO PERÍODO DE EXPERIÊNCIA."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "LAVAR BANHEIRO,\r\nHORÁRIO DE ALMOÇO DA PORTARIA."
+    ],
+    "empresa2": [
+        "PERSONALITE"
+    ],
+    "funcao2": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POR QUE TINHA QUE VIAJAR"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "FOTO DO HIDROMETRO E COLOCAVA NO SISTEMA"
+    ],
+    "empresa3": [
+        "MITRA"
+    ],
+    "funcao3": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POR QUE FOI COLOCADO  PORTARIA ELETRONICA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA E TEM FILHOS ( 27,26,18 E 14 ANOS)\r\nPONTO POSITIVO; PRESTATIVO\r\nPONTO NEGATIVO:  NÃO QUIS DIZER."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

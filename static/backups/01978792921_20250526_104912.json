@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18664"
+    ],
+    "nome_completo": [
+        " EVALDO HEY"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34600065"
+    ],
+    "endereco": [
+        "Rua Almenara"
+    ],
+    "numero": [
+        "171"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 97561-2197"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "PR"
+    ],
+    "cidade_nasc": [
+        "Curitiba"
+    ],
+    "data_nasc": [
+        "1976-10-26"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01978792921"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR INCOMPLETO EM ADM- NAO TEM INTERESSE EM VOLTAR"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RDW"
+    ],
+    "funcao1": [
+        "AUX ADM-15/04/2024-03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A EMPRESA FECHOU DEVIDO A PERCA DE CONTRATOS."
+    ],
+    "salario1": [
+        "R$ 2.420,00"
+    ],
+    "atividades_empresa1": [
+        "ADMINISTRADOR- FAZIA ATIVIDADES DE RH, EMISSAO DE NOTA, CONTRATAÇÃO, FAZIA PEDIDOS."
+    ],
+    "empresa2": [
+        "WOODS BAR"
+    ],
+    "funcao2": [
+        "OP DE CAIXA-07/2007-04/2018"
+    ],
+    "tempo_permanencia2_anos": [
+        "11"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A EMPRESA FECHOU."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "FAZIA FECHAMENTO DE CAIXA;\r\nLANCAMENTO DE PRODUTOS;\r\nLANCAMENTO DE CLIENTES;\r\nLANCAMENTO DE NOTAS"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VIU VAGAS DA JB NA INTERENT;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nMORA COM A COMPANHEIRA- NAO É CASADO COM REGISTRO;\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

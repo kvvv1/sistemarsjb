@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "ADRIANA RODRIGUES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33809022"
+    ],
+    "endereco": [
+        "Alameda Cegonhas"
+    ],
+    "numero": [
+        "404"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Jardim Colonial"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 99989-0253"
+    ],
+    "email": [
+        "não"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1974-12-18"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "Pressão"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06437731699"
+    ],
+    "cursos_realizados": [
+        "Não"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Planejar"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Perdeu o setor "
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "limpava os leitos\r\ncorredores\r\nhigienizava camas\r\nenceradeira"
+    ],
+    "empresa2": [
+        "Vera"
+    ],
+    "funcao2": [
+        "domestica"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "A idosa foi internada e ela foi dispensada"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "lavava, cozinhava, passava e cuidava da idosa"
+    ],
+    "empresa3": [
+        "padaria augusto de lima"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Foi desligada"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "lavava vasilha\r\ntanque\r\nchão\r\nbanheiro"
+    ],
+    "observacoes": [
+        "tem disponibilidade para a vaga de apoio. \r\nmora com o companheiro e tem 3 filhas ( 22, 31, 27)\r\nfuma dois cigarros por dia ponto positivo: tranquila\r\nponto negativo: alega que não tem nada que precisa melhorar. \r\nnão tem problema em pegar dois onibus ate o setor. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

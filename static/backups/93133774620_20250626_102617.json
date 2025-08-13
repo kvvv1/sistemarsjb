@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "SEBASTIAO SANTOS PINHEIRO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32220190"
+    ],
+    "endereco": [
+        "Rua José do Patrocínio"
+    ],
+    "numero": [
+        "118"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Jardim Industrial"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 99315-9731"
+    ],
+    "email": [
+        "sebastiaosantospinheiro577@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Coração de Jesus"
+    ],
+    "data_nasc": [
+        "1964-01-20"
+    ],
+    "idade": [
+        "61"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "metiformina"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "93133774620"
+    ],
+    "cursos_realizados": [
+        "Info: não tem conhecimento. "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "tem casa de aluguel e tem feito bico."
+    ],
+    "empresa1": [
+        "ints"
+    ],
+    "funcao1": [
+        "Porteiro"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "redução de quadro"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "ex- colaborador - 2015 \r\ntem 8 meses que esta desempregado. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "sem perfil, ma comunicação, sobrepeso."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

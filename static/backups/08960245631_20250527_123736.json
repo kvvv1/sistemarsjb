@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17635"
+    ],
+    "nome_completo": [
+        "ERICA CAETANO DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33205088"
+    ],
+    "endereco": [
+        "RUA ANTÔNIO MAMEDES"
+    ],
+    "numero": [
+        "701"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "JEQUITIBÁ"
+    ],
+    "cidade": [
+        "VESPASIANO"
+    ],
+    "telefone": [
+        "(31) 98860-7909"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1981-12-24"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08960245631"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONFIARE ADMINISTRADORA- CONDOMINIO"
+    ],
+    "funcao1": [
+        "ASG- 05/04/2025- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "12"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS ESTA SE SENTINDO SOBRECARREGADA, ALEGA QUE FAZ O SERVIÇO DO ZELADOR, AO SER QUESTIONADA QUAL? - \"LAVO LIXEIRAS\""
+    ],
+    "salario1": [
+        "R$ 7,50"
+    ],
+    "atividades_empresa1": [
+        "RECEBE 7,50$ POR HORA\r\nLIMPA QUADRAS, PISCINA E SALAO DE FESTAS;\r\nLAVACAO DOS BLOCOS, VARRECAO DO PÁTIO;"
+    ],
+    "empresa2": [
+        "TOP SERVICE- TRABALHAVA NA FIAT"
+    ],
+    "funcao2": [
+        "ASG- 05/2024-07/01/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A EMPRESA ESTAVA FAZENDO CORTE DE FUNCIONARIO E ELA CONVERSOU PARA ENTRAR NO CORTE, POIS A MÃE ESTAVA DOENTE."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA PESADA- GALPÃO DE PEÇAS;\r\nFAZIA CAFÉ;"
+    ],
+    "empresa3": [
+        "HOSPITAL MATER DEI S.A"
+    ],
+    "funcao3": [
+        "AUXILIAR DE HIGIENIZACAO-03/2024-05/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS SURGIU A VAGA NA TOP SERVICE."
+    ],
+    "salario3": [
+        "R$ 1.460,01"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTEVISTA NA JB; NAO É EX FUNCIONARIA;\r\nDISPONIVEL PARA HORAS EXTRAS;\r\n1 FILHA (13 ANOS)- FICA COM A AVÓ;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE, CONFERIR ULTIMAS 5 EXPERIENICAS NA CTPS E EM APENAS 1 FICOU 09 MESES, O RESTANTE FICOU 2/3 MESES."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

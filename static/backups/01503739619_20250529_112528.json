@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "9239"
+    ],
+    "nome_completo": [
+        "MAURICIO RODRIGUES MATOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        " 34400-000"
+    ],
+    "endereco": [
+        "101"
+    ],
+    "numero": [
+        " Rua Amapá"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "AGUA LIMPA "
+    ],
+    "cidade": [
+        "RAPOSOS"
+    ],
+    "telefone": [
+        "(31) 99761-5896"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "JEQUITINHONHA"
+    ],
+    "data_nasc": [
+        "1974-05-22"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01503739619"
+    ],
+    "cursos_realizados": [
+        "CURSO DE PORTARIA \r\nINFO: BÁSICO - DIGITAÇÃO, CONFECÇÃO DE CURRICULO"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COND MIRANTE DO SOL "
+    ],
+    "funcao1": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "REDUÇÃO DE QUADROS"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ELÉTRICA\r\nALVENARIA\r\nHIDRÁULICA\r\nRECOLHIA O LIXO\r\nPINTURA\r\n"
+    ],
+    "empresa2": [
+        "NOBREGA E PIMENTA"
+    ],
+    "funcao2": [
+        "PEDREIRO ALVENARIA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU PARA ENTRAR EM OUTRO EMPREGO E O OUTRO EMPREGO ACABOU NÃO O CONTRATANDO POR MOTIVOS ADMINISTRATIVOS. "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "PARTICIPOU DA CONSTRUÇÃO DO RESERVATÓRIO DE MINEIRO \r\nDA ANGLO GOLD."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM UMA COMPANHEIRA QUE TEM UNIÃO ESTÁVEL ( NÃO ESTA TRABALHANDO) NO CARTÓRIO E FILHOS ( 19 E 27 ANOS)\r\nPONTO POSITIVO: PERSISTENTE\r\nPONTO NEGATIVO: CONSIDERA QUE ELE SE ACOMODA.\r\nHOBBY: ANDAR DE BICICLETA - ANDA AOS FINAIS DE SEMANA.\r\nACREDITA QUE SUA  EXPERIÊNCIA É O DIFERENCIAL \r\nFEITO O TESTE DE INFORMATICA, APRESENTA NOÇÕES BÁSICAS. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

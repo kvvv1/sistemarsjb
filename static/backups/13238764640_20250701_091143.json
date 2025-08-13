@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19438"
+    ],
+    "nome_completo": [
+        "LUCAS DUARTE SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30620320"
+    ],
+    "endereco": [
+        "Rua Fernandes de Moura"
+    ],
+    "numero": [
+        "225"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Milionários (Barreiro)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99514-1996"
+    ],
+    "email": [
+        "Lucasdsantos96@icloud.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1996-07-27"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13238764640"
+    ],
+    "cursos_realizados": [
+        "Curso de informatica básica - digitação, word e excel. \r\ncurso de portaria - 2015 - 2 dias."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "Motorista de aplicativo e arbitro de futebol "
+    ],
+    "empresa1": [
+        "Anjos da Guarda"
+    ],
+    "funcao1": [
+        "Controlador de acesso"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Pediu demissão por que alega que não estava tendo apoio da supervisão, o rendimento atrasava e tiveram promessas que não foram cumpridas "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "Controlava o acesso e saída dos pacientes do hospital.  recebia a liberação do medico com isso, deixava os paciente sair."
+    ],
+    "empresa2": [
+        "Sofir do brasil"
+    ],
+    "funcao2": [
+        "Porteiro"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Pediu demissão para ir para o anjos da guarda."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "recebia caminhão de fim de turno \r\nanotava km, \r\npegava liberação para pegar chave dos caminhões\r\nregistro feito em prancheta.\r\n"
+    ],
+    "empresa3": [
+        "La ville"
+    ],
+    "funcao3": [
+        "porteiro"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "entrou para cobrir férias. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "férias da portaria:\r\nintervia na falta do controle do morador \r\ncomunicação feita via wpp\r\nrecebia encomenda\r\nregistrava entrada e visitante e prestador de serviços no computador. \r\nférias como zelador:\r\nlimpeza da pscinas \r\npequenos reparos\r\nlimpeza da academia\r\nlimpeza de jardim\r\npodava arvore\r\n\r\n"
+    ],
+    "observacoes": [
+        "Quer vaga noturna por que se adpta melhor - consegue ficara a noite toda acordado - consegue trocar o dia pela noite. \r\nmora sozinho\r\ncaso seja aprovado irá de meios próprios.\r\nciente que não temos auxilio combustivel "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

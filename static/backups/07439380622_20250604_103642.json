@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO LESTE,REGIÃO NORTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1545"
+    ],
+    "nome_completo": [
+        "JOAO CARLOS GUIMARAES SILVA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31742606"
+    ],
+    "endereco": [
+        "RUA DIMAS LOURENÇO LUCINDO"
+    ],
+    "numero": [
+        "31"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "JARDIM FELICIDADE"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99263-1320"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "RJ"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1986-11-20"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07439380622"
+    ],
+    "cursos_realizados": [
+        "Info: basico - cadastro"
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "GT SERVIÇOS "
+    ],
+    "funcao1": [
+        "PORTARIA "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "None"
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        "ADICIONAL NOTURNO. "
+    ],
+    "empresa2": [
+        "None"
+    ],
+    "funcao2": [
+        "None"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "None"
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "None"
+    ],
+    "funcao3": [
+        "None"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "/OUTRO NUMERO PARA CONTATO: 319 85313277 - FERNANDA \r\n/FILHOS 4 (17, 10, 5, 7 MESES) \r\n/MORA COM ESPOSA E FILHOS\r\n/ATUALMENTE TRABALHA? SIM, INTENÇÃO DE CONCILIAR \r\n\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS \r\n\r\n/JÁ FOI FUNCIONÁRIO NA JB? \r\n\r\n/VOCÊ ESTÁ EM OUTROS PROCESSOS SELETIVOS? \r\n\r\n/TEM VEÍCULO PRÓPRIO? \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "DESEJA CONCILIAR - COMPLEMENTAR A RENDA / NÃO DEMOS SEGUIMENTO COM A ENTREVISTA. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19119"
+    ],
+    "nome_completo": [
+        "GUTEMBERG DA SILVA SOUZA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30622040"
+    ],
+    "endereco": [
+        "Rua Antônio Praça Piedade"
+    ],
+    "numero": [
+        "40"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Araguaia"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99186-8146"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Contagem"
+    ],
+    "data_nasc": [
+        "1983-01-10"
+    ],
+    "idade": [
+        "42"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06035836607"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "BENASSI MINAS"
+    ],
+    "funcao1": [
+        "REPOSITOR- 09/2024-12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITACAO."
+    ],
+    "salario1": [
+        "R$ 1.700,00"
+    ],
+    "atividades_empresa1": [
+        "REPOSITOR DE HORTIFRUTI."
+    ],
+    "empresa2": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao2": [
+        "AUXILIAR DE AÇOUGUE- 07/2024-09/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU PARA SER DESLIGADO POIS QUERIAM MUDA-LO DE SETOR E ELE NAO PODERIA DEVIDO A TROCA DE HORARIO."
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "MULTI PRO BRASIL"
+    ],
+    "funcao3": [
+        "ASG- 06/2024-07/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGA"
+    ],
+    "salario3": [
+        "R$ 1.541,36"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n1 FILHA (12 ANOS);\r\nCASADO COM REGISTRO CIVIL- MORA COM A ESPOSA E 2 ENTEADOS;\r\nFUMA 5 CIGARROS POR DIA- NAO FUMA EM HORARIO DE TRABALHO TRANQUILAMENTE, SEGUNDO ELE;\r\nNAO TEM QUESTOES DE SAUDE;\r\nDISPONIBILIDADE TOTAL DE HORARIO;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

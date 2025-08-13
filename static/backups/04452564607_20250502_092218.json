@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "VALDINEI DA SILVA OLIVEIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "N/s"
+    ],
+    "endereco": [
+        "João Fernandes de Oliveira "
+    ],
+    "numero": [
+        "150"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "Planalto "
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99281-2225"
+    ],
+    "email": [
+        "vysilvaolivera@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Serro"
+    ],
+    "data_nasc": [
+        "1976-10-05"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04452564607"
+    ],
+    "cursos_realizados": [
+        "INfo: basico - digitação\r\nhidráulica: trocar cano, emenda,\r\nEletrica: tomada, chuveiro."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "Edifício marina - zelador - 15 anos."
+    ],
+    "empresa1": [
+        "GPS (atual)"
+    ],
+    "funcao1": [
+        "Vigia"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "quer sair devido ao salário"
+    ],
+    "salario1": [
+        "R$ 520,00"
+    ],
+    "atividades_empresa1": [
+        "dar entrada e nota, registrar entrada e saida de moradores, receber encomenda."
+    ],
+    "empresa2": [
+        "Lar de idosos ( olho d agua)"
+    ],
+    "funcao2": [
+        "cuidador"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "pediu demissão por que foi promovido em uma escala 44hrs"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "medicamento, transferência de idoso para hospitais."
+    ],
+    "empresa3": [
+        "Multimoda"
+    ],
+    "funcao3": [
+        "vendor"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "saiu devido a pandemia. "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "mora com um companheiro e tem dois filhos ( 27 e 23 anos)\r\nponto positivo: responsável \r\nPonto negativo: não ter estudado. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

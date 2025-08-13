@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17660"
+    ],
+    "nome_completo": [
+        "CIBELE RIBEIRO DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31872350"
+    ],
+    "endereco": [
+        "RUA SERRA FORMOSA"
+    ],
+    "numero": [
+        "60"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "RIBEIRO DE ABREU"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97401-8605"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1984-02-18"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07185394600"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "INSTITULO ELO"
+    ],
+    "funcao1": [
+        "SOCIOEDUCADORA> COORDENADORA- 11/2023-02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA DEVIDO A TROCA DE GESTÃO"
+    ],
+    "salario1": [
+        "R$ 2.415,00"
+    ],
+    "atividades_empresa1": [
+        "FISCALIZACAO DE ADOLESCENTES NA PENITENCIÁRIA DE MENORES;\r\nFAZIA RELATÓRIOS DE ENTRADAS E SAIDAS E ESCOLTAS NO COMPUTADOR E NO LIVRO;"
+    ],
+    "empresa2": [
+        "COLEGIO VIMASA- COLLEGIUM"
+    ],
+    "funcao2": [
+        "INSPETORA- 08/2022-11/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO DEVIDO A OPORTUNIDADE DO INSTITUTO ELO."
+    ],
+    "salario2": [
+        "R$ 1.575,00"
+    ],
+    "atividades_empresa2": [
+        "ENTRADA E SAIDA DA ESCOLA;\r\nRONDAS NA ESCOLA;"
+    ],
+    "empresa3": [
+        "RANGO DO REI"
+    ],
+    "funcao3": [
+        "OP DE CAIXA- 11/2014-12/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO AO SERVICO SER TEMPORARIO PARA ALTA DEMANDA DO FIM DE ANO, SEGUNDO ELA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "ATENDIMENTO NO CAIXA DO RESTAURANTE."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n3 FILHOS (6,7,11);\r\nMORA COM O COMPANHEIRO E OS FILHOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMÁTICA: BÁSICA- HABITUADA A UTILIZAR;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nCANDIDATA TEM BOA APRESENTAÇÃO PESSOAL E COMUNICACAO OK;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

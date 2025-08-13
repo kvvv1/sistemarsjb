@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "875"
+    ],
+    "nome_completo": [
+        "NILTON ALBINO DOS SANTOS ROSA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "N/s"
+    ],
+    "endereco": [
+        "VERÍSSIMO "
+    ],
+    "numero": [
+        "112"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "SALGADO FILHO "
+    ],
+    "cidade": [
+        "BELO HORIZONTE "
+    ],
+    "telefone": [
+        "(31) 99345-1949"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1965-09-15"
+    ],
+    "idade": [
+        "59"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "None"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "92334091634"
+    ],
+    "cursos_realizados": [
+        "CURSO DE FORMAÇÃO VIGILANTE- 2010\r\n\r\nTATICAS BASTÃO TONFA-2010"
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "EMPREGO ATUAL- TRANSFACIL 10/06/2024 ( ESTAÇÃO DIAMANTE) "
+    ],
+    "funcao1": [
+        "CONTROLADOR DE ACESSO "
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "ESTÁ QUERENDO SAIR PORQUE O SALARIO NÃO E AGRADAVEL E CONDIÇÕES DE SERVIÇO"
+    ],
+    "salario1": [
+        "R$ 1.515,00"
+    ],
+    "atividades_empresa1": [
+        "Controle de acesso: catracas.\r\n\r\nVistoria de quem não paga a passagem. "
+    ],
+    "empresa2": [
+        "SUPERMECADOS BH 01/02/2024-04/06/2024"
+    ],
+    "funcao2": [
+        "FISCAL DE LOJA "
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PORQUE A TRANSFACIL CHAMOU E LÁ TINHA PLANO DE SAUDE E NO BH NÃO TINHA. "
+    ],
+    "salario2": [
+        "R$ 1.831,00"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "SOCIEDADE MINEIRA ( PUC)  06/09/2022-14/08/2023 "
+    ],
+    "funcao3": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "DEMITIDO, REDUÇÃO DE QUADRO "
+    ],
+    "salario3": [
+        "R$ 1.669,76"
+    ],
+    "atividades_empresa3": [
+        "Ficava na portaria e os estudantes apresentava carteirinha na catraca\r\n\r\nQuem não era estudante abordava a pessoa:  oque ela queria e autorizava a entrada. "
+    ],
+    "observacoes": [
+        "FICOU SABENDO DA VAGA ATRAVES DE UM RAPAZ QUE TRABALHA NA JB\r\nEMPREGADO ATUALMENTE- QUER SAIR. \r\nMORANDO JUNTO - UNIÃO ESTAVEL./ 1 FILHO ( 16 ANOS) \r\nCOMUNICAÇÃO BOA, APRESENTAÇÃO BOA \r\nDISPONIBILIDADE APENAS PARA NOITE- TOMA CONTA DA IRMÃ QUEM TEM CANCÊR. \r\nFAZER TESTE DE INFORMÁTRICA PARA PORTARIA SOCIAL. RECOMENDO CONTRATAÇÃO OSTENSIVA. \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7422"
+    ],
+    "nome_completo": [
+        "JULIENE CRISTINA PERPETUO NOVAIS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        " 34580-290"
+    ],
+    "endereco": [
+        "236"
+    ],
+    "numero": [
+        "Campanário"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "ITACOLOMI "
+    ],
+    "cidade": [
+        "SABARÁ "
+    ],
+    "telefone": [
+        "(31) 98299-4347"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1973-07-13"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03205532643"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "DE 2022 A 2024 TRABALHOU AUTONOMA COMO CUIDADORA DE IDOSOS."
+    ],
+    "empresa1": [
+        "RENATA DE ALENCAR"
+    ],
+    "funcao1": [
+        "EMPREGADA DOMÉSTICA- 02/2024-06/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS A ANTIGA EMPREGADA QUIS VOLTAR E ENTAO A RENATA ENCERROU CONTRATO COM JULIENE PARA RECONTRATAR A EX EMPREGADA."
+    ],
+    "salario1": [
+        "R$ 2.200,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "CONDOMINIO AQUARIOS RESIDENCE"
+    ],
+    "funcao2": [
+        "PORTEIRA- 07/2021-04/02/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS FOI CONTRATADA APENAS PARA COBRIR LICENCA DE UMA PESSOA AFASTADA PELO INSS."
+    ],
+    "salario2": [
+        "R$ 1.630,31"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "CONSTRUTORA BRASIL"
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS- 07/2019-06/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A PANDEMIA DA COVID NA EPOCA"
+    ],
+    "salario3": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA E NUNCA HAVIA FEITO ENTREVISTA NA JB;\r\nJULIENE VIU A JB NA RUA E PEDIU INFORMAÇÕES SOBRE PROCESSO SELETIVO NA PORTARIA;\r\n3 FILHOS (28,24 E 19);\r\nFOI VERIFICADA AS ULTIMAS 7 EXPERIENCIA NA CTPS FISICA DE JULIENE E NAO POSSUI ESTABILIDADE EM NENHUMA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FOI VERIFICADA AS ULTIMAS 7 EXPERIENCIA NA CTPS FISICA DE JULIENE E NAO POSSUI ESTABILIDADE EM NENHUMA;\r\n"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

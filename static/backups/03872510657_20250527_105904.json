@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17596"
+    ],
+    "nome_completo": [
+        "PABLO ANTONIO VIEIRA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32015200"
+    ],
+    "endereco": [
+        "RUA DOM GERALDO FERNANDES BIJOS"
+    ],
+    "numero": [
+        "1056"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "SANTA HELENA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 98279-4307"
+    ],
+    "email": [
+        "pablo020176vieira@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "FORMIGA"
+    ],
+    "data_nasc": [
+        "1976-01-02"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03872510657"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE - NÃO ESTA ATUALIZADO\r\nAUX DE BOMBEIRO DE MANUTENÇÃO\r\nINFO: BÁSICO - 1 ANO QUE NÃO TEM CONTATO COM COMPUTADOR \r\nCADASTRAR VEICULO E VISITANTE, DA ENTRADA EM NOTA FISCAL."
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AGIL SERVIÇOS"
+    ],
+    "funcao1": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR DEVIDO A ATRASO"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "ESTACIONAMENTO DA FACULDADE\r\nCONTROLE DE ENTRADA DE VEICULO E ALUNO - VISUAL."
+    ],
+    "empresa2": [
+        "ARAUJO"
+    ],
+    "funcao2": [
+        "AGENDE DE PREVENÇÃO"
+    ],
+    "tempo_permanencia2_anos": [
+        "6"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DEMITIDO - REFORMULAÇÃO DE QUADRO"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "PREVENIA FURTOS E ROUBO\r\nCONFERENCIA DE MERCADORIA"
+    ],
+    "empresa3": [
+        "MAGNUS"
+    ],
+    "funcao3": [
+        "PORTERIO"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PERDEU O SETOR"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "ENTRADA E SAIDA DE CAMINHÃO,\r\nCADASTRO DE VISITANTE"
+    ],
+    "observacoes": [
+        "TEM PROBLEMA DE VISTA \r\nMORA SOZINHO\r\nNÃO TEM FILHOS\r\nPONTO POSITIVO: OBSERVADOR\r\nPONTO NEGATIVO:  PRECISA PROCURAR ENTENDER MELHOR OS PROBLEMA EM EQUIPE, ANTES DE LEVAR PARA A DIRETORIA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13299"
+    ],
+    "nome_completo": [
+        "ADRIANO LUIZ PIO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "34004016"
+    ],
+    "endereco": [
+        "503"
+    ],
+    "numero": [
+        "Rua Castor Cifuentes"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "PARQUE AURILÂNDIA"
+    ],
+    "cidade": [
+        "NOVA LIMA"
+    ],
+    "telefone": [
+        "(31) 99590-4525"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "SP"
+    ],
+    "cidade_nasc": [
+        "TABOÃO DA SERRA"
+    ],
+    "data_nasc": [
+        "1988-06-10"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09847250677"
+    ],
+    "cursos_realizados": [
+        "INFO: BÁSICO - NÃO TEM CONHECIMENTO\r\nHIDRAULICA: GERAL\r\nELETRICA: GERAL"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DATAPLUS"
+    ],
+    "funcao1": [
+        "AJUDANTA DE MANUNTENÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PERDEU O SETOR"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "FAZIA A MANUNTENÇÃO DE HIDRAULICA ELETRICA,\r\nCANTEIRO DE OBRA\r\nALVENARIA\r\nPINTURA\r\n"
+    ],
+    "empresa2": [
+        "INFRAM"
+    ],
+    "funcao2": [
+        "OFICIAL DE MANUNTENÇÃO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PRESTAVA SERVIÇO PARA VIA 040 E O A EMPRESA PERDEU O SETOR."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "FAZIA A MANUNTENÇÃO DE HIDRAULICA ELETRICA,\r\nALVENARIA\r\nPINTURA\r\n"
+    ],
+    "empresa3": [
+        "CONCITA"
+    ],
+    "funcao3": [
+        "COLETA DE LIXO"
+    ],
+    "tempo_permanencia3_anos": [
+        "7"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "EMPRESA PRESTAVA SERVIÇOS PRA PREFEITURA, PERDEU O CONTRATO."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA E NÃO TEM FILHOS. \r\nPONTO POSITIVO: ORGANIZADO\r\nPONTO NEGATIVO: FECHADO - TIMIDEZ\r\nHOBBY: FUTEBOL E JIUJISTU"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

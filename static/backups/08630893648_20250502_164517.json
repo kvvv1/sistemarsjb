@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "ANDRE RAMOS DOS SANTOS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30230613"
+    ],
+    "endereco": [
+        "Beco Novo Horizonte"
+    ],
+    "numero": [
+        "108"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99308-9372"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "ES"
+    ],
+    "cidade_nasc": [
+        "Pedro Canário"
+    ],
+    "data_nasc": [
+        "1990-03-12"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08630893648"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VLB COMERCIO- CASHBOX"
+    ],
+    "funcao1": [
+        "OP DE LOJA- 08/2024-03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DESLIGADO COM SEUS DIREITOS, POIS SEGUNDO ELE ENTROU COM A EMPRESA OFERTANDO UMA ESCALA DE HORARIO, MAS DEPOIS MUDARAM, PEDIAM PARA ELE IR DOMINGO, E NAO FOI EXPLICADO ISSO QUANDO FOI ADMITIDO, ENTAO ELE PREFERIU SAIR."
+    ],
+    "salario1": [
+        "R$ 1.634,96"
+    ],
+    "atividades_empresa1": [
+        "FAZIA REPOSICAO DE PRODUTOS;\r\nLIMPEZA NA LOJA;\r\nVENDAS."
+    ],
+    "empresa2": [
+        "KALUNGA"
+    ],
+    "funcao2": [
+        "AUX DE LOJA- 12/2017-02/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "6"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FEZ UM ACORDO PARA SER DESLIGADO COM SEUS DIREITOS POIS ELE PRECISARIA DO DINHEIRO PARA REFORMAR SUA CASA."
+    ],
+    "salario2": [
+        "R$ 1.475,00"
+    ],
+    "atividades_empresa2": [
+        "REPOSICAO DE PRODUTOS;\r\nLIMPEZA DA LOJA, VARRER E PASSAR PANO."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VIU VAGAS NA INTERNET; NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\n1 FILHO (10 ANOS);\r\nMORA SOZINHO;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nPOSSUI TATUAGEM NO PESCOÇO E ANTEBRAÇO;\r\nFUMA 3 CIGARROS POR DIA EM MÉDIA;\r\nNAO TEM PROBLEMA EM PEGAR 2 ONIBUS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS SE NECESSÁRIO;\r\nCANDIDATO TEM PERFIL DE ESTABILIDADE, ALEGA NAO TER PROBLEMA DE TRABALHAR AOS DOMINGOS, DESDE QUE ELE JA SAIBA COMO SERÁ A ESCALA QUANDO FOR CONTRATADO, POIS BUSCA UMA VAGA COM HORARIO FIXO, NAO TEM PROBLEMA COM 6X1 OU COM 12X36.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

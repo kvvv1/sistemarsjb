@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "6972"
+    ],
+    "nome_completo": [
+        "NILZA APARECIDA NUNES DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30240324"
+    ],
+    "endereco": [
+        "45"
+    ],
+    "numero": [
+        "Beco Catarino"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "NOSSA SENHORA APARECIDA (AGLOMERADO DA SERRA)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98666-9379"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1969-06-14"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "86506919604"
+    ],
+    "cursos_realizados": [
+        "NÃO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "INVICTA - 2024"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "SAIU POR QUE ERA MEIO PERIDO E RECEBIA MEIO SALARIO MINIMO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE ESCRITORIO"
+    ],
+    "empresa2": [
+        "ED BEVERLY HILLS"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PARA FICAR MAIS PRÓXIMO DOS FILHOS. "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DO PREDIO COMO UM TODO"
+    ],
+    "empresa3": [
+        "CONDOMINIO DO EDIFICIO DOM QUIXOTE"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "O CONDOMINIO TERCERIZOU O SERVIÇO DE LIMPEZA"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DO CONDÔMINO COM UM TODO. "
+    ],
+    "observacoes": [
+        "MORA COM OS FILHOS ( 20 E 23 ANOS) FILHOS TRABALHAM. \r\nNÃO TEM PROBLEMA EM PEGAR DOIS ONIBUS ATE O SETOR. \r\nJÁ TRABALHOU NA REGIÃO DO VILA DA SERRA.\r\nPONTO POSITIVO: RESPONSABILIDADE\r\nPONTO NEGATIVO: TIMIDEZ\r\nULTIMAMENTE ESTA DEPENDENDO DOS FILHOS PRA GARANTIR A RENDA. \r\nTEM INTERESSE NA VAGA DE APOIO. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        "Desistiu da vaga."
+    ]
+}

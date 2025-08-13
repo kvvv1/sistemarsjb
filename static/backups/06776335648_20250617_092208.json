@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "NATANAEL DA SILVA HENRIQUE"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33120520"
+    ],
+    "endereco": [
+        "Rua Geraldo Teixeira da Costa"
+    ],
+    "numero": [
+        "629"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "São Benedito"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 98684-3252"
+    ],
+    "email": [
+        "92439243n@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1981-11-02"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06776335648"
+    ],
+    "cursos_realizados": [
+        "Curso de vigilante.\r\nInfo: básico - sistemas, entrada e saida, \r\nHidráulica: não tem conhecimento, me casa troca sifão e chuveiro. \r\nelétrica: não tem conhecimento "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "deu entrada no seguro mas esta disposto a abrir mão para começar trabalhar"
+    ],
+    "empresa1": [
+        "Panificação toncantins"
+    ],
+    "funcao1": [
+        "Porteiro"
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "A empresa pegou fogo e precisou fazer uma demissão em massa"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Controle de entrada e saida, controle de colaborador (revista)\r\natendimento telefone, recebia prestador de serviço. \r\nrecebia entrega de matéria prima \r\ncontrole de pessoas era feito via sistema, no computador.\r\nlançava nota.\r\nutilizou o morfeu \r\nmonitorava camera"
+    ],
+    "empresa2": [
+        "GT serviços"
+    ],
+    "funcao2": [
+        "Porteiro"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "Pediu demissão por que foi exposto que a empresa ia perder o setor, com isso ele conseguiu outro emprego e saiu"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "Controle de entrada e saída de entregado, morador, visitante e prestador de serviços.\r\nconferia lista de eventos \r\nsegurança do condomínio\r\ncomputador era utilizado para controle de câmera "
+    ],
+    "empresa3": [
+        "Nexus"
+    ],
+    "funcao3": [
+        "Agente de proteção de aeroporto"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "Corte de gastos. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "Mora com a esposa (ATUALMETNE TRABALHANDO) e tem um filhos ( 1 ano e 6 meses) - A esposa trabalha 12x36 e eles reversam os cuidados com o filho. "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

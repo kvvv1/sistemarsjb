@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6980"
+    ],
+    "nome_completo": [
+        "PEDRO SAMUEL MOREIRA SIQUEIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30662670"
+    ],
+    "endereco": [
+        "138"
+    ],
+    "numero": [
+        "Rua Luiza Pirri"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "ITAIPU (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97519-9030"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "2001-07-09"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14902165619"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUGGAR "
+    ],
+    "funcao1": [
+        "MONTADOR "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTÁ QUERENDO SAIR PORQUE BUSCA CRESCIMENTO "
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "CESTA BÁSICA+ CARTÃO FLESH 100,00.\r\n MONTAGEM DE FOGÕES \r\nSEGUNDA A SEXTA = 07:00 AS 16:48 \r\n"
+    ],
+    "empresa2": [
+        "ALMA VIVA "
+    ],
+    "funcao2": [
+        "TELEMARKETING "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, PORQUE ARRUMOU NA SUGGAR E ERA BEM MELHOR A CONDIÇÃO DE SALARIO "
+    ],
+    "salario2": [
+        "R$ 1.000,00"
+    ],
+    "atividades_empresa2": [
+        "COMUNICAÇÃO COM O CLIENTE POR MEIO DE UMA CONVERSA TELEFÔNICA. ELE FAZ ESSE ATENDIMENTO COM O OBJETIVO DE ESCLARECER DÚVIDAS, REGISTRAR INFORMAÇÕES E OFERTAR PRODUTOS OU SERVIÇOS."
+    ],
+    "empresa3": [
+        "TAMBASA "
+    ],
+    "funcao3": [
+        "AUXILIAR DE ARMAZEM "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "DEMITIDO, FIM DE CONTRATO DE EXPERIENCIA "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "NÃO SE ADPTOU A FUNÇÃO \r\nSEPARAVA MERCADORIA, ORGANIZAVA. "
+    ],
+    "observacoes": [
+        "FICOU SABENDO DA VAGA ATRAVES DE AMIGA- QUE TRABALHA NA JB ( JULIANA) \r\nEMPREGADO ATUAL- QUERENDO SAIR \r\nSE INTERESSOU NA AREA DE PORTEIRO, PORQUE GOSTA DE ATENDIMENTO COM PUBLICO. \r\nDISPONIBILIDADE PARA INICIO IMEDIATO. \r\nQUER VAGA DE PORTEIRO, MAS AINDA NÃO APRESENTA PERFIL. INDICARIA PARA O CARGO DE MENSAGEIRO. \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

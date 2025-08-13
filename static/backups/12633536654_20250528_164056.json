@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "10004"
+    ],
+    "nome_completo": [
+        "PHILIPPI CANDIDO SOUZA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30230200"
+    ],
+    "endereco": [
+        "202"
+    ],
+    "numero": [
+        "Rua Amizade"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "NOSSA SENHORA DE FÁTIMA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98584-2538"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1989-09-23"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12633536654"
+    ],
+    "cursos_realizados": [
+        "CURSO DE CABELELEIRO "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "CORTANDO CABELO- 1.500,00 "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- HAUSERVICES "
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO/ ACORDO, ESTAVA DANDO O MAXIMO PARA O PREDIO E NÃO ESTAVA SENDO VALORIZADO "
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA SOZINHO  CUIDANDO DE 44 APARTAMENTOS- LIMPEZA, ATENDIMENTO A PORTARIA, ELETRICA, HIDRAULICA, LIMPEZA DE PISCINA. \r\nATUAVA COMO ZELADOR RECEBIA 180,00 DE ZELADOR. \r\nTRABALHAVA NO HORÁRIO DE 08:00 AS 17:00 E SAB ATÉ 12:00. \r\n"
+    ],
+    "empresa2": [
+        "ED. INEZ OSORIO "
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, FOI MORAR EM SÃO PAULO E FICOU 5 MESES "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE TODO O EDIFICIO, LAVAÇÃO, VARREÇÃO, RECOLHIMENTO DE LIXOS "
+    ],
+    "empresa3": [
+        "ED PANORAMA "
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DA VAGA ATRAVES DE REDES SOCIAIS \r\nDESEMPREGADO- 2 MESES \r\nMORA JUNTO, 3 FILHOS ( 15,12,9 ANOS) / CASA PROPRIA. \r\nSEM CONHECIMENTO EM INFORMÁTICA \r\nDISPONIBILIDADE DE HORÁRIO E INICIO IMEDIATO, HORAS EXTRAS \r\nFICOU DE 2012 A 2020 DESEMPREGADO MEXENDO COM SEU PROPRIO SALÃO \r\nDISPONIBILIDADE PARA APOIO . "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "NÃO COMPARECEU NA ENTREVISTA COM O GESTOR- AGENDADO DUAS VEZES "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

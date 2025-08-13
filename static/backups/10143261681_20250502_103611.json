@@ -1,0 +1,23 @@
+{
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "NAO COMPARECEU PARA E"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13060"
+    ],
+    "nome_completo": [
+        " REGINALDO GOMES DE SOUZA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "33860020"
+    ],
+    "endereco": [
+        "413"
+    ],
+    "numero": [
+        "Rua Vereador Silas Nogueira"
+    ],
+    "complemento": [
+        "APT 202 BL 2"
+    ],
+    "bairro": [
+        "Bom Sossego"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 97267-9552"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1975-01-19"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Não se aplica "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02987383681"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUDESTE ENGENHARIA "
+    ],
+    "funcao1": [
+        "ELETRICISTA DE INSTALAÇÕES / 01/2021-03/2021"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU DESLIGAMENTO QUANDO PASSOU DO 15 ANDAS. TINHA QUE TRABALHAR EM ALTURA PENDURADO. "
+    ],
+    "salario1": [
+        "R$ 1.832,60"
+    ],
+    "atividades_empresa1": [
+        "ELETRICISTA DE CONSTRUÇÃO CIVIL. CONSTRUÇÃO DE PREDIOS. MEXENDO EM ESTRUTURA EXTERNA, "
+    ],
+    "empresa2": [
+        "MEGAHERTS ENGENHARIA "
+    ],
+    "funcao2": [
+        "TECNICO EM MANUTENÇÃO ELETRICA / 11/2020-12/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE O LOCAL DE TRABALHO ESTAVA MUITO DISTANTE E ESTAVA ATRASANDO. FOI DISPENSADO."
+    ],
+    "salario2": [
+        "R$ 1.053,52"
+    ],
+    "atividades_empresa2": [
+        "ELETRICISTA, MEDIA E BAIXA TENSÃO, MANUTENÇÃO PREVENTIVA E CORRETIVA / ESCALA: 6X1"
+    ],
+    "empresa3": [
+        "SERIS / 07/2015-09/2016"
+    ],
+    "funcao3": [
+        "ELETRICISTA DE MANUTENÇÃO DE LINHAS ELETRICAS TELEFONICAS E DE COMUNICAÇÃO DE DADOS "
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA PERDA DE SETOR "
+    ],
+    "salario3": [
+        "R$ 1.860,96"
+    ],
+    "atividades_empresa3": [
+        "ELETRICISTA, MEDIA E BAIXA TENSÃO, MANUTENÇÃO PREVENTIVA E CORRETIVA. / ESCALA; 6X1 "
+    ],
+    "observacoes": [
+        "/Outro número para contato: 319 9136-2356 - WPP \r\n/Filhos: 1 (13) \r\n/Mora com NAMORADA - ALUGUEL \r\n/Atualmente trabalha? NÃO \r\n/Ciente do salário e benefícios - OK  \r\n/Já foi funcionário na JB? NÃO \r\n/Tem veículo próprio? VT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE NA CTPS "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

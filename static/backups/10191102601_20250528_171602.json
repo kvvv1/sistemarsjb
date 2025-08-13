@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6186"
+    ],
+    "nome_completo": [
+        "EDSON MARDEM DE SOUZA GOMES "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33825550"
+    ],
+    "endereco": [
+        "345"
+    ],
+    "numero": [
+        "Alameda dos Topázios"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "VALE DA PRATA"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98306-3393"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1990-11-24"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10191102601"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ESTADO SEJUSP "
+    ],
+    "funcao1": [
+        "AGENTE PENITENCIARIO "
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA FIM DE CONTRATO "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "12X36 / 24X72 / CONTROLE DE ACESSO DE VEICULOS, RONDAS, MOVIMENTAÇÃO DE PRESOS, PAVILHÕES, DIRECIONAR. / LOCAL: RIB DAS NEVES - JOAQUIM DE BICAS/ "
+    ],
+    "empresa2": [
+        "TRANSHANDISING SERVIÇOS DE CARGA"
+    ],
+    "funcao2": [
+        "AUXILIAR DE EXPEDIÇÃO / 07/2019-02/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE SAIU DEVIDO A OPORTUNIDADE NA SEJUSP "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "TRANSPORTADORA / CONTADOR DE PRODUÇÃO, ENVIAR EMAIL, LANÇAR NO SISTEMA. "
+    ],
+    "empresa3": [
+        "TECIDOS ARMARINHOS MIGUEL "
+    ],
+    "funcao3": [
+        "AUXILIAR DE ARMAZEM / 03/2015-02/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "AUXILIAR DE CARREGAMENTO, SEPARAVA MERCADORIAS, DIRECIONAVA O CARREGAMENTO, RAMPA ROBOTICA. "
+    ],
+    "observacoes": [
+        "/FILHOS 1 (1) \r\n/MORA COM ESPOSA E FILHO \r\n/ATUALMENTE TRABALHA? SIM, ENCERRA EM 02/2025\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n/ INFORMATICA BASICA \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

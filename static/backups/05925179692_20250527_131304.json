@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "17658"
+    ],
+    "nome_completo": [
+        "NELY CORREA ALVES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33902012"
+    ],
+    "endereco": [
+        "AVENIDA DENISE CRISTINA DA ROCHA"
+    ],
+    "numero": [
+        "612"
+    ],
+    "complemento": [
+        "BL 12 APT 101 - PROPRIO"
+    ],
+    "bairro": [
+        "CEREJEIRA (JUSTINÓPOLIS)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98813-6352"
+    ],
+    "email": [
+        "nelycorrea102@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "SÃO JOÃO EVANGELISTA"
+    ],
+    "data_nasc": [
+        "1979-01-06"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PLURAM"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05925179692"
+    ],
+    "cursos_realizados": [
+        "INFO: DIGITAÇÃO.\r\nINFORMATICA - MICROLINS."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ED DERBY"
+    ],
+    "funcao1": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "TIROU LICENÇÃ"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "IDENTIFICAR PESSOAS\r\nACESSO DE PESSOAS \r\nORIENTAÇÃO\r\nRECEBER MERCADORIA\r\nENTREGAR"
+    ],
+    "empresa2": [
+        "VIAÇÃO JARDIM"
+    ],
+    "funcao2": [
+        "COBRADOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "TERMINO DA FUNÇÃO DE COBRADOR"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "COBRAVA TARIFA\r\nFAZIA CAIXA\r\nORIENTAVA PASSAGEIRO"
+    ],
+    "empresa3": [
+        "ARTHUR LUNDGREN"
+    ],
+    "funcao3": [
+        "ASESSOR"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FOI DESLIGADA POR QUE FOI CONTRATADA EM VAGA DE PCD"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "VENDEDORA DE ELETRO\r\nVENDIA GARANTIA ESTENDIA\r\nDAVA INFORMAÇÃO."
+    ],
+    "observacoes": [
+        "MORA COM O FILHO\r\nTEM DOIS FILHOS ( 5 E E 16 ANOS)\r\nPONTO POSITIVO: PONTUAL\r\nPONTO NEGATIVO: ANSIOSA\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

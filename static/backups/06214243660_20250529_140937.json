@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1827"
+    ],
+    "nome_completo": [
+        "MARLON CHAVES DA CRUZ"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30250065"
+    ],
+    "endereco": [
+        "BECO SÃO SEBASTIÃO"
+    ],
+    "numero": [
+        "132"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "NOSSA SENHORA DA CONCEIÇÃO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98025-1562"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1985-06-21"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06214243660"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "ALLPARK EMPREENDIMENTOS PARTICIPAÇÕES E SERVIÇOS SA"
+    ],
+    "funcao1": [
+        "OPERADOR DE ESTACIONAMENTO  / 12/2023-02/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS NÃO ADAPTOU AO HORÁRIO NOTURNO. "
+    ],
+    "salario1": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa1": [
+        "RODOVIARIA DE BH - HORÁRIO NOTURNO. FICAVA NO CAIXA - COBRANDO ESTACIONAMENTO"
+    ],
+    "empresa2": [
+        "TECH PARK LTDA"
+    ],
+    "funcao2": [
+        "MANOBRISTA / 10/2021-07/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE SAIU DEVIDO A OUTRA OPORTUNIDADE DE EMPREGO. "
+    ],
+    "salario2": [
+        "R$ 1.392,80"
+    ],
+    "atividades_empresa2": [
+        "MANOBRAR VEICULOS E OPERAR O CAIXA. "
+    ],
+    "empresa3": [
+        "EMPRESA BRASILEIRA DE ESTACIONAMENTO LTDA"
+    ],
+    "funcao3": [
+        "GARAGISTA / 02/2019-11/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS MAIOR PARTE DOS VEICULOS QUE MANOBRAVA ERAM AUTOMATICOS - NÃO ADAPTOU. "
+    ],
+    "salario3": [
+        "R$ 1.130,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "/OUTRO NÚMERO PARA CONTATO: \r\n\r\n/FILHOS 3 (18, 16, 11) \r\n\r\n/MORA COM ESPOSA E 3 FILHOS \r\n\r\n/ATUALMENTE TRABALHA? NÃO \r\n\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n\r\n/JÁ FOI FUNCIONÁRIO NA JB?  NÃO \r\n\r\n/TEM VEÍCULO PRÓPRIO? MOTO OU VT\r\n\r\n/INFORMATICA BASICO: DIGITAÇÃO RAZOAVEL, NÃO SOUBE EXPLICAR. \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE EM CARTEIRA - CONFERI NA CTPS DIGITAL. MUITA INSTABILIDADE"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

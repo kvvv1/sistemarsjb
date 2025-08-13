@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18096"
+    ],
+    "nome_completo": [
+        "RAFAELA BRUNA DA SILVA NASCIMENTO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33016010"
+    ],
+    "endereco": [
+        "Rua Uirapurus"
+    ],
+    "numero": [
+        "290"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Maria Adélia"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 99420-8618"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Campo do Meio"
+    ],
+    "data_nasc": [
+        "1998-02-10"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14597598693"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MACNA ADMINISTRADORA"
+    ],
+    "funcao1": [
+        "CAMAREIRA- 03/2023-12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS ERA 12X36 E MUDARAM PARA 5X2 E ELA NAO PODERIA NESTE HORARIO."
+    ],
+    "salario1": [
+        "R$ 1.900,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE QUARTOS;\r\nMONTAVA QUARTOS;\r\nLAVAVA BANHEIRO;\r\nARRUMACAO DE CAMAS."
+    ],
+    "empresa2": [
+        "BISTRO SALMAO "
+    ],
+    "funcao2": [
+        "AUX DE COZINHA- 06/2022-09/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POR MOTIVO DE ASSÉDIO DO PATRÃO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "PREPARACAO DE ALIMENTOS"
+    ],
+    "empresa3": [
+        "MARIA DAS GRACAS"
+    ],
+    "funcao3": [
+        "CUIDADORA DE IDOSOS- 11/2021-02/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A IDOSA QUE ELA CUIDAVA FALECEU."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "CUIDAVA DA IDOSA, LIMPAVA ELA E DAVA COMIDA SOMENTE."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\nFUMA 4 CIGARROS POR DIA EM MÉDIA;\r\nMORA COM O NAMORADO APENAS;\r\nSEM RESTRICAO COM LIMPEZA PESADA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDESLOCAMENTO SERIA DE ONIBUS.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

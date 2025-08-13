@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19457"
+    ],
+    "nome_completo": [
+        "GILVAN NORBERTO DE OLIVEIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33855050"
+    ],
+    "endereco": [
+        "Rua Monte Azul"
+    ],
+    "numero": [
+        "432"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Sevilha (1ª Seção)"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 99573-5550"
+    ],
+    "email": [
+        "gilvannorberto@outlook.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1988-01-07"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "36252008800"
+    ],
+    "cursos_realizados": [
+        "curso de vigilante - esta vencido.\r\ninfo: baisco - digitação "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "esta recebendo o seguro e esta disposto a abrir mão do seguro. "
+    ],
+    "empresa1": [
+        "sociedade mineira de cultura"
+    ],
+    "funcao1": [
+        "vigia"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "a empresa vai terceiriza a portaria "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "fazia ronda, protegia o patrimônio\r\nentrada e saida de aluno - conferia no aplicativo sobre a entrada de veiculos "
+    ],
+    "empresa2": [
+        "epoca transporte"
+    ],
+    "funcao2": [
+        "ajudante de entrega"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "queria mudar de função, com a oportunidade da puc, pediu demissão"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "entrega mercadoria em rotas operacionais. "
+    ],
+    "empresa3": [
+        "segupro"
+    ],
+    "funcao3": [
+        "Porteiro"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "perdeu o setor."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "vigiava patrimônio"
+    ],
+    "observacoes": [
+        "não tem problema em pegar dois ônibus ate o setor. \r\ntem boa comunicação, "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

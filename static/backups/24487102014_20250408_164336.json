@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO,JOVEM APRENDIZ LIMPEZA,MANOBRISTA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "7417"
+    ],
+    "name": [
+        "Candidato CPF 24487102014"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31030360"
+    ],
+    "endereco": [
+        "Rua João Carlos"
+    ],
+    "numero": [
+        "1107"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "Sagrada Família"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99553-1183"
+    ],
+    "email": [
+        "kaikevns1@gmail.com"
+    ],
+    "estado_nasc": [
+        "GO"
+    ],
+    "cidade_nasc": [
+        "Alto Paraíso de Goiás"
+    ],
+    "data_nasc": [
+        "2004-12-27"
+    ],
+    "idade": [
+        "20"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "7"
+    ],
+    "alergia": [
+        "Nenhuma"
+    ],
+    "qual_medicamento": [
+        "Nenhum"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        "Sim"
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "24487102014"
+    ],
+    "cursos_realizados": [
+        "clube atlético mineiro"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "sou torcedor alvinegro"
+    ],
+    "empresa1": [
+        "clube atletico mineiro"
+    ],
+    "funcao1": [
+        "aaa"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "3"
+    ],
+    "motivo_saida1": [
+        "Final de contrato"
+    ],
+    "salario1": [
+        "R$ 1.000.000.000.000.000.000,00"
+    ],
+    "atividades_empresa1": [
+        "galo"
+    ],
+    "empresa2": [
+        "galo doido"
+    ],
+    "funcao2": [
+        "galo"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "3"
+    ],
+    "motivo_saida2": [
+        "fim "
+    ],
+    "salario2": [
+        "R$ 100.000,00"
+    ],
+    "atividades_empresa2": [
+        "galo doido"
+    ],
+    "empresa3": [
+        "aaaaaaaa"
+    ],
+    "funcao3": [
+        "aaaaaa"
+    ],
+    "tempo_permanencia3_anos": [
+        "12"
+    ],
+    "tempo_permanencia3_meses": [
+        "12"
+    ],
+    "tempo_permanencia3_dias": [
+        "12"
+    ],
+    "motivo_saida3": [
+        "GALO É DOIDO"
+    ],
+    "salario3": [
+        "R$ 1,23"
+    ],
+    "atividades_empresa3": [
+        "GALO"
+    ],
+    "observacoes": [
+        "GALO"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

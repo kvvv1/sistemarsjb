@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8038"
+    ],
+    "nome_completo": [
+        "DAVIDSON LEANDRO DA SILVA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31844430"
+    ],
+    "endereco": [
+        "32"
+    ],
+    "numero": [
+        "Rua Abílio Barreto"
+    ],
+    "complemento": [
+        "CASA A"
+    ],
+    "bairro": [
+        "LAJEDO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97577-3783"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1987-05-23"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07931157605"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "EM 2024 ATE ENTAO, TRABALHOU COMO AUTONOMO COMO AJUDANTE DE PINTOR."
+    ],
+    "empresa1": [
+        "GILDA MARIA BATISTA- TRABALHAVA NA CASA COMO VIGILANTE"
+    ],
+    "funcao1": [
+        "VIGIA-07/20222-10/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A DONA DA CASA FALECEU"
+    ],
+    "salario1": [
+        "R$ 2.479,00"
+    ],
+    "atividades_empresa1": [
+        "NOTURNO;\r\nFAZIA A VIGILANCIA DA CASA."
+    ],
+    "empresa2": [
+        "JB CONSERVADORA- TRABALHOU EM CONDOMINIO COMERCIAL- QUANDO ENTROU NA PANDEMIA FICOU COMO APOIO"
+    ],
+    "funcao2": [
+        "PORTEIRO-07/2014-01/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO COM SEUS DIREITOS, DEVIDO A JB PERDER MUITOS SETORES NA PANDEMIA NA ÉPOCA;"
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ACESSO NA FACULDADE;\r\nFAZIA CRACHA DE ALUNOS;\r\nATENDIMENTO TELEFONICO;\r\nENCAMINHAVA PARA SETORES."
+    ],
+    "empresa3": [
+        "CONSERVO SERVICOS"
+    ],
+    "funcao3": [
+        "VIGIA- 07/2012-06/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PERCA DE SETOR ONDE ELE ESTAVA, REMANEJARAM PARA RESERVA MAS ELE CONVERSOU PARA SER DESLIGADO."
+    ],
+    "salario3": [
+        "R$ 1.000,00"
+    ],
+    "atividades_empresa3": [
+        "VIGILANCIA NO CRAS BARREIRO, DIURNO."
+    ],
+    "observacoes": [
+        "DAVIDSON É EX FUNCIONARIO; ERA DO SUPERVISOR ANDRÉ; SAIU DA JB EM 2021- FOI DESLIGADO COM SEUS DIREITOS, DEVIDO A JB PERDER MUITOS SETORES NA PANDEMIA NA ÉPOCA;\r\n1 FILHO (8 ANOS);\r\nMORA COM A ESPOSA E O FILHO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDISPONIVEL PARA INICIO IMEDITATO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18701"
+    ],
+    "nome_completo": [
+        "CLAUDIA DE FATIMA QUADRO "
+    ],
+    "estado_civil": [
+        "VIÚVO"
+    ],
+    "cep": [
+        "33140000"
+    ],
+    "endereco": [
+        "Avenida Etelvino Souza Lima"
+    ],
+    "numero": [
+        "4262"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Maria Antonieta Mello Azevedo (São Benedito)"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 98696-5638"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1970-05-21"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05319723644"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARTEBRILHO"
+    ],
+    "funcao1": [
+        "ASG-08/2023-05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO DEVIDO A DISTANCIA, SEGUNDO ELA NAO HAVIA SETOR PARA REMANEJA-LA."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "LIMPAR VIDRAÇA;\r\nLIMPAR GUARITA, HALL E ELEVADORES;\r\nBATIA MAQUINA ENCERADEIRA E LAVA E SECA."
+    ],
+    "empresa2": [
+        "ROBERTO DE SOUZA- CASA DE FAMILIA"
+    ],
+    "funcao2": [
+        "DOMESTICA- 01/06/2022-08/02/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A MOTIVOS FINANCEIROS DA FAMILIA"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LAVAR, PASSAR E COZINHAR."
+    ],
+    "empresa3": [
+        "ALEXANDRE RODRIGO"
+    ],
+    "funcao3": [
+        "DOMESTICA- 02/06/2014-2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "8"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS O DONO CASOU E A ESPOSA NAO QUERIA FICAR COM ELA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "LAVAR, PASSAR E COZINHAR."
+    ],
+    "observacoes": [
+        "VEIO POR RECOMENDACAO DE EDNA QUE TRABALHA NA JB; PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\nDISPONIVEL PARA QUALQUER HORARIO;\r\nSEM RESTRICAO COM LIMPEZA PESADA;\r\nNAO TEM QUESTOES DE SAUDE;\r\nNAO HÁ QUESTAO DE MOBILIDADE OU PROBLEMA COM CARREGAR PESO OU RETIRAR LIXO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

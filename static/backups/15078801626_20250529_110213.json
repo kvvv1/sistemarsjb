@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17517"
+    ],
+    "nome_completo": [
+        "RAFAELA MONIQUE GONÇALVES ARAUJO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30220330"
+    ],
+    "endereco": [
+        "RUA DOUTOR ALÍPIO GOULART"
+    ],
+    "numero": [
+        "33"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SERRA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98946-0388"
+    ],
+    "email": [
+        "nikrafaela1998@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1998-01-30"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15078801626"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MAKANA AKUA- RESTAURANTE"
+    ],
+    "funcao1": [
+        "ATENDENTE- 01/07/2024- 16/02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, NAO SOUBE O MOTIVO."
+    ],
+    "salario1": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa1": [
+        "ATENDIMENTO AO PÚBLICO;\r\nLIMPEZA DO RESTAURANTE;\r\nAJUDAVA NA COZINHA;"
+    ],
+    "empresa2": [
+        "RESIDENCIAL REGINA AMERICA"
+    ],
+    "funcao2": [
+        "ASG- 06/2022-06/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO, SEGUNDO ELA NAO TEVE MOTIVO ESPECIFICO."
+    ],
+    "salario2": [
+        "R$ 663,86"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE VIDROS E APARTAMENTO- LIMPEZA DE OBRA E PÓS OBRA."
+    ],
+    "empresa3": [
+        "DMA DISTRIBUIDORA"
+    ],
+    "funcao3": [
+        "OP DE CAIXA- 03/2020-03/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA, SEGUNDO ELA A EMPRESA NAO ALEGOU UM MOTIVO."
+    ],
+    "salario3": [
+        "R$ 1.136,18"
+    ],
+    "atividades_empresa3": [
+        "ATENDIMENTO NO CAIXA."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (7,6);\r\nMORA SOMENTE ELA E OS FILHOS;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nPRETENSAO DE TER ESTABILIDADE NA EMPRESA;\r\nA CANDIDATA DIZ SER PONTUAL, GOSTA DE FAZER UMA LIMPEZA CRITERIOSA E NAO TEM PROBLEMA EM TRABALHAR EM EQUIPE;"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM INTERESSE, JÁ ESTA TRABALHANDO ATUALMENTE\r\nVAGA OFERTADA 16/04/2025"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

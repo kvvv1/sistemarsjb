@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17154"
+    ],
+    "nome_completo": [
+        "THIAGO HENRIQUE SILVA ZAQUARIAS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30280500"
+    ],
+    "endereco": [
+        "299"
+    ],
+    "numero": [
+        "Rua Ouro Branco"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "POMPÉIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98552-2817"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1988-05-28"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10029624630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADO VERDEMAR"
+    ],
+    "funcao1": [
+        "ASG-2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO APÓS O CONTRATO DE EXPERIENCIA."
+    ],
+    "salario1": [
+        "R$ 1.611,00"
+    ],
+    "atividades_empresa1": [
+        "FAZIA A HIGIENIZACAO DOS CAIXAS."
+    ],
+    "empresa2": [
+        "ACADEMIA COMPLETA FITNESS"
+    ],
+    "funcao2": [
+        "ASG-2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FEZ UM ACORDO PARA SER DESLIGADO, SEGUNDO ELE NAO HOUVE MOTIVO."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE SALAS, BANHEIROS, CORREDORES, RECOLHIA LIXO;\r\nLIMPEZA DA AREA DA PISCINA;\r\nMANUTENÇÃO DO JARDIM."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "JA FEZ ENTREVISTA NA JB HÁ 01 ANO; NÃO É EX FUNCIONARIO;\r\n1 FILHA (06 ANOS);\r\nMORA COM A COMPANHEIRA, A FILHA E A ENTEADA;\r\nSEM QUESTÃO DE SAUDE OU CIRURGIA AGENDADA;\r\nANTES DE 2024 ELE TRABALHOU MUITOS ANOS COMO SERVENTE DE PEDREIRO- AUTÔNOMO;\r\nNAO CONSEGUIU ABRIR A CTPS, PEDIR  CTPS DIGITAL QUANDO FOR CHAMA-LO;\r\nPODE ATÉ 2 ONIBUS DE DESLOCAMENTO;\r\nTEM INTERESSE EM VAGAS DE ASG- OFERTADO NOVA LIMA E O CANDIDATO POSSUI INTERESSE;\r\nO CANDIDATO ACREDITA QUE SEUS PONTOS DE DESTAQUE SEJAM O ESFORÇO E A PONTUALIDADE."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

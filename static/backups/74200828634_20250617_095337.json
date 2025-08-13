@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "14205"
+    ],
+    "nome_completo": [
+        "JOSE GERALDO DE SOUZA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "1022"
+    ],
+    "numero": [
+        "RUA CANOPOLIS"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "ALTO SÃO JOSE"
+    ],
+    "cidade": [
+        "SABARA"
+    ],
+    "telefone": [
+        "(31) 97362-6869"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1967-11-06"
+    ],
+    "idade": [
+        "57"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "74200828634"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "FIEL ACABAMENTOS "
+    ],
+    "funcao1": [
+        "PEDREIRO / 11/2023-01/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE A FIRMA FALIU. "
+    ],
+    "salario1": [
+        "R$ 2.169,20"
+    ],
+    "atividades_empresa1": [
+        "CERAMICA, PORTA, SERVIÇO DE PEDREIRO. "
+    ],
+    "empresa2": [
+        "SUPERMERCADOS BH"
+    ],
+    "funcao2": [
+        "FISCAL DE LOJA / 03/2021-08/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE HAVIA PRESSÃO E RISCOS DEVIDO AOS FURTOS "
+    ],
+    "salario2": [
+        "R$ 1.365,00"
+    ],
+    "atividades_empresa2": [
+        "VIGIAR, ZELAR PELA SEGURANÇA, SUPORTE A EQUIPE DO CAIXA"
+    ],
+    "empresa3": [
+        "EDIFICIO MAYFAIR "
+    ],
+    "funcao3": [
+        "PORTEIRO / 11/2013-09/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA REDUÇÃO DE CUSTOS. "
+    ],
+    "salario3": [
+        "R$ 838,71"
+    ],
+    "atividades_empresa3": [
+        "CONTROLE DE ENTRADA E SAIDA, RECEBIMENTO DE ENCOMENDAS, ZELAR PELA SEGURANÇA / ESCALA: 12X36 - NOTURNO / BAIRRO: SION"
+    ],
+    "observacoes": [
+        "/OUTRO NÚMERO PARA CONTATO: \r\n/PORTE MEDIO \r\n/FILHOS: 0 \r\n/MORA SOZINHO \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\nEM PROCESSO DE CONTRATAÇÃO MAS QUERENDO SAIR  NÃO ESTA GOSTANDO, NÃO GOSTA DE SERVIÇOS DE OBRAS. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL - MUITO SIMPLES, SEM INFORMATICA "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

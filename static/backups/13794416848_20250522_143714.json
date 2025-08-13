@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17669"
+    ],
+    "nome_completo": [
+        "MARCIA COSTA DE PAULA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31920560"
+    ],
+    "endereco": [
+        "RUA SÃO BENEDITO"
+    ],
+    "numero": [
+        "45"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SÃO MARCOS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98271-2445"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "SP"
+    ],
+    "cidade_nasc": [
+        "JUNDIAÍ"
+    ],
+    "data_nasc": [
+        "1970-08-04"
+    ],
+    "idade": [
+        "54"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13794416848"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MGS MINAS"
+    ],
+    "funcao1": [
+        "ASG- 05/2024-ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS É FUNCIONARIA APOIO E MANDAM ELA PARA SETORES MUITO LONGE DA CASA DELA."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA EM ESCOLAS;\r\nLIMPA JANELAS;\r\nLIMPA AS SALAS DE AULA;\r\nBATE MÁQUINA ENCERADEIRA."
+    ],
+    "empresa2": [
+        "S&M TRANSPORTES S.A"
+    ],
+    "funcao2": [
+        "ASG- 12/2023-03/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA, SEGUNDO ELA NAO SOUBE O MOTIVO."
+    ],
+    "salario2": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa2": [
+        "LAVACAO DE ONIBUS DA TRANSPORTADORA."
+    ],
+    "empresa3": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao3": [
+        "ATENDENTE DE FRIOS- 11/2021-06/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS TRABALHAVA DE 08 AS 17H MAS SEMPRE FICAVA ATÉ 20/21H E COMO TRABALHAVA DE DOMINGO A DOMINGO ESTAVA SE SENTINDO DESGASTADA DA ROTINA."
+    ],
+    "salario3": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa3": [
+        "FATIAVA FRIOS; \r\nREPOSICAO DE MERCADORAS;\r\nLIMPEZA DO SETOR."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (25 E 31);\r\nMORA COM O COMPANHEIRO E OS FILHOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCANDIDATA ALEGA NAO FUMAR;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCOMUNICACAO OK, ALEGA TOTAL DISPOSICAO PARA O QUE FOR NECESSARIO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATA NAO FOI APROVADA NA NEFROCLINICAS NEM DEU RETORNO AS MENSAGENS PARA QUE PUDESSE SEM ENCAIXADA EM OUTRA VAGA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

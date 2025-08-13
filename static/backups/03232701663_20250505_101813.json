@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "RENATA MORATO DOS SANTOS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31615420"
+    ],
+    "endereco": [
+        "Rua Medéia"
+    ],
+    "numero": [
+        "696"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Minascaixa"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98117-9965"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1979-02-27"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03232701663"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHA FAZENDO BRONZES "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO - CONSERVO SERVIÇOS GERAIS 18/02/2014- 02/01/2016 "
+    ],
+    "funcao1": [
+        "SUPERVISORA "
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, NÃO INFORMARAM O MOTIVO. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "RESPONSAVEL PELA ESTAÇÃO BHBUS- MOVE "
+    ],
+    "empresa2": [
+        "CONSERVO SERVIÇOS GERAIS LTDA 16/05/2013-23/09/2012 "
+    ],
+    "funcao2": [
+        "COLETA DE LIXO DOMICILIAR "
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "RESOLV PRESTADORA LTDA 06/11/2012-16/04/2013"
+    ],
+    "funcao3": [
+        "LIMPADOR DE VRIDROS "
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DE PESQUISA NA INTERNET\r\nDESEMPREGADA- 2016 \r\nAUTONOMA- PROFISSIONAL BRONZE - 2.500,00 \r\n1 FILHO 25 ANOS\r\nCONSEGUE FICAR NO AMBIENTE DE TRABALHO SEM FUMAR ( 3 CIGARROS POR DIA) \r\n "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FUMANTE, "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

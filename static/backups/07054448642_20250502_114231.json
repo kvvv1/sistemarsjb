@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "SIDNEY CASSIMIRO DA SILVA SOUZA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33172140"
+    ],
+    "endereco": [
+        "RUA GIL CARVALHO"
+    ],
+    "numero": [
+        "852"
+    ],
+    "complemento": [
+        "BLOCO 5 APT 202"
+    ],
+    "bairro": [
+        "MONTE CARLO"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 99336-0006"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1990-11-11"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07054448642"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CARSO INSTALACOES"
+    ],
+    "funcao1": [
+        "INSTALADOR- 23/10/2023- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR DEVIDO A DESCONTOS INDEVIDOS NO SEU SALARIO QUE A EMPRESA FEZ."
+    ],
+    "salario1": [
+        "R$ 1.518,00"
+    ],
+    "atividades_empresa1": [
+        "INSTALADOR DE TV A CABO E INTERNET;\r\nRECEBE PRODUTIVIDADE POR META"
+    ],
+    "empresa2": [
+        "CENTURY CSC"
+    ],
+    "funcao2": [
+        "ASSISTENTE DE IMPLANTACAO E MANUTENCAO DE REDES- 07/2021-08/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A REDUCAO DE CUSTOS DA EMPRESA, SEGUNDO ELE."
+    ],
+    "salario2": [
+        "R$ 300,00"
+    ],
+    "atividades_empresa2": [
+        "MANUTENCAO DE REDES DE INTERNET"
+    ],
+    "empresa3": [
+        "SOFTMIG"
+    ],
+    "funcao3": [
+        "INSTALADOR- 07/2018-06/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS SURGIU UMA OPORTUNIDADE MELHOR NA CENTURY"
+    ],
+    "salario3": [
+        "R$ 1.410,00"
+    ],
+    "atividades_empresa3": [
+        "MANUTENCAO DE REDES DE INTERNET"
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n1 FILHA (4 ANOS);\r\nMORA COM A ESPOSA E A FILHA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS; \r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nAPESAR DE TER TRABALHADO COM MANUTENÇÃO TEM INTERESSE EM VAGAS DE PORTARIA POIS GOSTARIA DE TER NOVAS EXPERIENCIAS;\r\nÉ UMA PESSOA COMUNICATIVA E ACREDITA QUE POR ISSO TEM PERFIL PARA PORTEIRO;\r\nNAO TEM PROBLEMA EM TIRAR A BARBA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

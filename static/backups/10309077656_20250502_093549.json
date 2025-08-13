@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "EURICO SOARES DE OLIVEIRA JUNIOR"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34545750"
+    ],
+    "endereco": [
+        "Rua Weber"
+    ],
+    "numero": [
+        "144"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Santana"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 99354-5151"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1991-01-01"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "OMEPRAZOL"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10309077656"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SABRA TERCEIRIZACAO- TRABALHA NO CONDOMINIO ESPANHA"
+    ],
+    "funcao1": [
+        "ENCARREGADO- 29/07/2024-26/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS A SABRA PERDEU O SETOR E ELE FOI PARA APOIO."
+    ],
+    "salario1": [
+        "R$ 2.463,29"
+    ],
+    "atividades_empresa1": [
+        "COBRIA O PORTEIRO;\r\nCUIDAVA DA MANUTENÇÃO DO CONDOMINIO- HIDRAULICA, ELETRICA E ALVENARIA;\r\nFAIZ LIMPEZA;\r\nJA PRECISOU INTALAR SENSOR DE LUZ E LUMINÁRIA, FAZER PINTURA, TROCA DE GÁS. FAZIA PEQUENOS REPAROS."
+    ],
+    "empresa2": [
+        "CONFIARE"
+    ],
+    "funcao2": [
+        "ZELADOR- 02/2024-06/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS SURGIU OPORTUNIDADE MELHOR DE TRABALHO, NA SABRA."
+    ],
+    "salario2": [
+        "R$ 2.302,14"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ASSOCIACAO NOBREGA DE EDUCACAO"
+    ],
+    "funcao3": [
+        "ASG- 11/2023-12/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO PARA BUSCAR VAGA QUE PAGASSE MELHOR."
+    ],
+    "salario3": [
+        "R$ 1.535,09"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "JA FEZ ENTREVISTA NA JB HÁ 01 ANO; NAO É EX FUNCIONARIO;\r\nSEM FILHOS;\r\nMORA COM A COMPANHEIRA, MAS NAO É CASADO;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "JA FOI ENTR"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

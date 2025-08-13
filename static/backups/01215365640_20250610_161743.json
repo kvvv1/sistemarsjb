@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19002"
+    ],
+    "nome_completo": [
+        "WAGNER ALVES MARQUES"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31130190"
+    ],
+    "endereco": [
+        "Rua Industrial"
+    ],
+    "numero": [
+        "47"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Cachoeirinha"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98697-4950"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1982-02-03"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01215365640"
+    ],
+    "cursos_realizados": [
+        "ADMINISTRAÇÃO \r\nATENDIMENTO AO CLIENTE\r\nPORTARIA \r\nDESIGNER GRAFICO \r\nMANUTENÇÃO DE COMPUTADORES "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "BV CHURRASCARIA "
+    ],
+    "funcao1": [
+        "GERENTE ADMINISTRATIVO "
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, EMPRESA VENDEU PARA OUTRO GRUPO DEPOIS DA PANDEMIA "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "GESTÃO DE PESSOAS \r\nADMINISTRATIVO: COMPRAS, FINANCEIROS, ATENDIMENTOS "
+    ],
+    "empresa2": [
+        "POSTO CRISTIANO MACHADO "
+    ],
+    "funcao2": [
+        "SUBGERENTE "
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, PORQUE RECEBEU UMA PROPOSTA MELHOR PARA IR NA CHURRASCARIA, A ESCALA ERA MELHOR, DEVIDO POSTO TRABALHAR 6X1 "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ACADEMIA SION "
+    ],
+    "funcao3": [
+        "COORDENADOR ADMINISTRATIVO "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "DEMITIDO, O GE"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO ATRAVES DE GRUPO DE EMPREGOS \r\nDESEMPREGADO- 2 ANOS \r\nTRABALHAVA COM MEI - TURISMO ( EMPRESA PROPRIA)  \r\nESTA ATUANDO TERCEIRIZADO EM UMA EMPRESA DE TURISMO, VENDAS ONLINE NAS REDES SOCIAIS  1.200,00 \r\n1 FILHA 15 ANOS - ALUGUEL, MORA SOZINHO \r\nTRABALHOU HA ALGUNS ANOS ATRAS COM PORTARIA E GOSTAVA MUITO, ESTA QUERENDO INGRESSAR NOVAMENTE PARA SAIR DA AREA ADMINISTRATIVA \r\nPRETENSÃO SALARIAL- 1.800,00 \r\nDISPONIBILIDADE PARA SER FERISTA OU APOIO \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS.  \r\nINFORMATICA AVANÇADA\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

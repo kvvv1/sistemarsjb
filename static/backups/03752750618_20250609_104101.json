@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NORDESTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1486"
+    ],
+    "nome_completo": [
+        "JUSSARA RODRIGUES BARRETO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31970754"
+    ],
+    "endereco": [
+        "PRAÇA UM MIL NOVECENTOS E QUARENTA E SEIS"
+    ],
+    "numero": [
+        "320"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "VITÓRIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98732-3628"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1979-11-30"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03752750618"
+    ],
+    "cursos_realizados": [
+        "Info: basico - excel e um sistema da empresa "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "GLOBALTECH BRASIL "
+    ],
+    "funcao1": [
+        "PORTEIRA / 07/2023 - "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR DEVIDO A ATRASOS DE PAGAMENTO. "
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        "Setor: HOSPITAL DAS CLINICAS / 12X36 - DIURNO / Controle de acesso, receber mercadorias. Portaria Informatizada - Utiliza excel. "
+    ],
+    "empresa2": [
+        "CONSERVO "
+    ],
+    "funcao2": [
+        "PORTEIRO / 04/2022-04/2023 "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PERDA DE SETOR, PERMANECEU NO HOSPITAL COM A EMPRESA QUE ASSUMIU O POSTO."
+    ],
+    "salario2": [
+        "R$ 8,88"
+    ],
+    "atividades_empresa2": [
+        "Setor: HOSPITAL DAS CLINICAS / 12X36 - NOTURNO / Controle de acesso, receber mercadorias. Portaria Informatizada - Utiliza excel. "
+    ],
+    "empresa3": [
+        "GESTSERVI - GESTÃO E TERCEIRIZAÇÃO "
+    ],
+    "funcao3": [
+        "PORTEIRA/ 12/2021-07/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PERDA DE SETOR, PERMANECEU NO HOSPITAL COM A EMPRESA QUE ASSUMIU O POSTO."
+    ],
+    "salario3": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa3": [
+        "Setor: HOSPITAL DAS CLINICAS / 12X36 - NOTURNO / Controle de acesso, receber mercadorias. Portaria Informatizada - Utiliza excel. "
+    ],
+    "observacoes": [
+        "/FILHOS: MAIORES DE IDADE \r\n/MORA COM ESPOSO \r\n/ATUALMENTE TRABALHA? SIM, INTENÇÃO DE SAIR \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK\r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT\r\n/INFORMATICA BASICO - EXCEL, PLANILHAS, OUTLOOK. \r\n/OBS: LEVE SOBREPESO \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

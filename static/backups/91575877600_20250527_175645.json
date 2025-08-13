@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1775"
+    ],
+    "nome_completo": [
+        "SONIA FERREIRA RODRIGUES"
+    ],
+    "estado_civil": [
+        "VIÚVO"
+    ],
+    "cep": [
+        "32050190"
+    ],
+    "endereco": [
+        "RUA VL - 15"
+    ],
+    "numero": [
+        "495"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "NOVA CONTAGEM"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 98643-4234"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1972-07-10"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "91575877600"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "MGS- TRABALHA EM ESCOLA"
+    ],
+    "funcao1": [
+        "CANTINEIRA-06/2024- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS ESTA TRABALHANDO MUITO LONGE DE CASA, NO BARREIRO"
+    ],
+    "salario1": [
+        "R$ 1.546,21"
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        "APOIO FACILITIES- TRABALHOU EM HOSPITAIS"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS-03-04/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS O MARIDO ESTAVA DOENTE E ACABOU FALECENDO DEPOIS."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "INVISTA CONCEITOS- TRABALHOU NO CORREIOS"
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS- 04-05/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS QUEBROU O PÉ E FICOU AFASTADA, QUANDO VOLTOU QUERIAM MUDA-LA DE SETOR E ELA NAO QUIS E ENTÃO PEDIU PARA SER DESLIGADA PELA EMPRESA."
+    ],
+    "salario3": [
+        "R$ 1.400,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA; NUNCA FEZ ENTREVISTA NA JB;\r\n\r\n4 FILHOS (32,30,29,27);\r\n\r\nMORA COM 2 FILHAS;\r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "SUZIMAR BEZERRA FALCÃO "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31540090"
+    ],
+    "endereco": [
+        "Rua Salto da Divisa"
+    ],
+    "numero": [
+        "54"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Jardim Leblon"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 97160-7238"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "PI"
+    ],
+    "cidade_nasc": [
+        "Teresina"
+    ],
+    "data_nasc": [
+        "1986-05-20"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "89840909215"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MACNA HOTEIS"
+    ],
+    "funcao1": [
+        "CAMAREIRA JUNIOR III- 24/11/2023- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR DEVIDO A MUDANCAS NA GESTAO ENTAO ELA ESTÁ INSATISFEITA COM A EMPRESA."
+    ],
+    "salario1": [
+        "R$ 2.117,12"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE QUARTOS;\r\nLIMPEZA DO HOTEL;\r\nARRUMA CAMA, LAVA BANHEIROS."
+    ],
+    "empresa2": [
+        "DNA FACILITIES"
+    ],
+    "funcao2": [
+        "ASG- 09/2023-10/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS FOI OFERTADO UM SALARIO E QUANDO RECEBEU O 1 SALARIO O SALARIO ERA OUTRO."
+    ],
+    "salario2": [
+        "R$ 1.440,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "SOCIEDADE INTELIGENCIA E CORACAO"
+    ],
+    "funcao3": [
+        "ASG- 02/2022-08/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A CORTE DE FUNCIONARIOS"
+    ],
+    "salario3": [
+        "R$ 1.558,52"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DE SALAS, CORREDORES E BANHEIROS"
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\n2 FILHOS (12,22);\r\nMORA SOMENTE ELA E A FILHA MAIS NOVA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nEXPERIENCIAS VERIFICADAS NA CTPS DIGITAL DA CANDIDATA;\r\nFOI QUESTIONADA QUANTO A DIFERENÇA SALARIAL E ELA INFORMOU QUE NAO SE IMPORTA."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "NAO COMPARECEU A ENTREVISTA AGENDADA COM SUPERVISOR DIA 0"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

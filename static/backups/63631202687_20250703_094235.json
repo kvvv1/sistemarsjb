@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19514"
+    ],
+    "nome_completo": [
+        "BRUNO GRAY GALDINO "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        " 31748-066"
+    ],
+    "endereco": [
+        "Rua Walter Diniz Camargos"
+    ],
+    "numero": [
+        "17"
+    ],
+    "complemento": [
+        "APT 89 BL 6"
+    ],
+    "bairro": [
+        "Jaqueline"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99236-2098"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1965-09-20"
+    ],
+    "idade": [
+        "59"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "63631202687"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONSTRUTORA APIA "
+    ],
+    "funcao1": [
+        "VIGIA "
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, PERDA DE CONTRATO TEVE QUE MANDAR TODO MUNDO EMBORA "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "VIGIA DE OBRA - CUIDAR DA PORTARIA ENTRADA E SAIDA DE VEICULOS - PLANILHA MANUAL \r\nRONDA DO LOCAL \r\nCUIDAR DO PATRIMONIO \r\nTRABALHA DIURNO 07:00 AS 19:00 "
+    ],
+    "empresa2": [
+        "EDIFICIO LEONARDO "
+    ],
+    "funcao2": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CONDOMINIO RESIDENCIAL "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DE APLICATIVO DE EMPREGOS\r\nDESEMPREGADO- 2 MESES \r\nNAMORA - 3 FILHOS ( 32,30,27 ANOS) \r\nDISPONIBILIDADE PARA SER FERISTA E APOIO \r\nQUER ABRIR MÃO DO SEGURO DESEMPREGO \r\nSEM CONHECIMENTO EM INFORMATICA "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13112"
+    ],
+    "nome_completo": [
+        " JULIO CASSIMIRO DIAS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30270200"
+    ],
+    "endereco": [
+        "386"
+    ],
+    "numero": [
+        "Rua Tocaios"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "PARAÍSO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99911-6123"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1970-04-12"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "INDAPAMIDA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "87968282691"
+    ],
+    "cursos_realizados": [
+        "INFO: PREENCHER FICHA\r\nINGLÊS\r\n"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CEDRUS"
+    ],
+    "funcao1": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR DEVIDO AO HORARIO"
+    ],
+    "salario1": [
+        "R$ 1.512,00"
+    ],
+    "atividades_empresa1": [
+        "CONDUZ CADEIRANTE ATE A SALA DE ATENDIMENTO\r\nSEGURANÇA "
+    ],
+    "empresa2": [
+        "SESC - IPIRANGA"
+    ],
+    "funcao2": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU POR QUE NAÕ TINHA SETOR NOTURNO - PEDIU DEMISSÃO. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "SÓ ORIENTAVA QUE CHEGAVA \r\nE FECHAVA O ESTABELECIMENTO "
+    ],
+    "empresa3": [
+        "ED LONDRES"
+    ],
+    "funcao3": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia3_anos": [
+        "13"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI IMPLANTANDO PORTARIA VIRTURAL."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM UM SOBRINHO ( 22 ANOS)\r\nPREFERE ESCALA NOTURNA - CONSEGUE FICAR A NOITE TODA ACORDADO. \r\nPONTO POSITIVO: COMPROMETIMENTO COMUNICATIVO\r\nPONTO NEGATIVO: TEM DIFICULDADES EM CULTIVAR AMIZADES.\r\nHOBBY: VOLEI E LER - O SERTÃO VAI VIRAR MAR. \r\nTEM BOA APARÊNCIA, TEM BOA COMUNICAÇÃO E BOM PERFIL. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "NÃO COMPARECEU NA ENTREVISTA COM "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

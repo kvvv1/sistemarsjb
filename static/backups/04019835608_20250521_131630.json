@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "18198"
+    ],
+    "nome_completo": [
+        "SUELI VICENTE BERNARDINO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34600370"
+    ],
+    "endereco": [
+        "Rua Grão Mogol"
+    ],
+    "numero": [
+        "162"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 98590-7612"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "PR"
+    ],
+    "cidade_nasc": [
+        "Assaí"
+    ],
+    "data_nasc": [
+        "1975-04-06"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "GLIFAGE PARA DIABETES"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04019835608"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "LIFE CENTER"
+    ],
+    "funcao1": [
+        "ASG-11/11/2024-ABERTO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS ESTAVA SOBRECARREGADA."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "FAZIA LIMPEZA; NAO BATIA MAQUINA;\r\nLIMPEZA DO PRONTO SOCORRO;\r\nLIMEZA MANUAL, LAVAR BANHEIRO, LAVAR O ELEVADOR E SANITIZAR."
+    ],
+    "empresa2": [
+        "CASA DE FAMILIA"
+    ],
+    "funcao2": [
+        "DOMESTICA-06/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS DESCOBRIU QUE A EMPRESA DESCONTAVA O INSS DELA MAS NAO ESTAVA PAGANDO ELE."
+    ],
+    "salario2": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DA CASA; OLHAVA CRIANCAS;\r\nLAVAVA, PASSAVA E COZINHAVA."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\nUNIAO ESTÁVEL;\r\nMORA SOMENTE ELA E O COMPANHEIRO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nSEM RESTRIÇÕES COM LIMPEZA PESADA;\r\nA CANDIDATA TEM BOA COMUNICACAO E TEM UM PERFIL CALMO;\r\nANTES DE TRABALHAR NA CASA DE FAMILIA FICOU MUITOS ANOS SEM CARTEIRA ASSINADA, POIS ELA PRECISAVA CUIDAR DA SUA MÃE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nTRANQUILO TRABALHAR EM EQUIPE;\r\nPEDIR ENVIO DA CTPS DIGITAL."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

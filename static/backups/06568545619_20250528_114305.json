@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17436"
+    ],
+    "nome_completo": [
+        "CLEBER JUNIOR NUNES DE ARAUJO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32431075"
+    ],
+    "endereco": [
+        "RUA DIEGO DE ORDAZ"
+    ],
+    "numero": [
+        "107"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "ELDORADO (PARQUE DURVAL DE BARROS)"
+    ],
+    "cidade": [
+        "IBIRITÉ"
+    ],
+    "telefone": [
+        "(31) 98218-1964"
+    ],
+    "email": [
+        "clebernunes168@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "IBIRITÉ"
+    ],
+    "data_nasc": [
+        "1984-05-01"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06568545619"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "HJR- TRABALHAVA PARA A SUGGAR"
+    ],
+    "funcao1": [
+        "AUX DE PRODUCAO- 17/02/2025- 03/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "16"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO DEVIDO A DISTANCIA E POR ESTAR DESMOTIVADO COM O SALÁRIO."
+    ],
+    "salario1": [
+        "R$ 1.772,72"
+    ],
+    "atividades_empresa1": [
+        "PINTURA DE PEÇAS DE FOGÃO."
+    ],
+    "empresa2": [
+        "COMERCIAL AKTEM- SUPERMERCADO"
+    ],
+    "funcao2": [
+        "GERENTE COMERCIAL- 16/02/2024-04/03/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS A EMPRESA ERA FAMILIAR ENTÃO ELE NAO ESTAVA GOSTANDO DA FORMA COMO SE COMUNICAVAM E PREFERIU SAIR."
+    ],
+    "salario2": [
+        "R$ 2.610,92"
+    ],
+    "atividades_empresa2": [
+        "ORIENTAVA OS FUNCIONARIOS DE CAIXA;\r\nTAMBEM ATENDIA NO CAIXA;\r\nATENDIMENTO AO CLIENTE;"
+    ],
+    "empresa3": [
+        "SEGEX SEGURANCA- TRABALHOU NO CEASA"
+    ],
+    "funcao3": [
+        "VIGILANTE- 16/06/2022-12/02/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO DEVIDO A MOTIVO PESSOAL"
+    ],
+    "salario3": [
+        "R$ 2.185,51"
+    ],
+    "atividades_empresa3": [
+        "VIGILANCIA DO PATRIMÔNIO;\r\nCONTROLE DE ACESSO MANUAL."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA; VEIO POR RECOMENDACAO DE UM AMIGO;\r\nOUTRAS EXPERIENCIAS: 1 ANO COMO MONITOR CFTV NA SEGEX E 06 ANOS COMO MONITOR DE SEGURANCA NA PLANTAO SERVICOS;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nINFORMÁTICA BÁSICA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7033"
+    ],
+    "nome_completo": [
+        "SHIRLEI LUIZA PEREIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30421418"
+    ],
+    "endereco": [
+        "441"
+    ],
+    "numero": [
+        "Rua França"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "JARDIM AMÉRICA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99296-2032"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1983-12-12"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "7"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07439596633"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FREELANCER COMO DIARISTA. "
+    ],
+    "empresa1": [
+        "ANGRA - "
+    ],
+    "funcao1": [
+        ""
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS ESTAVAM TROCANDO ELA DE HORÁRIO. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "MARTMINAS / BAIRRO: ESTORIL / LIMPEZA EM GERAL, BATER MAQUINA, PASSAR PANO, LIMPAR VIDRO, LIMPEZA DAS MESAS DO RESTAURANTE, LAVAR BANHEIRO. "
+    ],
+    "empresa2": [
+        "VERZANI E SANDRINI "
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS SE MUDOU DO JARDIM CANADÁ PARA BH, A EMPRESA NÃO TEVE SETOR PARA REALOCAR ELA. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "SETOR: EMPRESA DO RAMO DE METAIS / LAVAR BANHEIRO, PASSAR PANO, LIMPEZA EM GERAL DO AMBIENTE. / ESCALA: 4 HORAS (TURNO DA MANHÃ) - 08H AS 12H "
+    ],
+    "empresa3": [
+        "JR HIGIENIZAÇÃO "
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "SETOR: BOULEVARD SHOPPING / ESCALA 12X36 / FICAVA NA PRAÇA DE ALIMENTAÇÃO - LIMPEZA DAS MESAS, RECOLHER BANDEJAS, RECOLHER LIXOS. "
+    ],
+    "observacoes": [
+        "/ALEGA QUE PRETENDE SE MUDAR PARA JOINVILLE. \r\n/FILHOS: 7 , SOMENTE 2 MENORES (12, 15) \r\n/MORA COM 4 FILHOS \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO\r\n/TEM VEÍCULO PRÓPRIO? VT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "REPROVADA, SEM ESTABILIDADE "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

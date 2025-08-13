@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17630"
+    ],
+    "nome_completo": [
+        "DANIELE PEREIRA ROCHA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33205-244"
+    ],
+    "endereco": [
+        "Rua Esmeralda"
+    ],
+    "numero": [
+        "205"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SANTA MARIA"
+    ],
+    "cidade": [
+        "VESPASIANO"
+    ],
+    "telefone": [
+        "(33) 99414-266"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1995-06-04"
+    ],
+    "idade": [
+        "29"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11531507603"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        ""
+    ],
+    "funcao1": [
+        ""
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "None"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "None"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "CURRICULO INDICADO PELA MARCIA (SUP TREINAMENTO LIMPEZA);\r\nPRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (08,12);\r\nMORA COM O PAI DELA E OS FILHOS;\r\nSEM QUESTÕES DE SAÚDE OU CIRURGIA AGENDADA;\r\nNUNCA TRABALHOU DE CARTEIRA ASSINADA- TRABALHOU SEM CARTEIRA ASSINADA EM 2 LOCAIS- Consultório Odontológico Dra. Jane- 01/2022 a 01/2023- AUX DE DENTISTA-PEDIU DESLIGAMENTO POIS IA SE MUDAR DE CIDADE E IR PARA BELO HORIZONTE (MORAVA EM PEDRA AZUL-MG); PANIFICADORA 24H-ATENDENTE ($1000)- 15/02/2014 a 28/11/2014- 09 MESES- PEDIU PARA SAIR POIS MORAVA LONGE DA PADARIA E O DESLOCAMENTO ESTAVA RUIM PARA ELA;\r\nDESEJA SER CONTRATADA POIS ACREDITA QUE TEM BOA RELACAO COM AS PESSOAS E POR ISSO IRIA SE ADAPTAR COM FACILIDADE;\r\nINFORMÁTICA BÁSICA SEGUNDO ELA, SABE DIGITAR COM FACILIDADE E UTILIZAR EMAIL- TESTE BOM, PREENCHEU TUDO RAPIDAMENTE, APENAS TROCOU O \r\n : POR ;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

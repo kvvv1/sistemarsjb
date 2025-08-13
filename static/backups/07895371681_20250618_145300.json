@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1000"
+    ],
+    "nome_completo": [
+        "DOUGLAS DAMACENO TORRES FERREIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31660300"
+    ],
+    "endereco": [
+        "Rua Djalma da Silva"
+    ],
+    "numero": [
+        "8"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "Mantiqueira"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98659-8129"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1985-11-09"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "None"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07895371681"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "Trabalhando de aplicativo- alugado ( perdeu o carro recentemente) \r\n\r\n3.000,00"
+    ],
+    "empresa1": [
+        "AMERICANAS "
+    ],
+    "funcao1": [
+        "LIDER DE PREVENÇÃO "
+    ],
+    "tempo_permanencia1_anos": [
+        "7"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Demitido, por conta da recuperação judicial e teve que fazer redução de quadro. "
+    ],
+    "salario1": [
+        "R$ 2.400,00"
+    ],
+    "atividades_empresa1": [
+        "Fiscalização da loja, supervisão de serviços de prevenção contra perdas, furtos e extravios, monitoramento de cameras, organização de escala de trabalho dos funcionários, elaboração de relatorio- tudo atraves de computador; "
+    ],
+    "empresa2": [
+        "CONSERVO "
+    ],
+    "funcao2": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Demitido, perda de contrato com o setor "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "Central de esterilização. "
+    ],
+    "empresa3": [
+        "None"
+    ],
+    "funcao3": [
+        "None"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "Ficou sabendo da vaga atraves da tia.\r\n\r\nDesempregado- 07/2022\r\n\r\nCasado com registro civil- 2 filhos ( 12,3 anos) \r\n\r\nTem conhecimento em informatica: word, excel, power point\r\n\r\nDisponibilidade para inicio imediato- nenhuma viagem ou cirurgia marcada.\r\n\r\nTem facilidade para lidar com pessoas, educação e gosta de lidar com pessoas.\r\n\r\nCiente de salarios e beneficios - atende. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

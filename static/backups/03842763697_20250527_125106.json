@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17644"
+    ],
+    "nome_completo": [
+        "TEREZA CRISTINA DA SILVA VIEIRA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31842720"
+    ],
+    "endereco": [
+        "RUA MARIA HELENA ROCHA"
+    ],
+    "numero": [
+        "50"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "TUPI B"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99678-4680"
+    ],
+    "email": [
+        "terezacristinabh40@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1977-03-03"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03842763697"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "FLAVIA SANTOS- AVANTE"
+    ],
+    "funcao1": [
+        "ASG-18/12/2024-17/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO, POR MOTIVOS PESSOAIS, ACREDITA QUE A EMPRES É TÓXICA, SEGUNDO ELA."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "MF CLEAN- TRABALHOU NA CATEDRAL CRISTO REI"
+    ],
+    "funcao2": [
+        "ASG- 31/10/2024-17/12/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS ERA APENAS PARA PÓS OBRA, COM PRAZO DE CONTRATO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ALEXANDRE VALERIO"
+    ],
+    "funcao3": [
+        "SECRETARIA EXECUTIVA- 09/2015-2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FEZ UM ACORDO PARA SER DESLIGADA POIS SURGIU OPORTUNIDADE DE TRABALHAR AUTONOMA COM LIMPEZA, ONDE RECEBERIA 250$ POR DIA TRABALHADO."
+    ],
+    "salario3": [
+        "R$ 1.000,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n3 FILHOS (30,21,13); \r\nMORA SOMENTE ELA E O FILHO MAIS NOVO;\r\nDISPONIVEL PARA HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "PERFIL PROBLEMÁTICO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO OESTE,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17329"
+    ],
+    "nome_completo": [
+        "CRISTINA FERREIRA DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "RUA AMILTON"
+    ],
+    "numero": [
+        "241"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "LINDEIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97155-9053"
+    ],
+    "email": [
+        "ferreiracristina1256@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "TEÓFILO OTONI"
+    ],
+    "data_nasc": [
+        "1976-06-10"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "26198408809"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CEMEI VILA SAO PAULO"
+    ],
+    "funcao1": [
+        "MONITORA ESCOLAR"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA DEVIDO A TERMINO DE CONTRATO PELA PREFEITURA."
+    ],
+    "salario1": [
+        "R$ 1.518,00"
+    ],
+    "atividades_empresa1": [
+        "CUIDAVA DE CRIANÇAS DE INCLUSAO."
+    ],
+    "empresa2": [
+        "MATERDEI"
+    ],
+    "funcao2": [
+        "AUX DE HIGIENIZACAO- 12/2019-05/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A UM CORTE DE FUNCIONARIOS NA PANDEMIA DA COVID."
+    ],
+    "salario2": [
+        "R$ 1.068,17"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DO CTI;\r\nLIMPEZA PESADA;\r\nLIMPEZA DE LEITOS;\r\nNAO BATIA MÁQUINA."
+    ],
+    "empresa3": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao3": [
+        "FISCAL DE LOJA-01/2018-09/2018"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "CONVERSOU PARA SER DEMITIDA POIS ELA TRABALHAVA ATÉ AS 22H E COMO ELA ESTAVA SE MUDANDO DO ELDORADO PARA O LINDÉIA E O DESLOCAMENTO FICARIA DISTANTE."
+    ],
+    "salario3": [
+        "R$ 1.227,00"
+    ],
+    "atividades_empresa3": [
+        "FISCAL DE PREVENÇÃO E PERDAS."
+    ],
+    "observacoes": [
+        "FEZ ENTREVISTA NA JB HÁ 2 ANOS; TEM INTERESSE EM VAGA DE PORTEIRA, MENSAGEIRA OU COPEIRA;\r\n2 FILHOS (25,27);\r\nMORA SOMENTE ELA E OS FILHOS;\r\nDE 2021 A 2024 TRABALHOU COMO FREELANCER EM ÁREA DE PORTARIA E VIGIA- SEM CARTEIRA ASSINADA;\r\nINFORMÁTICA BÁSICA: TEM EXPERIENCIA EM UTILIZAR O COMPUTADOR;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATA TEM BOA COMUNICACAO E BOA APRESENTAÇÃO PESSOAL;\r\nAGENDAR PARA NEFROCLINICAS- ANDRE"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "André Buzin"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATA FOI CHAMADA PARA VAGA DIA 24/04 E NAO TEM INTERESSE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

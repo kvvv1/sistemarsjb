@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12900"
+    ],
+    "nome_completo": [
+        "LUCIENE APARECIDA DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31780970"
+    ],
+    "endereco": [
+        "80"
+    ],
+    "numero": [
+        "RUA SETE "
+    ],
+    "complemento": [
+        "CS 3"
+    ],
+    "bairro": [
+        "JAQUELINE"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99941-1311"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1972-09-21"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "94237000630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RCA PRODUTOS- TRABALHA NO HOSPITAL DAS CLINICAS"
+    ],
+    "funcao1": [
+        "SERVENTE DE LIMPEZA-12/2023- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS BUSCA UMA VAGA 12X36."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA, PAREDE, CHÃO, TETO;\r\nPASSA MOP;\r\nBATE MAQUINA ENCERADEIRA."
+    ],
+    "empresa2": [
+        "JR HIGIENIZAÇÃO- TRABALHOU NA ARAUJO"
+    ],
+    "funcao2": [
+        "AGENTE DE LIMPEZA- 04/2021-10/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA NOTURNO E NAO PODERIA MAIS TRABALHAR NESSE HORÁRIO."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "LAVAVA BANHEIRO;\r\nVARRIA CALÇADA;\r\nPANO NO CHÃO;\r\nRECOLHIA LIXO;\r\nLIMPAVA PAREDE."
+    ],
+    "empresa3": [
+        "DMA DISTRIBUIDORA- EPA"
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS- 08/2023-11/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS O SALÁRIO ESTAVA BAIXO, NA VISÃO DELA, POIS ERA O MINIMO E NAO DA CATEGORIA."
+    ],
+    "salario3": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DE TODO O SUPERMERCADO."
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n4 FILHOS (MAIORES DE 18 ANOS);\r\nMORA COM A MÃE APENAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATA TEM UM PERFIL BEM CALMO;\r\nBOM PERFIL DE ESTABILIDADE, EXPERIENCIAS CONFERIDAS NA CTPS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

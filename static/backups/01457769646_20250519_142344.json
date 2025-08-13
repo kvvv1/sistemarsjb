@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO,ADMINISTRATIVO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "3685"
+    ],
+    "nome_completo": [
+        "GLAYSSON TADEU DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33935670"
+    ],
+    "endereco": [
+        "90"
+    ],
+    "numero": [
+        "JOSE ALAIR "
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "CEU ANIL - JUSTINOPOLIS"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 99228-2921"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1984-01-21"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01457769646"
+    ],
+    "cursos_realizados": [
+        "CURSANDO ENGENHARIA CIVIL - 8º PERÍODO - PRESENCIAL - KENNEDY \r\nINF: INTERMEDIÁRIO - EXCEL, PP, WORD;   "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "BLENDE ENGENHARIA"
+    ],
+    "funcao1": [
+        "PROJETISTA"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "O SETOR MUDOU PARA SÃO PAULO - FOI DEMITIDO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA AUXILIANDO UM ENGENHEIRO EM PROJETO"
+    ],
+    "empresa2": [
+        "TESE"
+    ],
+    "funcao2": [
+        "PROJETISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "BAIXA DEMANDA. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA SOZINHO\r\nPONTO POSITIVO: PRO ATIVO \r\nPONTO NEGATIVO: COMUNICAÇÃO EM GRUPO"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM CONHECIMENTO TÉCNICO PARA A VAGA E PERFIL."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

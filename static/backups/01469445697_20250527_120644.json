@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17619"
+    ],
+    "nome_completo": [
+        "WERLEM PUJONI DOMINGOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32143231"
+    ],
+    "endereco": [
+        "RUA CANÁRIO BELGA"
+    ],
+    "numero": [
+        "352"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "VILA BOA ESPERANÇA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 97104-6273"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1981-08-23"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01469445697"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "HAPVIDA- HOSPITAL"
+    ],
+    "funcao1": [
+        "PORTEIRO-10/2022-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A GESTÃO NOVA TROCOU TODOS OS FUNCIONÁRIOS."
+    ],
+    "salario1": [
+        "R$ 1.638,94"
+    ],
+    "atividades_empresa1": [
+        "CADASTRO DE ENTRADA DE PACIENTES NO SISTEMA;\r\nCADASTRO NO TOTEM."
+    ],
+    "empresa2": [
+        "VILLAGE ADMINISTRACAO- TRABALHOU EM CONDOMINIO"
+    ],
+    "funcao2": [
+        "PORTEIRO- 04/2022-06/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO, DEVIDO A PERCA DE SETOR, NAO HAVIA OUTRO PARA REMANEJA-LO."
+    ],
+    "salario2": [
+        "R$ 1.742,04"
+    ],
+    "atividades_empresa2": [
+        "REGISTRO DE ENTRADA PELO SYSTEMA BY."
+    ],
+    "empresa3": [
+        "GWR GERENCIAMENTO DE SERVICOS- TRABALHOU EM CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao3": [
+        "PORTEIRO- 05/2017-02/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO, DEVIDO A PERCA DE SETOR, NAO HAVIA OUTRO PARA REMANEJA-LO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "LIAGAVA PARA MORADORES PARA AVISAR ENTRADA DE VISITAS;\r\nRECEBIMENTO DE ENCOMENDAS E ENTREGAVA NOS APARTAMENTOS."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\nMORA COM A COMPANHEIRA E A FILHA (12 ANOS);\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nINFORMÁTICA BASICA: HABITUADO A UTILIZAR;\r\nDE 2019 A 2022 TEVE UM NEGOCIO PRÓPRIO;\r\nNAO TEM EXPERIENCIA CONCRETA COMO ZELADOR- APESAR DE TER SE INSCRITO PARA ZELADOR INDICO PARA PORTEIRO;\r\nDESLOCAMENTO SERIA DE CARRO;\r\nCIENTE DO SALÁRIO E BENFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

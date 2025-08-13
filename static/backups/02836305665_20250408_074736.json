@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "cpf": [
+        "02836305665"
+    ],
+    "recrutador": [
+        "Grasielle Mapa"
+    ],
+    "registro_id": [
+        "17342"
+    ],
+    "name": [
+        "MARIA DO SOCORRO BATISTA DOS SANTOS PEREIRA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30882660"
+    ],
+    "endereco": [
+        "RUA DEPUTADO AUGUSTO GONÇALVES"
+    ],
+    "numero": [
+        "25"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "SERRANO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98444-2912"
+    ],
+    "email": [
+        "mariasbsp@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONCEIÇÃO DO MATO DENTRO"
+    ],
+    "data_nasc": [
+        "1965-08-19"
+    ],
+    "idade": [
+        "59"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "LATEX"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        "PORTARIA\r\nINFO: NÃO TEM CONHECIMENTO \r\nNA ÁREA DE ALIMENTOS"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PATRIKA SERVIÇOS"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PERDEU O SETOR"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "PREPARAVA O CAFE\r\nORGANIZAVA O BANCO\r\nLIMPAVA POEIRA\r\nLIMPAVA SALA\r\n"
+    ],
+    "empresa2": [
+        "SEMPRE SERVIÇOS"
+    ],
+    "funcao2": [
+        "COPEIRA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "A EMPRESA FECHOU"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "COPASA"
+    ],
+    "funcao3": [
+        "COPEIRA"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PERDEEU O SETOR"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM O MARIDO, NO QUAL AJUDA ELE NOS FINAL DE SEMANA EM SEU BAR E TEM UMA FILHA ( 35 ANOS)\r\nPONTO POSITIVO: RESPONSÁVEL \r\nPONTO NEGATIVO: INSEGURANÇA\r\nBOA APRESENTAÇÃO, APARENTA TER 60 ANOS , CONHECIMENTO SOLIDO COMO COPEIRA. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "5227"
+    ],
+    "nome_completo": [
+        "CARLOS MAICK ALVE PIRES "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30390-460"
+    ],
+    "endereco": [
+        "127"
+    ],
+    "numero": [
+        "Rua Dez"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "OLHOS D'ÁGUA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(33) 99107-1656"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "ITAMBACURI"
+    ],
+    "data_nasc": [
+        "1994-11-14"
+    ],
+    "idade": [
+        "30"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06747008642"
+    ],
+    "cursos_realizados": [
+        "CURSO DE ELETRICISTA. \r\nHIDRÁULICA, PEQUENOS REPAROS.\r\nPINTURA OK\r\nTEM CONHECIMENTO EM ROÇADEIRA\r\n"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHOU NA MGS."
+    ],
+    "empresa1": [
+        "ARTEK"
+    ],
+    "funcao1": [
+        "AUX DE COZINHA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTAVA CANSADO DE VIAJAR, POR QUE ESTAVA PERDER O CRESCIMENTO DA FILHA."
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "PASSAVA COM O CARINHO DE VENDAS NOS VAGÕES DE PASSAGEIROS"
+    ],
+    "empresa2": [
+        "PRE MOLDE"
+    ],
+    "funcao2": [
+        "AUX DE PRODUÇÃO"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POR QUE RECEBEU UMA PROPOSTA MELHOR NO TREM"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "MONTAVA PEÇAS PARA CHURRASQUEIRAS"
+    ],
+    "empresa3": [
+        "CHEFÃO"
+    ],
+    "funcao3": [
+        "AUX DE COZINHA"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO POR QUE ESTAVA CANSATIVO A ESCALA DE 6X1"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA SOZINHO, TEM UMA FILHA ( 4 ANOS)\r\nPONTO POSITIVO: PRESTATIVO\r\nPONTO NEGATIVO: FOFOCA O DEIXA MUITO NERVOSO. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "estabilidade"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "18568"
+    ],
+    "nome_completo": [
+        "CLAUDIA DOS SANTOS NERES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32040400"
+    ],
+    "endereco": [
+        "Rua Milton Muniz Rocha"
+    ],
+    "numero": [
+        "61"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Funcionários"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 99910-5496"
+    ],
+    "email": [
+        "vidoclaudia360@gmail.com"
+    ],
+    "estado_nasc": [
+        "BA"
+    ],
+    "cidade_nasc": [
+        "Wenceslau Guimarães"
+    ],
+    "data_nasc": [
+        "1988-05-19"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "sinvastatina "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03490730585"
+    ],
+    "cursos_realizados": [
+        "Info: básico - Digitação"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Posto de gasolina rem"
+    ],
+    "funcao1": [
+        "Frentista"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "teve alergia ao combustivel - pediu demissão."
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Atendia o posto, mas operava caixa"
+    ],
+    "empresa2": [
+        "Posto de bernardo monteiro"
+    ],
+    "funcao2": [
+        "chefe de pista"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Pediu demissão por que o posto mudou de localização e ela optou por ir para o posto próximo a sua casa"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "Treinava colaborador\r\nreceber combustível\r\ncontar estoque "
+    ],
+    "empresa3": [
+        "Posto pica pau"
+    ],
+    "funcao3": [
+        "Frentista"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Pediu demissao por que alega que estava sendo induzida a levar o cliente ao erro para poder bater metas. "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "abastecer e vender produtos para cliente"
+    ],
+    "observacoes": [
+        "mora com o marido e tem dois filhos ( 18 e 12 anos)\r\nponto positivo: honesta e sincera\r\nponto negativo: Perfeccionista.\r\nNão tem problema em pegar dois ônibus ate o setor. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "Fez teste de informatica e não teve bom desempenho! \r\nnão"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

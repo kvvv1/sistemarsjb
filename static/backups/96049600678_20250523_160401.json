@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18491"
+    ],
+    "nome_completo": [
+        "MARCOS ANTONIO DOS SANTOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32180340"
+    ],
+    "endereco": [
+        "Rua Professor Cícero"
+    ],
+    "numero": [
+        "20"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Tijuca"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 99293-4521"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1969-02-01"
+    ],
+    "idade": [
+        "56"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "96049600678"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EDIFICIO REIS"
+    ],
+    "funcao1": [
+        "PORTEIRO- 09/2023-05/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, NAO SOUBE O MOTIVO."
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        "ATENDIMENTO AOS VISITANTES E PRETADORES DE SERVICOS;\r\nRECEBIA ENCOMENDAS;\r\nREGISTRO MANUAL NO LIVRO DO CONDOMINIO;\r\n"
+    ],
+    "empresa2": [
+        "CITI CENTER- CONDOMINIO COMERCIAL"
+    ],
+    "funcao2": [
+        "PORTEIRO- 10/2017-07/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PANDEMIA DA COVID."
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ACESSO NA GARAGEM.;\r\nMONITORAMENTO DE CAMERAS."
+    ],
+    "empresa3": [
+        "ABALIMP"
+    ],
+    "funcao3": [
+        "PORTEIRO-04/2013-09/2016"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO, NAO TEVE MOTIVO NEM CONFLITO, APENAS TROCA DE FUNCIONARIOS, SEGUNDO ELE."
+    ],
+    "salario3": [
+        "R$ 1.300,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO; VEIO POR RECOMENDACAO DO VIZINHO;\r\n2 FILHOS (27,24);\r\nCASADO COM REGISTRO CIVIL; MORA COM O FILHO MAIS NOVO E A ESPOSA;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nINFORMÁTICA BASICA SEGUNDO ELE;\r\nTEM CONHECIMENTO DE MANUTENCAO HIDRAULICA (CONCERTO DE CANOS, TROCAS DE TORNERIAS), ELETRICA (TROCA DE TOMADAS, INTERRRUPTUORES, LAMPADAS, TAMBEM EXECUTA A PARTE ELÉTRICA) E ALVENARIA POSSUI EXPERIENICIA BEM BASICA, FEZ APENAS EM CASA, SEGUNDO ELE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nATUALMENTE TRABALHA AUTONOMO COM MANUTENCAO ELETRICA, HIDRAULICA E JARDINAGEM;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

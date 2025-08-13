@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "ELAINE CRISTINA RIBEIRO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31998090"
+    ],
+    "endereco": [
+        "Rua Laudelina de Melo Jesus"
+    ],
+    "numero": [
+        "70"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Conjunto Paulo VI"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 97317-8032"
+    ],
+    "email": [
+        "elainecontar@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1980-07-25"
+    ],
+    "idade": [
+        "44"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05939384617"
+    ],
+    "cursos_realizados": [
+        "Curso de vigilante A e F\r\nrecepção e portaria \r\nInfo: básico - digitação. \r\n"
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "faz freelance de vigilante e segurança em eventos"
+    ],
+    "empresa1": [
+        "Max Club"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "quer sair para ter uma renda melhor. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "Arruma a loja, repõem itens, vai ao banco. \r\n"
+    ],
+    "empresa2": [
+        "Araujo"
+    ],
+    "funcao2": [
+        "Estoquista"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "Pediu demissão por que estava tendo alergia de manipular os medicamentos "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "Separava medicamento, conferia lote e validade."
+    ],
+    "empresa3": [
+        "Jr Higienização"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "Saiu por esta em busca de outra área. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "retirar o lixo, manter o ambiente limpo."
+    ],
+    "observacoes": [
+        "mora sozinha e tem um filho maior de idade. "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

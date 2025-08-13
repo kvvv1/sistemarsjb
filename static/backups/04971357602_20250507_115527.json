@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "LEANDRO COSTA GOMES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32310150"
+    ],
+    "endereco": [
+        "Rua Getúlio Vargas"
+    ],
+    "numero": [
+        "72"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "JK"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(32) 98504-6145"
+    ],
+    "email": [
+        "leandrocosta474@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Juiz de Fora"
+    ],
+    "data_nasc": [
+        "1979-12-19"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04971357602"
+    ],
+    "cursos_realizados": [
+        "Superior completo em logística "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MetrroBH"
+    ],
+    "funcao1": [
+        "Operador de trem"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "quer sair devido a ser apenas o salario"
+    ],
+    "salario1": [
+        "R$ 3.000,00"
+    ],
+    "atividades_empresa1": [
+        "opera trem "
+    ],
+    "empresa2": [
+        "VLI"
+    ],
+    "funcao2": [
+        "Maquinista"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "pediu demissão por que queria voltar pra minas"
+    ],
+    "salario2": [
+        "R$ 2.275,00"
+    ],
+    "atividades_empresa2": [
+        "operava maquinario"
+    ],
+    "empresa3": [
+        "Montsinai"
+    ],
+    "funcao3": [
+        "porteiro"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "pediu demissão apra ir para ferrovia devido a salario "
+    ],
+    "salario3": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa3": [
+        "recepção de paciente\r\ncontrole de acesso\r\nvigilância "
+    ],
+    "observacoes": [
+        "mora sozinho e tem uma filha de 10 anos. \r\nponto positivo: persistente\r\nponto negativo: perfeccionista. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

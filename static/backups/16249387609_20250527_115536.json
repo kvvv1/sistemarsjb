@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "9055"
+    ],
+    "nome_completo": [
+        "RADYJA PAMELA PAIXAO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30640200"
+    ],
+    "endereco": [
+        "84"
+    ],
+    "numero": [
+        "Rua Olímpio de Castro"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "SANTA MARGARIDA (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97229-2967"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "2003-04-26"
+    ],
+    "idade": [
+        "22"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "16249387609"
+    ],
+    "cursos_realizados": [
+        "NÃO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RESTAURANTE JOAO BOSCO"
+    ],
+    "funcao1": [
+        "ATENDENTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "NÃO ESTA DANDO CERTO COM A EQUIPE E TEVE QUE MUDAR - PEDIU DEMISSÃO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "FAZIA LIMPEZA\r\nSERVIA BEBIDAS NAS MESAS\r\nE OPÇÕES DE CARNE \r\nLIMPEZA NO FINAL DO EXPEDIENTE"
+    ],
+    "empresa2": [
+        "ALVA COSMETICOS"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "A EMPRESA IA MUDAR E IA FICAR FORA DE MÃO PRA ELA E ELA PEDIU PRA SER MANDADA EMBORA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "RESPONSÁVEL PELA LIMPEZA DE TODOS OS SETORES DA FABRICA"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A IRMÃ.\r\nPONTO POSITIVO: RESPONSÁVEL\r\nPONTO NEGATIVO: UM POUCO ESTRESSA - COISAS QUE SAEM DO SEU CONTRROLE.\r\nHOBBY: IR AO CINEMA\r\nBOA APARENCIA, COMUNICAÇÃO OK."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "REPROVADA RH- DESISTIU DE VAGA APÓS REALIZAR TREINAMENTO DIA 11/02"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

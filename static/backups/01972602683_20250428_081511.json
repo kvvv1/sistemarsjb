@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "PEDRO AUGUSTO LOPES VENTURA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30390450"
+    ],
+    "endereco": [
+        "Rua Vinte e Um de Abril"
+    ],
+    "numero": [
+        "5"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Olhos D'Água"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 97255-4845"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2006-03-15"
+    ],
+    "idade": [
+        "19"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01972602683"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        ""
+    ],
+    "funcao1": [
+        ""
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nINDICACAO DO JEFFERSON;\r\nDESLOCAMENTO SERIA DE MOTO PRÓPRIA;\r\nMORA SOMENTE ELE E A AVÓ;\r\nNUNCA TRABALHOU DE CARTEIRA ASSINADA;\r\nTRABALHOU INFORMAL EM UM EDIFICIO COMERCIAL- COMO PORTEIRO- EDIFICIO DANIEL TOLENTINO- A EMPRESA NAO QUIS ASSINAR A CARTEIRA DELE POIS O IRMÃO JA TRABALHAVA LÁ E A EMPRESA NAO AUTORIZAVA FAMILIARES TRABALHAREM NO MESMO PRÉDIO- SALÁRIO DELE ERA DE $1500 SEM BENEFÍCIOS- FAZIA ATENDIMENTO A VISITANTES, PRESTADORES DE SERVIÇO, PREENCHIMENTO DOS VISITANTES NA PLANILHA: NOME E CPF DA PESSOA;\r\nATUALMENTE BUSCA VAGAS DE PORTARIA POIS SE IDENTIFICOU COM A ÁREA;\r\nBUSCA VAGA 12X36 PARA CONCILIAR COM O SEU SERVIÇO DE CORRETOR;\r\nCIENTE DO SALÁRIO;\r\nCANDIDATO TEM COMUNICACAO OK;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "REPROVADO DEVIDO A SER MUITO NOVO;\r\nSEM EXPERIENCIA NENHUMA EM CARTEIRA;\r\nNAO SOUBE EXPLICAR COM CLAREZA O QUE FAZIA NO LOCAL QUE TRABALHOU COMO PORTEIRO SEM CARTEIRA ASSINADA"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

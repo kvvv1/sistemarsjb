@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "11970"
+    ],
+    "nome_completo": [
+        "JONAS REIS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31975400"
+    ],
+    "endereco": [
+        "110"
+    ],
+    "numero": [
+        "Rua H"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "JARDIM VITÓRIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99839-7868"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1988-08-11"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08032964606"
+    ],
+    "cursos_realizados": [
+        "INFO: BASICO - NÃO TEM CONHECIMENTO "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ALLPARK EMPREENDIMENTOS"
+    ],
+    "funcao1": [
+        "OPERADOR DE ESTACIONAMENTO- 21/01/2025 - 12/05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, DEVIDO A CORTE DE FUNCIONÁRIOS."
+    ],
+    "salario1": [
+        "R$ 1.669,50"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "STAFF FORCE SERVICES LTDA"
+    ],
+    "funcao2": [
+        "OP DE ESTACIONAMENTO- 27/12/2024 - 21/01/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS SURGIU VAGA NA ALLPARK."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "GRAJ SOLUCOES EM TRADE E PESSOAS LTDA"
+    ],
+    "funcao3": [
+        "ASSIST DE LOJA- 22/10/2024 - 05/11/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "14"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A SER CONTRATO TEMPORÁRIO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "SEGUNDA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nCONFERI SUAS ULTIMAS 6 EXPERIENCIAS NA CTPS, EM NENHUMA DELAS FICOU MAIS DE 3 MESES;"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM CONHECIMENTO DE INFORMÁTICA;\r\nSEM ESTA\r\nCOMUNICAO CONFUSA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

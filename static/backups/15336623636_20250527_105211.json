@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17594"
+    ],
+    "nome_completo": [
+        "DANIEL BATISTA RODRIGUES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33115190"
+    ],
+    "endereco": [
+        "AVENIDA ÁSIA"
+    ],
+    "numero": [
+        "125"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "BARONESA (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98339-8935"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "2000-10-08"
+    ],
+    "idade": [
+        "24"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "ALERGIA A CAMARÃO E PALMITO."
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15336623636"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONAPE SERVICOS"
+    ],
+    "funcao1": [
+        "AUX DE PRODUCAO- 09/2024-11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS ACREDITA QUE ESTAVA OCORRENDO DESVIO DE FUNÇÃO."
+    ],
+    "salario1": [
+        "R$ 1.610,00"
+    ],
+    "atividades_empresa1": [
+        "REPROCESSAVA CAIXAS DE PRODUTO DE LIMPEZA COM AVARIAS.\r\nPEDIAM QUE ELE CARREGASSSE ESSAS CAIXAS, ELE ACHOU O SERVIÇO PESADO."
+    ],
+    "empresa2": [
+        "FORMACE CONSTRUCOES"
+    ],
+    "funcao2": [
+        "SERVENTE DE OBRA- 10/2022-01/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO APÓS OS 90 DIAS DE EXPERIENCIA APÓS VOLTAR DE UM AFASTAMENTO DEVIDO A CIRURGIA NO TENDÃO."
+    ],
+    "salario2": [
+        "R$ 1.421,20"
+    ],
+    "atividades_empresa2": [
+        "SERVICOS DE AUXILIAR DE OBRA."
+    ],
+    "empresa3": [
+        "SOLUTTION SERVICOS"
+    ],
+    "funcao3": [
+        "AJUDANTE- 16/03/2022-04/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS ERA PARA TRABALHAR VIAJANDO E NAO CHAMARAM ELE PARA O SERVIÇO, ALEGA QUE FICOU PARADO EM CASA E PREFERIU SAIR, DEVIDO A ISSO."
+    ],
+    "salario3": [
+        "R$ 6,05"
+    ],
+    "atividades_empresa3": [
+        "6,05 POR HORA TRABALHADA"
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nFUMA 2 CIGARROS POR DIA (NAO FUMA EM HORARIO DE TRABALHO SEGUNDO ELE);\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO SEM PERFIL;\r\nSEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

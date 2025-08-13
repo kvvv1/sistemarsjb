@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17625"
+    ],
+    "nome_completo": [
+        "DANUBIA NOGUEIRA AGUIAR "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33826060"
+    ],
+    "endereco": [
+        "RUA MANOEL PAES DE ANDRADE"
+    ],
+    "numero": [
+        "99"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "METROPOLITANO"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 99124-1701"
+    ],
+    "email": [
+        "danubianogueiraaguiar7@gmail.com"
+    ],
+    "estado_nasc": [
+        "SP"
+    ],
+    "cidade_nasc": [
+        "SÃO PAULO"
+    ],
+    "data_nasc": [
+        "1995-01-22"
+    ],
+    "idade": [
+        "30"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12169629602"
+    ],
+    "cursos_realizados": [
+        "TECNICO DE ENFERMAGEM \r\nINFO: BASICO - SISTEMA DA EMPRESA, DIGITAÇÃO."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "IMPACTO AUDITORIA MEDICA"
+    ],
+    "funcao1": [
+        "ATENDENTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR DEVIDO A ESCALA."
+    ],
+    "salario1": [
+        "R$ 1.518,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "VERSANI E SANDRINI"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO DEVIDO A ESCALA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DO BANHEIRO"
+    ],
+    "empresa3": [
+        "DAFIT"
+    ],
+    "funcao3": [
+        "BACKOFFICE"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "CONTRATO TEMPORARIO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA SOZINHA, NÃO TEM FILHOS. \r\nPONTO POSITIVO: RESPONSÁVEL\r\nPONTO NEGATIVO: PROCRASTINAR. \r\nNÃO TEM PROBLEMAS EM PEGAR DOIS ONIBUS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

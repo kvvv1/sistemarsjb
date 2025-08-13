@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17495"
+    ],
+    "nome_completo": [
+        "GILBERTO DO CARMO ARAUJO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32676345"
+    ],
+    "endereco": [
+        "RUA MARACANÃ"
+    ],
+    "numero": [
+        "423"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "LARANJEIRAS"
+    ],
+    "cidade": [
+        "BETIM"
+    ],
+    "telefone": [
+        "(31) 98673-6093"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "MOEDA"
+    ],
+    "data_nasc": [
+        "1964-11-19"
+    ],
+    "idade": [
+        "60"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "54397294615"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COOPERATIVA DOS TRANSPORTES- EMPRESA SADA"
+    ],
+    "funcao1": [
+        "VIGILANTE- 31/05/2022- 05/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO POIS QUERIA SAIR PARA DESCANSAR."
+    ],
+    "salario1": [
+        "R$ 1.995,00"
+    ],
+    "atividades_empresa1": [
+        "REGISTRO DE ENTRADA E SAIDA DE VEICULOS;\r\nREGISTRO DE ENTRADA E SAIDA DE PESSOAS;\r\nUTILIZAVA O COMPUTADOR."
+    ],
+    "empresa2": [
+        "KING SOLUCOES- CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao2": [
+        "PORTEIRO-05/04/2018-11/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A EMPRESA ENCERROU AS ATIVIDADES."
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ENTRADA E SAIDA DE MORADORES;\r\nRECEBIA MERCADORIAS E ENTREGAVA."
+    ],
+    "empresa3": [
+        "QUALITY VIGILANCIA- TRABALHOU EM EMPRESAS E SUPERMERCADOS"
+    ],
+    "funcao3": [
+        "VIGILANTE- 10/2014-11/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PERCA DE SETOR, NAO HAVERIA OUTRO SETOR PARA REMANEJA-LO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "CONTROLE DE ENTRADA E SAIDA DE MORADORES;\r\nRECEBIA MERCADORIAS E ENTREGAVA."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n2 FILHOS (35 E 30);\r\nMORA COM A ESPOSA;\r\nDISPONIVEL PARA HORA EXTRA E DOBRAS SE NECESSÁRIO;\r\nINFORMÁTICA BÁSICA: HABITUADO A UTILIZAR COMPUTADOR;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nLOCOMOÇÃO DELE SERIA DE MOTO PRÓPRIA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

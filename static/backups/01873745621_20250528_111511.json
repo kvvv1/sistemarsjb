@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17405"
+    ],
+    "nome_completo": [
+        "ARTHUR RICHARD RIBEIRO LOPES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34700000"
+    ],
+    "endereco": [
+        "RUA SARAIVA"
+    ],
+    "numero": [
+        "355"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "CARVALHO DE BRITO"
+    ],
+    "cidade": [
+        "SABARÁ"
+    ],
+    "telefone": [
+        "(31) 98316-6445"
+    ],
+    "email": [
+        "arthurrichard602@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "2002-06-01"
+    ],
+    "idade": [
+        "22"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01873745621"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VIA SERVICOS DE TELECOM LTDA"
+    ],
+    "funcao1": [
+        "INSTALADOR E REPARADOR-22/08/2022 - 28/01/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO, POIS SE SENTIU RECRIMINADO PELA EMPRESA."
+    ],
+    "salario1": [
+        "R$ 1.332,00"
+    ],
+    "atividades_empresa1": [
+        "INSTALACAO DE LINHAS DE WI-FI, TELEFONE E TV."
+    ],
+    "empresa2": [
+        "TF COMERCIO DE INFORMATICA LTDA"
+    ],
+    "funcao2": [
+        "AUX DE MONTAGEM- 01/02/2022 - 04/05/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A REDUCAO DO QUADRO DE FUNCIONÁRIOS, ALÉM DISSO ALEGARAM QUE ELE CHEGAVA ATRASADO COM FREQUÊNCIA."
+    ],
+    "salario2": [
+        "R$ 1.244,53"
+    ],
+    "atividades_empresa2": [
+        "MONTAGEM DE COMPUTADORES, VIDEOGAMES E ETC."
+    ],
+    "empresa3": [
+        "CENTRAIS DE DISTRIBUICAO RAPIDA DO BRASIL LTDA"
+    ],
+    "funcao3": [
+        "AUX DE ARMAZEM- 22/12/2020 - 24/11/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS CONSEGUIU UMA OPORTUNIDADE MELHOR, QUE ACABOU NAO DANDO CERTO,"
+    ],
+    "salario3": [
+        "R$ 1.190,71"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; VEIO ATRAVES DE UMA COLEGA QUE RECOMENDOU A JB;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nTOTAL DISPONIBILIDADE DE HORARIO E PARA HORA EXTRA;\r\nMORA SOMENTE COM A MÃE ATUALMENTE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE;\r\nSEM PERFIL."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

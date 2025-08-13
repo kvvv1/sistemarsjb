@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19143"
+    ],
+    "nome_completo": [
+        "MARCO AURELIO GERALDO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "RUA JOSE INACIO FILHO "
+    ],
+    "numero": [
+        "1001"
+    ],
+    "complemento": [
+        "APT 302"
+    ],
+    "bairro": [
+        "INGA "
+    ],
+    "cidade": [
+        "BETIM "
+    ],
+    "telefone": [
+        "(31) 98653-7457"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1962-09-23"
+    ],
+    "idade": [
+        "62"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "56228546600"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONDOMINIO DO EDIFICIO LIBERDADE- HOTEL ALLIA GRAN"
+    ],
+    "funcao1": [
+        "RECEPCIONISTA-01/2023-05/06/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA SER DEMITIDO COM SEUS DIREITOS, POIS JA ESTAVA DESGASTADO COM ACUMULO DE FUNCOES."
+    ],
+    "salario1": [
+        "R$ 2.311,59"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "HPC EMPREENDIMENTOS"
+    ],
+    "funcao2": [
+        "RECEPCIONIST"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VEIO POR INDICACAO DE ANDERSON PORTEIRO QUE TRABALHA NO SETOR DA JB NA R GONCALVES DIAS, 89;\r\nCASADO COM REGISTRO CIVIL- 1 FILHO (13 ANOS);\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1772"
+    ],
+    "nome_completo": [
+        "GEOSEDAT RODRIGUES DUARTE"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32050210"
+    ],
+    "endereco": [
+        "RUA VL - 22"
+    ],
+    "numero": [
+        "175"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "NOVA CONTAGEM"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 98246-9048"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "ÁGUAS FORMOSAS"
+    ],
+    "data_nasc": [
+        "1976-06-12"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "97913839600"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "CASA DE ALHO ROXO"
+    ],
+    "funcao1": [
+        "AUX DE PRODUÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO DEVIDO AO CHEIRO FORTE DE ALHO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Fazia tempero\r\n\r\nbatia alho no liquidificador\r\n\r\nfazia molho de alho\r\n\r\nfazia serviços de limpeza"
+    ],
+    "empresa2": [
+        "MODERNA INDUSTRIAL PLASTICO E IMOVEIS"
+    ],
+    "funcao2": [
+        "AUX DE PRODUÇÃO"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO DEVIDO AO HORÁRIO TRABALHAVA DE 22 AS 06 - FOI ASSALTADO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "OPTAR "
+    ],
+    "funcao3": [
+        "AUX DE PRODUÇÃO"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FOI EFETIVADO NA MODERNA"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "MORA COM A MÃE\r\n\r\nE TEM 3 FILHOS ( 27, 24 E 18 ANOS)\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "Sem estabilidade e com informações confusas. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

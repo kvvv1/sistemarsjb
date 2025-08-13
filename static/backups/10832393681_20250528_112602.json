@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17414"
+    ],
+    "nome_completo": [
+        "SANDRO JUNIOR TRINDADE DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32670605"
+    ],
+    "endereco": [
+        "RUA AIRUOCA"
+    ],
+    "numero": [
+        "191"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "DOM BOSCO"
+    ],
+    "cidade": [
+        "BETIM"
+    ],
+    "telefone": [
+        "(31) 98320-6066"
+    ],
+    "email": [
+        "sandrojrtrindade@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1992-02-06"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10832393681"
+    ],
+    "cursos_realizados": [
+        "CURSANDO ENGENHARIA CIVIL - 6 PERIODO - SEMI PRESENCIAL - 1X 19 AS 22\r\nINFO: INTERMEDIÁRIO - WORD"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GRUPO GPS"
+    ],
+    "funcao1": [
+        "SUPERVISOS DE MANUTENÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PERDEU O SETOR"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "SUPERVISIONAVA A MANUTENÇÃO\r\n8 PESSOAS NAS EQUIPE ( PEDREIRO, PINTOR E O RESTANTE NÃO SE LEMBRA)"
+    ],
+    "empresa2": [
+        "MOISE RAFAEL"
+    ],
+    "funcao2": [
+        "ENCARREGADO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "REFORMA DE CASA E APT"
+    ],
+    "empresa3": [
+        "MOISE RAFAEL"
+    ],
+    "funcao3": [
+        "ENCARREGADO"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "REFORMA DE CASA E APT"
+    ],
+    "observacoes": [
+        "MORA COM A MÃE\r\nNÃO\r\nPONTO POSITIVO: PROCURA DESENVOLVIMENTO CONSTANTE\r\nPONTO NEGATIVO: NÃO SOUBE DIZER\r\nPERFIL FECHADO, TRABALHOU EM EMPRESA FAMILIAR, NÃO FICOU CONTENTE COM O SALARIO\r\nNÃO TEM EXP COM SUP PREDIAL."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PARA A VAGA"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

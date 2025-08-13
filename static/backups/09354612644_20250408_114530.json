@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "cpf": [
+        "09354612644"
+    ],
+    "recrutador": [
+        "Grasielle Mapa"
+    ],
+    "registro_id": [
+        "17485"
+    ],
+    "name": [
+        "DIOGO PINHEIRO DE SOUZA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30520040"
+    ],
+    "endereco": [
+        "RUA PADRE LOPES CANÇADO"
+    ],
+    "numero": [
+        "231"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "CAMARGOS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(21) 96820-8221"
+    ],
+    "email": [
+        "diogo_td19@hotmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "LEOPOLDINA"
+    ],
+    "data_nasc": [
+        "1988-09-07"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CETUS CONSTRUTORA- MATERNIDADE ODETE VALADARES"
+    ],
+    "funcao1": [
+        "ELETRICISTA-02/12/2024 - ABERTO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS A EMPRESA NAO ATENDEU ALGUMAS EXPECATIVAS DELE QUANTO A PAGAMENTOS EM DIA E ETC"
+    ],
+    "salario1": [
+        "R$ 2.227,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA 12X36 NOTURNO.\r\nMANUTENÇÃO NA REDE ELÉTRICA;\r\nMANUTENÇÃO HIDRÁULICA;"
+    ],
+    "empresa2": [
+        "CONSTRUTORA BRASILEIRA DE ENGENHARIA LTDA- PRESTACAO DE SERVIÇO PARA CEMIG E VALE"
+    ],
+    "funcao2": [
+        "ELETRICISTA- 12/12/2023 - 20/09/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS SURGIU A OPORTUNIDADE NA MATERNIDADE"
+    ],
+    "salario2": [
+        "R$ 2.003,57"
+    ],
+    "atividades_empresa2": [
+        "MANUTENCAO ELETRICA SOMENTE."
+    ],
+    "empresa3": [
+        "ULTRA ENGENHARIA E CONSTRUCOES S.A- PRESTACAO DE SERVIÇO PARA CEMIG E VALE"
+    ],
+    "funcao3": [
+        "ELETRICISTA I-20/07/2023 - 09/01/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA EM CACHOEIRA DO CAMPO E PRECISARIA SE MUDAR PARA BH."
+    ],
+    "salario3": [
+        "R$ 1.650,00"
+    ],
+    "atividades_empresa3": [
+        "MANUTENCAO ELETRICA SOMENTE."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nSEGUNDO ELE FUMA CIGARRO DE PALHA AOS FINAIS DE SEMANA, SOMENTE QUANDO BEBE, SOCIALMENTE;\r\nSEM QUESTOES DE SAÚDE OU CIRURGIA AGENDADA;\r\nCONHECIMENTO DE MANUTENÇÃO ELETRICA, HIDRAULICA, ALVENARIA E LIMPEZA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

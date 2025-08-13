@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17587"
+    ],
+    "nome_completo": [
+        "GRAZIELLE SOUZA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31050450"
+    ],
+    "endereco": [
+        "RUA IVETA DA SILVA CAMPOS"
+    ],
+    "numero": [
+        "75"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "MARIANO DE ABREU"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98312-2040"
+    ],
+    "email": [
+        "souzagrazielle106@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1988-08-15"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NIMESULIDA"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09847013624"
+    ],
+    "cursos_realizados": [
+        "INFO: INTERMEDIÁRIO - DIGITAÇÃO, \r\nLIBRAS"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RESTAURANTE ORIGEM - 7 AS 15HRS"
+    ],
+    "funcao1": [
+        "ATENDENTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "7"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTA SE SENTIDO DESRESPEITADA E QUER SAIR POR ESSE MOTIVO.  - ESTA DIPOSTA A PEDIR DEMISSÃO."
+    ],
+    "salario1": [
+        "R$ 1.578,00"
+    ],
+    "atividades_empresa1": [
+        "ORGANIZAÇÃO DO SALÃO\r\nATENDER CLIENTE"
+    ],
+    "empresa2": [
+        "FERRAGEM ROMA - 16 AS 22HRS"
+    ],
+    "funcao2": [
+        "VENDEDORA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POR REDUÇÃO DE QUADRO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "VENDIA E OPERAVA O CAIXA."
+    ],
+    "empresa3": [
+        "SUPEMERCADOS EPA"
+    ],
+    "funcao3": [
+        "OP DE CAIXA"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO PARA TRABALHAR NO RESTAURANTE."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "OPERAVA CAIXA."
+    ],
+    "observacoes": [
+        "MORA COM UMA FILHA ( 3 ANOS ) - TEM REDE DE APOIO.\r\nPONTO POSITIVO: PRO ATIVA\r\nPONTO NEGATIVO: PACIÊNCIA. QUER AS COISA DE FORMA IMEDIATAS. \r\nNÃO QUER PEGAR DOIS ÔNIBUS ATE O SETOR. ALEGA QUE DEIXA A FILHA COM A BABA 6:30..\r\nVAGA OFERTADA 22/05- RECUSOU, QUER VAGA PROXIMA DE CASA QUE PEGA 1 ONIBUS APENAS"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

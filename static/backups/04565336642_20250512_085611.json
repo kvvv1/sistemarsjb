@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "ELCI JOSE DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30510780"
+    ],
+    "endereco": [
+        "Rua Palmeira Imperial"
+    ],
+    "numero": [
+        "10"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "Nova Gameleira"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98563-5119"
+    ],
+    "email": [
+        "elcijosedeoliveira13@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Itanhomi"
+    ],
+    "data_nasc": [
+        "1971-10-04"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "Pressão"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04565336642"
+    ],
+    "cursos_realizados": [
+        "Info: básico - Enviar e receber email. \r\nCurso de vigilante\r\ntecno de manutenção de elevador\r\ncaldeireiro\r\nhidráulica: trocar torneira, emenda cano, tirava vazamento\r\nElétrica: troca de fio, tomada, lâmpada, baixa tensão 127 e 227v.\r\n"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Minas tenis"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "quer sair devido ao salário"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Limpeza da piscina olímpica \r\ntroca raia\r\n"
+    ],
+    "empresa2": [
+        "Lamiplast "
+    ],
+    "funcao2": [
+        "extrusor "
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "Fez acordo por que precisava do dinheiro para dar entrada no apartamento "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "opera maquina que faz plástico bolha "
+    ],
+    "empresa3": [
+        "aluisio henrique"
+    ],
+    "funcao3": [
+        "Servente"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "termino de obra."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "fazia massa\r\najudava o pedreiro.\r\n"
+    ],
+    "observacoes": [
+        "Mora com a esposa e com os filhos. ( 31, 23 e 20 anos)\r\nnão tem problema em pegar dois ônibus para trabalhar; \r\nPonto positivo: pro atividade. \r\nPonto negativo: tem pouco conhecimento. \r\nHobby: ficar com a família. \r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

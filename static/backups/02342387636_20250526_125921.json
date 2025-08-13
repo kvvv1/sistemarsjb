@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12431"
+    ],
+    "nome_completo": [
+        "PAMELLA CRISTINA MIRANDA NEVES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30620010"
+    ],
+    "endereco": [
+        "293"
+    ],
+    "numero": [
+        "Rua Dona Lalá Fernandes"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "MILIONÁRIOS (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98793-3896"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1999-11-24"
+    ],
+    "idade": [
+        "25"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02342387636"
+    ],
+    "cursos_realizados": [
+        "NÃO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CASA DE BOLOS BARREIRO - 2024"
+    ],
+    "funcao1": [
+        "AUX DE PRODUÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DEMITA A LOJA ESTAVA DIMINUINDO  NUMERO DE LOJAS"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "BATER BOLO, FAZER ATENDIMENTO\r\nARRUMAÇÃO DA LOJA\r\nLISTA DE COMPRAS"
+    ],
+    "empresa2": [
+        "CASA DE BOLO BARREIRO"
+    ],
+    "funcao2": [
+        "AUX"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FEZ UM ACORDO POR QUE NÃO TINHA COM QUEM DEIXAR A FILHA"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "BATER BOLO, FAZER ATENDIMENTO\r\nARRUMAÇÃO DA LOJA\r\nLISTA DE COMPRAS"
+    ],
+    "empresa3": [
+        "MOTEL PLAYBOY"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ENTROU PRA COBRIR FERIAS E ELES QUERIAM QUE ELA FOSSE PRA NOITE. "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PREFERE 44HRS\r\nMORA COM O COMPANHEIRO ( ESTA TRABALHANDO) E 3 FILHOS ( 8 4 E 3 ) - TEM REDE DE APOIO.  ESCOLA \r\nFUAM 7 CIGARROS POR DIA. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FUMANTE. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

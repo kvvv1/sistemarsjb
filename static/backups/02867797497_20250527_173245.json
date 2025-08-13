@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "9251"
+    ],
+    "nome_completo": [
+        "CLAUDIA ALVES DOS SANTOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "34400-000"
+    ],
+    "endereco": [
+        "101"
+    ],
+    "numero": [
+        "RUA AMAPA"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "AGUA LIMPA"
+    ],
+    "cidade": [
+        "RAPOSOS"
+    ],
+    "telefone": [
+        "(31) 99815-3853"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "PE"
+    ],
+    "cidade_nasc": [
+        "VITÓRIA DE SANTO ANTÃO"
+    ],
+    "data_nasc": [
+        "1977-12-29"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO E SINUSITE"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02867797497"
+    ],
+    "cursos_realizados": [
+        "CURSO DE PORTARIA\r\nE TELEMARKETING \r\nINFO: BÁSICO -  WORD E EXCEL. "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VILA ARABE"
+    ],
+    "funcao1": [
+        "OP DE CAIXA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "CORTE DE FUNCIONARIO - NÃO SABE O POR QUE"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ATENDIA O CAIXA"
+    ],
+    "empresa2": [
+        "COND DO MIRANTE DO SOL"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POR QUE ALEGA QUE NÃO DERAM PRA ELA A OPORTUNIDADE NA PORTARIA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "SUPER NOSSO"
+    ],
+    "funcao3": [
+        "OP DE CAIXA"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO - "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "OPERAVA CAIXA"
+    ],
+    "observacoes": [
+        "MORA COM UM COMPANHEIRO E TEM UM ENTEADO ( 19 ANOS)\r\nPONTO POSITIVO: PONTUAL\r\nPONTO NEGATIVO: GOSTA DAS COISAS SÓ DO JEITO DELA."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PARA A VAGA. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

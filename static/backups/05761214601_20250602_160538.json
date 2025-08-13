@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6782"
+    ],
+    "nome_completo": [
+        "WELLINGTON ALEXANDRE SOARES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31975-190"
+    ],
+    "endereco": [
+        "140"
+    ],
+    "numero": [
+        "RUA DA PAIXÃO "
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "JARDIM VITÓRIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98490-7015"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1982-04-04"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05761214601"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "IGREJA BATISTA "
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS / 11/2023-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA MUDANÇA DE CHEFIA, FOI DESLIGADO. "
+    ],
+    "salario1": [
+        "R$ 1.440,40"
+    ],
+    "atividades_empresa1": [
+        "ESCALA: SEGUNDA A SEXTA 07H AS 17H / FAXINA, LIMPEZA DO ALTAR, CADEIRA, LIMPEZA DO BANHEIRO. "
+    ],
+    "empresa2": [
+        "MINAS RIO "
+    ],
+    "funcao2": [
+        "ASG / 05/2023-11/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA PERDA DE SETOR  "
+    ],
+    "salario2": [
+        "R$ 1.441,40"
+    ],
+    "atividades_empresa2": [
+        "SETOR: IGREJA BATISTA / ESCALA: SEGUNDA A SEXTA 07H AS 17H / FAXINA, LIMPEZA DO ALTAR, CADEIRA, LIMPEZA DO BANHEIRO. "
+    ],
+    "empresa3": [
+        "POSTO DO PAPAI "
+    ],
+    "funcao3": [
+        "FRENTISTA / 02/2019-04/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA MUDANÇA DE CHEFIA - FOI DESLIGADO "
+    ],
+    "salario3": [
+        "R$ 1.074,54"
+    ],
+    "atividades_empresa3": [
+        "ESCALA: 12X36 - DIURNO E NOTURNO / LOCAL: SILVIANO BRANDÃO / ABASTECIMENTO, ATENDIMENTO NO CAIXA, LIMPAVA A PISTA / "
+    ],
+    "observacoes": [
+        "/OUTRO NÚMERO PARA CONTATO: 319 8530-3967 - ESPOSA FERNANDA \r\n/FILHOS 3 (24, 22, 11) \r\n/MORA COM ESPOSA  E 2 FILHOS \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n/TEM ESTABILIDADE EM CARTEIRA \r\n/ INFORMATICA BASICA: EXCEL, DIGITAÇÃO INTERMEDIARIA \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

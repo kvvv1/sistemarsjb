@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "CLEMILDA APARECIDA RAIMUNDO EMIDIO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30668710"
+    ],
+    "endereco": [
+        "Rua Córrego Capão da Posse"
+    ],
+    "numero": [
+        "16"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Distrito Industrial do Jatobá (Barreiro)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99517-0309"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Guaraciaba"
+    ],
+    "data_nasc": [
+        "1986-02-06"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10322009600"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "HOSPITAL MARIO PENNA"
+    ],
+    "funcao1": [
+        "CAMAREIRA-21/10/2024-23/10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        "2"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS NAO SE ADAPTOU AO HORARIO, POIS O HORARIO DE TRABALHO IRIA MUDAR, SEGUNDO ELA, APÓS SER CONTRATADA INFORMARAM QUE ELA PEGARIA TRABALHO AS 08 OU AS 10H OU AS 12H, POR ISSO SEGUNDO ELA NAO GOSTOU."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "FORRACAO DE CAMAS;\r\nCONFERENCIA DE LEITOS."
+    ],
+    "empresa2": [
+        "HOSPITAL VILA DA SERRA"
+    ],
+    "funcao2": [
+        "CAMAREIRA- 2013-19/10/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "11"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS O HOSPITAL ENTROU COM EMPRESA CONSERVADORA QUE JA TINHA SEUS FUNCIONARIOS."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "FORRAÇÃO DE CAMAS;\r\nABASTECIA SETORES E BLOCOS CIRURGICOS;\r\nCONFERIA HIGIENIZACAO E FORRAVA LEITOS."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\nINTERESSE SOMENTE EM VAGAS DE SEGUNDA A SEXTA-FEIRA;\r\nMORA COM O MARIDO E OS FILHOS;\r\n3 FILHOS (22,20,16)\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nDISPONIVEL PARA HORA EXTRA;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

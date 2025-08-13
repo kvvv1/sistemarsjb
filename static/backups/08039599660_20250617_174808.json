@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1040"
+    ],
+    "nome_completo": [
+        "DOUGLAS MOREIRA FONTOURA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31840220"
+    ],
+    "endereco": [
+        "AVENIDA SARAMENHA"
+    ],
+    "numero": [
+        "1827"
+    ],
+    "complemento": [
+        "APT BLOCO 22, 402"
+    ],
+    "bairro": [
+        "GUARANI"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98610-1932"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1987-09-30"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08039599660"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE - \r\n\r\nCURSO DE INFORMATICA BÁSICA - 18 ANOS ATRÁS - DIGITAÇÃO "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "TOYOTA"
+    ],
+    "funcao1": [
+        "PREPARADOR DE VEICULOS"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "REDUÇÃO DE CUSTO, ALEGA QUE FOI ESCOLHIDO POR SER MAIS NOVO DE CASA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "revisão de carros, pintava, trocava pneu."
+    ],
+    "empresa2": [
+        "CENTRAL PARK"
+    ],
+    "funcao2": [
+        "MANOBRISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DISPENSADO POR QUE O ESTACIONAMENTO FOI VENDIDO"
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "VILLAGEM ADMINITRAÇÃO"
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PERDEU O SETOR - NÃO TINHA ONDE SER REALOCADO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "Controle de acesso de pessoas e veículos - atraves do pc com uso de planilha e conferencia de nomes"
+    ],
+    "observacoes": [
+        "MORA COM ESPOSA (DESEMPREGADA) E 3 FILHOS ( 11 , 15 E 17)\r\nPONTO POSITIVO: PERFECCIONISTA\r\nPONTO NEGATIVO: ANSIEDADE ( QUER QUE AS COISAS ACONTEÇAM MUITO RÁPIDO) \r\nTEM DISPONIBILIDADE DE TIRAR A BARBA\r\nDE ACORDO COM O SALARIO. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

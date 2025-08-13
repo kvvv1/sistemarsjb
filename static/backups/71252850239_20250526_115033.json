@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6982"
+    ],
+    "nome_completo": [
+        "FRANK YOHANDER ISTURIZ  ISTURIZ  "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31844-230"
+    ],
+    "endereco": [
+        "440"
+    ],
+    "numero": [
+        " Rua Pintor Renato Lima"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "TUPI B"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(81) 99228-8630"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        ""
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1999-01-20"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "71252850239"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADOR VERDEMAR"
+    ],
+    "funcao1": [
+        "OPERADOR DE POSTO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO NO CONTRATO DE EXPERIENCIA, NAO SOUBE O MOTIVO."
+    ],
+    "salario1": [
+        "R$ 1.630,00"
+    ],
+    "atividades_empresa1": [
+        "CARGA E DESCARGA DOS CAMINHÕES;\r\nORGANIZAÇÃO DE ESTOQUE;\r\nLIMPEZA DE PRATELEIRAS;\r\nREVISAO DE DATAS DE VALIDADE."
+    ],
+    "empresa2": [
+        "RESTAURANTE MADERO"
+    ],
+    "funcao2": [
+        "AUXILIAR DE RESTAURANTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "15"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS NAO SE ADAPTOU A VAGA POIS PRECISAVA FAZER TUDO, E TRABALHAVA MUITO."
+    ],
+    "salario2": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa2": [
+        "AUXILIAVA NA COZINHA E LIMPEZA (LAVAÇÃO DE VASILHAS)"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONÁRIO; NUNCA FEZ ENTREVISTA ANTERIORMENTE;\r\n1 FILHO (7 ANOS);\r\nNASCIDO NA VENEZUELA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

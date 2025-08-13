@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8416"
+    ],
+    "nome_completo": [
+        "APARECIDA RODRIGUES ATAIDE "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "34730-130"
+    ],
+    "endereco": [
+        "60"
+    ],
+    "numero": [
+        "Rua minas gerais "
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "GENERAL CARNEIRO"
+    ],
+    "cidade": [
+        "SABARÁ"
+    ],
+    "telefone": [
+        "(31) 98632-6776"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1976-06-15"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04535106630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "BABÁ/ CASA DE FAMILIA/COPEIRA. "
+    ],
+    "empresa1": [
+        "JR HIGIENIZAÇÃO "
+    ],
+    "funcao1": [
+        "AGENTE DE LIMPEZA - 05/2017-12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS NÃO PODERIA MAIS TRABALHAR AOS SABADOS "
+    ],
+    "salario1": [
+        "R$ 1.044,73"
+    ],
+    "atividades_empresa1": [
+        "SETOR: FARMACIA ARAUJO / ESCALA: SEGUNDA A SABADO / LIMPEZA DA LOJA, SALAS, BANHEIROS, REFEITÓRIO. / LOCAL: SABARÁ."
+    ],
+    "empresa2": [
+        "PRATIKA "
+    ],
+    "funcao2": [
+        "FAXINEIRA / 04/2014-05/2017"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA PERDA DE SETOR "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "SETOR: BANCO BRADESCO / ESCALA: SEGUNDA A SEXTA, 07H AS 15H / BAIRRO: SANTA EFIGENIA /  LIMPEZA DA AGENCIA, BANHEIRO, AREA EXTERNA, SALAS, MESAS, CAIXA ELETRONICO. "
+    ],
+    "empresa3": [
+        "CONSERVADORA JUIZ DE FORA "
+    ],
+    "funcao3": [
+        "SERVENTE / 10/2013-05/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE EMPRESA FALIU "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "SETOR: BANCO BRADESCO - MERCANTIL / LIMPEZA DA AGENCIA, BANHEIRO, AREA EXTERNA, SALAS, MESAS, CAIXA ELETRONICO / ESCALA: SEGUNDA A SEXTA, 08H AS 14H"
+    ],
+    "observacoes": [
+        "DISPONIBILIDADE SOMENTE DE SEGUNDA A SEXTA\r\n/BOM PERFIL E ESTABILIDADE\r\n/FILHOS: MAIORES \r\n/MORA COM ESPOSA E FILHOS \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

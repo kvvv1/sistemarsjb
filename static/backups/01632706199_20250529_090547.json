@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18727"
+    ],
+    "nome_completo": [
+        "RENIE PEREIRA SALGADO DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33145620"
+    ],
+    "endereco": [
+        "Rua Maria Conceição Villa"
+    ],
+    "numero": [
+        "49"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Conjunto Cristina (São Benedito)"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 99498-9414"
+    ],
+    "email": [
+        "abomayrenie@gmail.com"
+    ],
+    "estado_nasc": [
+        "DF"
+    ],
+    "cidade_nasc": [
+        "Brasília"
+    ],
+    "data_nasc": [
+        "1986-11-25"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        "PÓS-GRADUAÇÃO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01632706199"
+    ],
+    "cursos_realizados": [
+        "pôs graduado em gestão empresarial\r\ngraduação em administração"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Verzani e sandrini"
+    ],
+    "funcao1": [
+        "Monitor de CFTV"
+    ],
+    "tempo_permanencia1_anos": [
+        "6"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Pediu demissão - por falta de oportunidade. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "entrada e saida de pessoas\r\nmonitorar camera\r\ntrabalhou no predio da google"
+    ],
+    "empresa2": [
+        "Izadora"
+    ],
+    "funcao2": [
+        "vendedor"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "pediu demissão para trabalhar na verzani"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "vendia suplementos, orientava clientes"
+    ],
+    "empresa3": [
+        "humanas "
+    ],
+    "funcao3": [
+        "porteiro"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "alega que foi cobrir férias "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "mora com uma companheira (atualmente não esta trabalhando) e tem dois filhos ( 4 e 2 anos)"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19110"
+    ],
+    "nome_completo": [
+        "JUNIO COSTA NOGUEIRA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32185420"
+    ],
+    "endereco": [
+        "Rua Rita Camargos"
+    ],
+    "numero": [
+        "1750"
+    ],
+    "complemento": [
+        "APT 304 BLOCO 4 "
+    ],
+    "bairro": [
+        "Bom Jesus"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 98772-8075"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1982-06-22"
+    ],
+    "idade": [
+        "42"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06149825612"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GOIAS FORTE- TRABALHOU NO SANTANDER"
+    ],
+    "funcao1": [
+        "VIGILANTE-01/2025-04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PERCA DE CONTRATO, ELE ESCOLHEU NAO FICAR POIS SE FICASSE REDUZIRIAM O SALARIO DELE."
+    ],
+    "salario1": [
+        "R$ 2.395,54"
+    ],
+    "atividades_empresa1": [
+        "VIGILANCIA E RONDAS;\r\nCONTROLE DE ENTRADA E SAIDA."
+    ],
+    "empresa2": [
+        "CAMPSEG-TRABALHOU NO SANTANDER"
+    ],
+    "funcao2": [
+        "VIGILANTE- 08/2021-01/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PERCA DE CONTRATO E ABSORVIDO PELA GOIASFORTE."
+    ],
+    "salario2": [
+        "R$ 2.395,55"
+    ],
+    "atividades_empresa2": [
+        "VIGILANCIA E RONDAS;\r\nCONTROLE DE ENTRADA E SAIDA."
+    ],
+    "empresa3": [
+        "MINASGUARDA- SANTANDER, VALANCE E SICOOB"
+    ],
+    "funcao3": [
+        "VIGILANTE-08/2011-08/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nCASADO COM REGISTRO CIVIL- 1 FILHO (8 ANOS);\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nNENHUMA RESTRICAO FISICA COM TRABALHAR EM PÉ;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

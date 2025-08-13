@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17353"
+    ],
+    "nome_completo": [
+        "NUBIA MICAELA MOREIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32050168"
+    ],
+    "endereco": [
+        "BECO NEWTON CARDOSO"
+    ],
+    "numero": [
+        "993"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "NOVA CONTAGEM"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 97301-6053"
+    ],
+    "email": [
+        "nubiamk2@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1998-04-16"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02035913640"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANCIA.\r\nCURSO DE INFORMÁTICA."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARAUJO"
+    ],
+    "funcao1": [
+        "AGENTE DE PREVENCAO DE PERDAS- 11/2024-ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS SEMPRE É AMEAÇADA PELO FURTANTES."
+    ],
+    "salario1": [
+        "R$ 2.265,28"
+    ],
+    "atividades_empresa1": [
+        "PREVENCAO DE PERDAS E FURTOS."
+    ],
+    "empresa2": [
+        "POTENZA- TRABALHOU NO CORREIOS"
+    ],
+    "funcao2": [
+        "AUX OPER DE LOGÍSTICA-12/2023-03/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO DEVIDO A UMA OPORTUNIDADE QUE SURGIU DE FAZER UM CURSO DE VIGILANTE."
+    ],
+    "salario2": [
+        "R$ 1.634,26"
+    ],
+    "atividades_empresa2": [
+        "SEPARACAO E TRIAGEM DE MERCADORIAS;\r\nRECEBIMENTO DE CARGAS E ORGANIZAÇÃO DO SETOR."
+    ],
+    "empresa3": [
+        "GOIAS BUSINESS CONSULTORIA-TRABALHOU NO CORREIOS"
+    ],
+    "funcao3": [
+        "AUX DE SERVICOS OPERACIONAIS-09/2022-11/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A EMPRESA ABANDONOU O CONTRATO COM O CORREIOS, ENTAO ELA ENTROU PELA POTENZA E FOI CONTRATADA."
+    ],
+    "salario3": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa3": [
+        "SEPARACAO E TRIAGEM DE MERCADORIAS;\r\nRECEBIMENTO DE CARGAS E ORGANIZAÇÃO DO SETOR."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n1 FILHA (7 ANOS);\r\nMORA SOMENTE ELA E A FILHA- FICA COM A AVÓ;\r\nDESEJA IR PARA ÁREA DE PORTARIA OU RECEPÇÃO POIS ELA FEZ UM CURSO DE VIGILANTE POIS TEM MUITO INTERESSE NA ÁREA;\r\nINFORMATICA INTERMEDIÁRIA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATA TEM BOA COMUNICAÇÃO E BOA APRESENTAÇÃO PESSOAL."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

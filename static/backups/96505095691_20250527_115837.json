@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        ""
+    ],
+    "bebida": [
+        ""
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "17615"
+    ],
+    "nome_completo": [
+        "ELIANE APARECIDA DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "38181124"
+    ],
+    "endereco": [
+        "Rua Anésia Montovani"
+    ],
+    "numero": [
+        "355"
+    ],
+    "complemento": [
+        "FUNDO"
+    ],
+    "bairro": [
+        "Urciano Lemos"
+    ],
+    "cidade": [
+        "Araxá"
+    ],
+    "telefone": [
+        "(31) 98719-6244"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Araxá"
+    ],
+    "data_nasc": [
+        "1973-01-06"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "96505095691"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "Faz bicos como diarista e cobertura de férias em um supermercado na área da limpeza"
+    ],
+    "empresa1": [
+        "MERCADÃO DAS CARNES"
+    ],
+    "funcao1": [
+        "LIMPEZA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "não sabe o motivo, precisava pegar serviço as 4:30 da manhã e não conseguiu"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        "FUNCIONAL -ESCOLINHA DA CBN"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "None"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        ""
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "Estabilidade baixa"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

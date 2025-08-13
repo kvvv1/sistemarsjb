@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "5187"
+    ],
+    "nome_completo": [
+        "DANIELE LOPES DE CASTRO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32678128"
+    ],
+    "endereco": [
+        "242"
+    ],
+    "numero": [
+        "Rua Quinze"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "GRANJA VERDE"
+    ],
+    "cidade": [
+        "BETIM"
+    ],
+    "telefone": [
+        "(31) 99332-4140"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1986-04-13"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSÃO"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08335444625"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "LABORATORIO HERMES PARDINI "
+    ],
+    "funcao1": [
+        "03/24 - 11/24): RECEPCIONISTA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA DEVIDO A REDUÇÃO DO QUADRO DE FUNCIONARIOS."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "ATENDIMENTO TELEFONICO;\r\nATENDIMENTO AO PACIENTE;\r\nAGENDAMENTO DE EXAMES;\r\nFATURAMENTO DE GUIAS;\r\nFECHAMENTO DE CAIXA;\r\nSECRETARIADO DE ANDAR"
+    ],
+    "empresa2": [
+        "PATOLOGIA CLINICA SÃO MARCOS "
+    ],
+    "funcao2": [
+        "(11/2018 - 06/2020): RECEPCIONISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "TEVE FILHA FICOU AFASTADA 03 MESES E NA VOLTA DO AFASTAMENTO ELA PEDIU DESLIGAMENTO PARA FICAR COM A FILHA EM CASA."
+    ],
+    "salario2": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO TELEFONICO;\r\nATENDIMENTO AO PACIENTE;\r\nAGENDAMENTO DE EXAMES;\r\nFATURAMENTO DE GUIAS;\r\nFECHAMENTO DE CAIXA;\r\nSECRETARIADO DE ANDAR"
+    ],
+    "empresa3": [
+        "VITALLIS SAÚDE "
+    ],
+    "funcao3": [
+        "(08/2014 - 07/2017): RECEPCIONISTA"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A UMA REDUÇÃO NO QUADRO DE FUNCIONARIOS;"
+    ],
+    "salario3": [
+        "R$ 1.200,00"
+    ],
+    "atividades_empresa3": [
+        "ATENDIMENTO TELEFONICO;\r\nATENDIMENTO AO PACIENTE;\r\nAGENDAMENTO DE EXAMES;\r\nFATURAMENTO DE GUIAS;\r\nFECHAMENTO DE CAIXA;\r\nSECRETARIADO DE ANDAR"
+    ],
+    "observacoes": [
+        "CONHECEU A JB ATRAVÉS DE UMA EMPRESA QUE ELA TRABALHAVA;\r\nTEM INTERESSE EM VAGAS DE PORTEIRA E RECEPCIONISTA;\r\n2 FILHAS (14,5 ANOS);\r\nMORA SOMENTE ELA E AS FILHAS;\r\nCIENTE DO SALARIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19265"
+    ],
+    "nome_completo": [
+        "REINALDO DIAS DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31370641"
+    ],
+    "endereco": [
+        "Rua Milton Santos"
+    ],
+    "numero": [
+        "28"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Trevo (Dandara)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99174-3242"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1974-03-12"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00877503680"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PADARIA PAMPULHA"
+    ],
+    "funcao1": [
+        "FAXINEIRO- 05/2025-06/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A VAGA ERA TEMPORARIA, SEGUNDO ELE."
+    ],
+    "salario1": [
+        "R$ 2.250,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DA PADARIA."
+    ],
+    "empresa2": [
+        "CONDOMINIO DO ED VILLA DE MONTALCINO"
+    ],
+    "funcao2": [
+        "ZELADOR- 06/2024-06/05/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS ENTROU UMA CONSERVADORA QUE JA ENTRARIA COM SEUS FUNCIONARIOS."
+    ],
+    "salario2": [
+        "R$ 2.510,45"
+    ],
+    "atividades_empresa2": [
+        "TROCA DE LAMPADAS, TORNEIRAS;\r\nLIMPEZA;\r\nALVENARIA;"
+    ],
+    "empresa3": [
+        "SANESERVIS"
+    ],
+    "funcao3": [
+        "ZELADOR- 03/2023-05/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO DEVIDO A OPORTUNIDADE QUE SURGIU  NO VILLA DE MONTALCINO"
+    ],
+    "salario3": [
+        "R$ 2.302,14"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA;\r\nMANUTENCAO ELETRICA."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; REALIZOU ENTREVISTA HÁ 3 SEMANAS, MAS FICHA NAO CONSTOU;\r\n1 FILHO (18 ANOS);\r\nMORA COM A COMPANHEIRA E O FILHO;\r\nOUTRA EXPERIENCIA DE 3 ANOS COMO ZELADOR NO CAETANO ABREU- CONDOMINIO;\r\nTODAS EXPERIENCIAS CONFERIDAS NA CARTEIRA DE TRABALHO;\r\nO DESLOCAMENTO SERIA DE ONIBUS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALARIO E BENEFICIOS;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

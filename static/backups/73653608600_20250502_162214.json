@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "ROGER EDWARD DA SILVA COSTA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33202880"
+    ],
+    "endereco": [
+        "Rua Doutor Gonçalo de Moura"
+    ],
+    "numero": [
+        "1550"
+    ],
+    "complemento": [
+        "prorpio"
+    ],
+    "bairro": [
+        "São Damião"
+    ],
+    "cidade": [
+        "Vespasiano"
+    ],
+    "telefone": [
+        "(31) 99654-6057"
+    ],
+    "email": [
+        "ROGEREDWARD2210@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1969-10-21"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "Pressão"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "73653608600"
+    ],
+    "cursos_realizados": [
+        "Info: básico - tem familiaridade com o computador\r\nHidráulica: trocar torneira, verificar, troca de cano\r\nelétrica: trocar tomada, puxar fio, trocar lâmpadas."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "condomio edificio vilage anchietea"
+    ],
+    "funcao1": [
+        "porteiro"
+    ],
+    "tempo_permanencia1_anos": [
+        "6"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "foi desligado"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Atendia visitante\r\nrecebia visitante\r\ncheck list do condominio\r\n"
+    ],
+    "empresa2": [
+        "endrigo neves"
+    ],
+    "funcao2": [
+        "Aux adm"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Foi desligado"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "fiscalizava 80 condomínio\r\ntinha uma rota e fazia fiscalização de segurança\r\nconferia mola, bobina, fazia pequenas manutenções\r\nenvia relatório via e-mail. "
+    ],
+    "empresa3": [
+        "Ed maria antonieta"
+    ],
+    "funcao3": [
+        "POrteiro"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "pediu desligamento por outra proposta"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "mora com a esposa e tem filhos ( 26 e 14 anos)\r\ncaso seja aprovado vai de meios próprios \r\nnão tem problema em auxiliar na conservação.\r\nponto positivo: pro ativo\r\nponto negativo: afoito. \r\nboa comunicação"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

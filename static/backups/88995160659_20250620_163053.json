@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19112"
+    ],
+    "nome_completo": [
+        "JOSE MARCELINO DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31910220"
+    ],
+    "endereco": [
+        "Rua Angaturama"
+    ],
+    "numero": [
+        "511"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "São Paulo"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99845-2413"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1967-02-18"
+    ],
+    "idade": [
+        "58"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "88995160659"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARTE BRILHO- TRABALHAVA EM UM SETOR DA PREFEITURA- OSVO"
+    ],
+    "funcao1": [
+        "PORTEIRO- 06/2022-05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO COM SEUS DIREITOS, DEVIDO A PERCA DE LICITACAO"
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "FAZIA RONDAS;\r\nRECEPCAO DE PESSOAS NA GARAGEM E ENTRADA PRINCIPAL;\r\nREGISTRO NO LIVRO DE ENTRADA;\r\n"
+    ],
+    "empresa2": [
+        "IFLA FACILITIES- SETOR HOSPITAL RISOLETA NEVES"
+    ],
+    "funcao2": [
+        "PORTEIRO- 04/2019-10/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PERCA DE LICITACAO, ELE FOI DESLIGADO COM SEUS DIREITOS."
+    ],
+    "salario2": [
+        "R$ 1.750,00"
+    ],
+    "atividades_empresa2": [
+        "TROCA DE ACOMPANHANTE;\r\nCONTAGEM DE PACIENTES;\r\nRECEPCAO DE VISITANTES E PACIENTES;\r\nREGISTRO NO LIVRO DE OCORRENCIA."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB- VEIO INDICADO POR UM AMIGO QUE TRABALHA NA JB (EDVALDO JOSE DA SILVA- ED ATLANTA);\r\nJA TRABALHOU NA JB HÁ MAIS DE 12 ANOS- ELE ERA PORTEIRO NA REGIAO DA SAVASSI, NAO LEMBRA EXATAMENTE;\r\n3 FILHOS (30,34,25);\r\nMORA SOZINHO;\r\nINFORMATICA INTERMEDIARIA- HABITUADO A UTILIZAR SEGUNDO ELE;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nAPRESENTACAO PESSOAL OK, BOA COMUNICAO.\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

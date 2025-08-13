@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "JONATHAN LUCAS DE MOURA ASSIS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31810-390"
+    ],
+    "endereco": [
+        "Rua Joana Angélica"
+    ],
+    "numero": [
+        "1130"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Primeiro de Maio"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98051-0019"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1993-08-01"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12638679607"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "TOP SERVICE- TRABALHOU EM FABRICA DE OLEOS"
+    ],
+    "funcao1": [
+        "LIMPADOR DE VIDROS- 11/2024-17/03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS A VAGA ERA EM BETIM E O DESLOCAMENTO ESTAVA RUIM."
+    ],
+    "salario1": [
+        "R$ 1.805,94"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "CONSERVADORA GARCIA"
+    ],
+    "funcao2": [
+        "LIMP DE VIDROS- 18/04/2024-11/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS O CONTRATO ERA TEMPORÁRIO, SEGUNDO ELE JA ENTROU SABENDO QUE SE ENCERRARIA EM NOVEMBRO."
+    ],
+    "salario2": [
+        "R$ 1.687,79"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "FENIX SERVICS"
+    ],
+    "funcao3": [
+        "AJUDANTE- 07/03/2024-17/04/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS ACHOU O TRABALHO PESADO."
+    ],
+    "salario3": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nFUMA 10 CIGARROS POR DIA;\r\nOUTRAS EXPERIENCIAS DE 6 MESES E 04 ANOS COMO LIMPADOR DE VIDROS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FUMANTE;\r\nSEM EST"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17390"
+    ],
+    "nome_completo": [
+        "GLEICE KELLY FERREIRA DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33830000"
+    ],
+    "endereco": [
+        "AVENIDA DOS JACARANDÁS"
+    ],
+    "numero": [
+        "802"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "VALE DAS ACÁCIAS"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98889-9928"
+    ],
+    "email": [
+        "kgleice13@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1978-09-26"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03172382648"
+    ],
+    "cursos_realizados": [
+        "INFO: INTERMEDIÁRIO\r\nEXCEL"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VERZANI E SANDRANI"
+    ],
+    "funcao1": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "9"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA SER MANDADA EMBORA, ALEGA QUE POR QUESTÕES DE ATRASO DE SALARIO."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "CONSORCIO"
+    ],
+    "funcao2": [
+        "CRONONALISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ACESSO DE PESSOAS"
+    ],
+    "empresa3": [
+        "BOULEVARD"
+    ],
+    "funcao3": [
+        "CAMAREIRA"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO PARA FAZER O CURSO DE VIGILANTE."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "ERA RESPONSAVEL PRO 36 APT\r\nLIMPEZA\r\nTINHA CRONOGRAMA\r\nTINHA DE 30 A 45 PARA LIMPAR UM AP"
+    ],
+    "observacoes": [
+        "MORA COM UMA FILHA DE 22 ANOS. \r\nPONTO POSITIVO: DINÂMICA\r\nPONTO NEGATIVO: NÃO SABER DIZER NÃO. \r\nNÃO TEM PROBLEMA EM PEGAR DOIS ONIBUS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "931"
+    ],
+    "nome_completo": [
+        "ELWIS DA SILVA SOUZA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30516465"
+    ],
+    "endereco": [
+        "RUA EDUARDO HENRIQUE MENDES"
+    ],
+    "numero": [
+        "300"
+    ],
+    "complemento": [
+        "CASA 04"
+    ],
+    "bairro": [
+        "NOVA GAMELEIRA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99551-8955"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1987-04-11"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "6"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "077.592.376-18"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "TRANSPORTELA- ENTREGA DE PETS- LOJA ZINAL"
+    ],
+    "funcao1": [
+        "MOTOBOY"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO, POIS ESTAVA GASTANDO EXCESSIVAMENTE COM A GASOLINA E A EMPRESA PAGAVA UM VALOR LIMITADO PARA AS ENTREGAS."
+    ],
+    "salario1": [
+        "R$ 1.587,12"
+    ],
+    "atividades_empresa1": [
+        "ATIVIDADES APENAS DE ENTREGA DE PETS."
+    ],
+    "empresa2": [
+        "MEGA SERVIÇOS- LOJA ZINAL"
+    ],
+    "funcao2": [
+        "MOTOBOY"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "A MEGA SERVIÇOS PERDEU O CONTRATO PARA A TRANSPORTELA"
+    ],
+    "salario2": [
+        "R$ 1.302,00"
+    ],
+    "atividades_empresa2": [
+        "ATIVIDADES APENAS DE ENTREGA DE PETS."
+    ],
+    "empresa3": [
+        "CONSERVADORA CONFIANÇA- CONDOMÍNIO NO BAIRRO CASTELO"
+    ],
+    "funcao3": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia3_anos": [
+        "6"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        "R$ 1.883,89"
+    ],
+    "atividades_empresa3": [
+        "AJUDAVA COM A LIMPEZA;\r\n\r\nSUPERVISIONAVA OS FAXINEIROS;\r\n\r\nMANUTENÇÃO DE ELÉTRICA E HIDRÁLICA;\r\n\r\nLIMPEZA DO SALÃO DE FESTAS;\r\n\r\nESTREGA DE CORRESPONDÊNCIA."
+    ],
+    "observacoes": [
+        "JÁ CONHECIA A JB; VEIO PARA ENTREVISTA NA JB HÁ CERCA DE 1 ANO;\r\n\r\n6 FILHOS (10,10, 19,16,17, 15 ANOS);\r\n\r\nFUMA 7 CIGARROS POR DIA EM MÉDIA;\r\n\r\nDESLOCAMENTO DE ÔNIBUS OU VEÍCULOS PRÓPRIO;\r\n\r\nBOM PERFIL, ESTABILIDADE BOA, CONTUDO É FUMANTE;\r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\n\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FUMA MUITOS CIGARROS POR DIA;\r\n\r\n"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17492"
+    ],
+    "nome_completo": [
+        "VALDIR CAETANO DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31630520"
+    ],
+    "endereco": [
+        "RUA JANUÁRIA MARQUES BARBOSA"
+    ],
+    "numero": [
+        "85"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SERRA VERDE (VENDA NOVA)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98553-4993"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "RIO CASCA"
+    ],
+    "data_nasc": [
+        "1954-09-13"
+    ],
+    "idade": [
+        "70"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "79062750630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PAVOTEC"
+    ],
+    "funcao1": [
+        "VIGIA- 03/2021-07/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A REDUÇÃO DO QUADRO DE FUNCIONÁRIOS."
+    ],
+    "salario1": [
+        "R$ 1.400,00"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ENTRADA E SAIDA DE VEICULOS;\r\nENTRADA E SAIDA DE VISITANTES E COLABORADORES."
+    ],
+    "empresa2": [
+        "RESIDENCIAL DOM PEDRO II"
+    ],
+    "funcao2": [
+        "PORTEIRO- 01/2002-05/2014"
+    ],
+    "tempo_permanencia2_anos": [
+        "12"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SE APOSENTOU POR TEMPO DE SERVIÇO."
+    ],
+    "salario2": [
+        "R$ 930,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nSEM QUESTAO DE SAUDE OU CIRURGIA AGENDADA;\r\nDISPONIBILIDADE TOTAL DE HORÁRIO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nJA SE APOSENTOU."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "IDADE AVANÇADA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

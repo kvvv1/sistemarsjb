@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18312"
+    ],
+    "nome_completo": [
+        "FELIPE TEIXEIRA CIRINO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        " 34585-330"
+    ],
+    "endereco": [
+        "Rua João Monlevade"
+    ],
+    "numero": [
+        "205"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Vila Eugênio Rossi"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 98621-1143"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1994-09-18"
+    ],
+    "idade": [
+        "30"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12175556689"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONSORCIO NORTE- EMPREITEIRA DA COPASA"
+    ],
+    "funcao1": [
+        "BOMBEIRO HIDRAULICO- 01/01/2025- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA PEDIR DESLIGAMENTO POIS A EMPRESA NAO PAGA HORA EXTRA E A DEMANDA É MUITO GRANDE."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA TERCEIRIZADO PARA A COPASA;\r\nREPAROS DE VAZAMENTOS, LIGAÇÃO NOVA DE AGUA, MUDANÇAS DE PADRÃO."
+    ],
+    "empresa2": [
+        "CONSORCIO GRBS AGUA- TERCEIRIZADO PARA A COPASA"
+    ],
+    "funcao2": [
+        "SERVENTE DE OBRAS- 15/05/2023-24/11/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FEZ UM ACORDO PARA SER DESLIGADO POIS O COMPANHEIRO DE TRABALHO SAIU DA EMPRESA E ENTAO QUERIAM REMANEJA-LO PARA OUTRO SETOR LONGE PARA ELE."
+    ],
+    "salario2": [
+        "R$ 1.385,00"
+    ],
+    "atividades_empresa2": [
+        "TERCEIRIZADO PARA A COPASA;\r\nREPAROS DE VAZAMENTOS, LIGAÇÃO NOVA DE AGUA, MUDANÇAS DE PADRÃO."
+    ],
+    "empresa3": [
+        "LAMALE PRODUCOES"
+    ],
+    "funcao3": [
+        "ASG- 21/11/2022-24/04/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A EMPRESA QUERIA QUE ELE TRABALHASSE VIAJANDO, ENTAO ELE PREFERIU PEDIR DESLIGAMENTO."
+    ],
+    "salario3": [
+        "R$ 1.318,04"
+    ],
+    "atividades_empresa3": [
+        "REP"
+    ],
+    "observacoes": [
+        "VEIO INDICADO PELA JANICE- SINDICA DO EPIC SAVASSI;\r\nPRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nOUTRA EXPERIENCIA: 1 ANO COMO SERVENTE DE LIMPEZA NO RESIDENCIAL MADRI;"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

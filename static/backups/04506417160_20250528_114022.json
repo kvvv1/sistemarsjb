@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17435"
+    ],
+    "nome_completo": [
+        "FRANCIANE WENIFER BARBOSA DA SILVA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33120130"
+    ],
+    "endereco": [
+        "RUA ARISTIDES DUARTE"
+    ],
+    "numero": [
+        "200"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "ASTECA (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98467-6958"
+    ],
+    "email": [
+        "francianesantossoueu@gmail.com"
+    ],
+    "estado_nasc": [
+        "GO"
+    ],
+    "cidade_nasc": [
+        "FORMOSA"
+    ],
+    "data_nasc": [
+        "1989-01-16"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04506417160"
+    ],
+    "cursos_realizados": [
+        "CURSO DE ROTINAS ADMINISTRATIVAS"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EMPREGO ATUAL- RESIDENCIAL AQUARELA SENIOR 29/08/2023- EMPREGO ATUAL"
+    ],
+    "funcao1": [
+        "CUIDADORA DE IDOSOS"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTÁ QUERENDO SAIR PORQUE CARREGA MUITO PESO DE PACIENTES."
+    ],
+    "salario1": [
+        "R$ 2.200,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA NOTURNO- 19:00 AS 07:00"
+    ],
+    "empresa2": [
+        "CONDOMINIO DO EDIFICO LIVE SENIOR LIVIN 29/08/2023- EMPREGO ATUAL"
+    ],
+    "funcao2": [
+        "CUIDADORA DE IDOSOS"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADE ATRAVES DA DANI- TRABALHA NA JB \r\nEMPREGADA ATUALMENTE- TRABALHA A NOITE \r\nCASADA COM REGISTRO CIVIL, 2 FILHOS ( 10,11 MESES) - CASA PROPRIA. \r\nFILHOS FICARIA COM O PAI, SANDRA ( BABÁ). \r\nQUER REVEZAR COM O MARIDO O PLANTÃO. \r\nCONHECIMENTO EM INFORMATICA BÁSICO- SEM DIFICULDADES PARA ACESSO \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

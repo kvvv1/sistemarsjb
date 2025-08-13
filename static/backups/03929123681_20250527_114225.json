@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8722"
+    ],
+    "nome_completo": [
+        "MARIA CRISTINA DE AVELAR HOMEM"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30664360"
+    ],
+    "endereco": [
+        "83"
+    ],
+    "numero": [
+        "Rua Antônio Lúcio Homem"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "VALE DO JATOBÁ (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99427-5087"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1976-08-10"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03929123681"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "PADARIA - BALCONISTA. "
+    ],
+    "empresa1": [
+        "BRASANITAS "
+    ],
+    "funcao1": [
+        "ASG / 12/2024-ATUALMENTE "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE DESEJA SAIR DEVIDO AO HORÁRIO QUE VAI DE 11H AS 21H "
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "CONDOMINIO COMERCIAL / BAIRRO: FUNCIONÁRIOS /LIMPEZA DO SETOR ADMINISTRATIVO, SALAS DE REUNIÃO, BANHEIROS, SALAS DO TELEMARKETING. / "
+    ],
+    "empresa2": [
+        "SUPERMERCADO BH "
+    ],
+    "funcao2": [
+        "ATENDENTE DE FRIOS / 07/2024-09/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE CONTRAIU UMA BACTERIA, PEGOU 7 DIAS DE ATESTADO E QUANDO RETORNOU FOI MANDADA EMBORA "
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "FATIAVA, FAZIA BANDEJA, ATENDIMENTO AO CLIENTE. / ESCALA: 06X1 / BAIRRO: MILIONÁRIOS "
+    ],
+    "empresa3": [
+        "TRL SERVIÇOS "
+    ],
+    "funcao3": [
+        "FAXINEIRO / 11/2016-08/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE DECRETOU FALENCIA "
+    ],
+    "salario3": [
+        "R$ 1.109,40"
+    ],
+    "atividades_empresa3": [
+        "ALEGA QUE EMPRESA PRESTAVA SERVIÇO PARA O SAMU / LIMPEZA DO BANHEIRO, PATIO, VESTIARIO, COZINHA, VARRER, PASSAR PANO"
+    ],
+    "observacoes": [
+        "/FILHOS 1 (12) \r\n/PESQUISA OK\r\n/MORA COM MARIDO E FILHA \r\n/ATUALMENTE TRABALHA? SIM, INTENÇÃO DE SAIR \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Mauro Raidan"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE A PARTIR DE 2019"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

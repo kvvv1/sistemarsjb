@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7358"
+    ],
+    "nome_completo": [
+        "JACIARA DE OLIVEIRA DE SOUZA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30660750"
+    ],
+    "endereco": [
+        "150"
+    ],
+    "numero": [
+        " Pedro Simoline de Oliveira"
+    ],
+    "complemento": [
+        "PRORPIO"
+    ],
+    "bairro": [
+        " MARIETA I"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97106-6923"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "BA"
+    ],
+    "cidade_nasc": [
+        "GUANAMBI"
+    ],
+    "data_nasc": [
+        "1996-07-28"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13542000639"
+    ],
+    "cursos_realizados": [
+        "CURSOS DE ESTETICA"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHOU DE FORMA AUTÔNOMA EM SALÃO "
+    ],
+    "empresa1": [
+        "POLO SOLUÇÕES"
+    ],
+    "funcao1": [
+        "CAMAREIRA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "MUITO CANSATIVO - ALEGA QUE ERA SOBRECARGA, MUITO QUARTO PRA POUCO FUNCIONARIO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPAVA QUARTOS E SUITES"
+    ],
+    "empresa2": [
+        "LAKE "
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POR QUE MUDOU DE ONDE MORAVA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE PREDIOS"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM UM COMPANHEIRO E TEM UM FILHO ( 2 ANOS) - TEM REDE DE APOIO.\r\nPONTO POSITIVO: PRESTATIVA\r\nPONTO NEGATIVO: ESTRESSA - FALTA DE RESPEITO\r\nHOBBY: ESCUTAR PAGODE."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL E SEM ESTABILIDADE "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

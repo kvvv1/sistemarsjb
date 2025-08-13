@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "19340"
+    ],
+    "nome_completo": [
+        "JOSE SERGIO DE PAULA NETO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31910140"
+    ],
+    "endereco": [
+        "Rua Bom Jesus do Amparo"
+    ],
+    "numero": [
+        "215"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "São Paulo"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99814-9264"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1971-03-31"
+    ],
+    "idade": [
+        "54"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "Ansiolítico -  clonazepam, levotiraxina, venlafaxina, sivastatina, enalopril, anlodipino "
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "76876454649"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MARIA STELLA "
+    ],
+    "funcao1": [
+        "ZELADOR "
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, NÃO INFORMARAM O MOTIVO. "
+    ],
+    "salario1": [
+        "R$ 2.400,00"
+    ],
+    "atividades_empresa1": [
+        "ATUAVA COMO PORTEIRO NOTURNO \r\nCONTROLE DE ACESSO- PORTARIA ELETRONICA, VISITANTES  SOLICITAVA AUTORIZAÇÃO \r\nENTRADA FACIAL, \r\n"
+    ],
+    "empresa2": [
+        "SOCIEDADE SANTO AGOSTINA MAGNUM "
+    ],
+    "funcao2": [
+        "RECEPCIONISTA "
+    ],
+    "tempo_permanencia2_anos": [
+        "6"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE SAIDA DE ESCOLARES \r\nESTACIONAMENTO DOS PROFESSORES "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DE UM COLEGA QUE TRABALHOU NA JB \r\nDESEMPREGADO- 17 DIAS\r\nCASADO COM REGISTRO CIVIL, 1 FILHA 22 ANOS \r\nJA TRABALHA NA AREA DE PORTARIA TEM 30 ANOS \r\nCONHECIMENTO EM INFORMATICA BASICO \r\nDISPONIBILIDADE PARA INICIO IMEDIATO "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

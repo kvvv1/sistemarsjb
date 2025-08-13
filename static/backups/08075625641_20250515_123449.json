@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18138"
+    ],
+    "nome_completo": [
+        "EDUARDO JUNIO DE SOUZA PEREIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30295010"
+    ],
+    "endereco": [
+        "Rua Santa Cruz"
+    ],
+    "numero": [
+        "40"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Conjunto Taquaril"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98355-0744"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1988-12-10"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08075625641"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONSERVADORA CAMPOS- TRABALHOU EM UMA OFICINA DE AERONAVE E DEPOIS NA ARENA MRV"
+    ],
+    "funcao1": [
+        "VIGIA- 02/2022-03-2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITAÇÃO."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ENTRADA E SAIDA DE PESSOAS E VEICULOS"
+    ],
+    "empresa2": [
+        "CONSERVADORA CAMPOS "
+    ],
+    "funcao2": [
+        "CARREGADOR -06/2020-11/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITAÇÃO."
+    ],
+    "salario2": [
+        "R$ 1.564,93"
+    ],
+    "atividades_empresa2": [
+        "CARGA E DESCARGA DE CAMINHÕES."
+    ],
+    "empresa3": [
+        "LUCIANO NUNES (BIOLOG)- ENTREGAVA PARA LABORÁTORIOS"
+    ],
+    "funcao3": [
+        "ENTREGADOR-08/2016-02/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITAÇÃO, ENTROU A EMPRESA BIOLOGISTICA"
+    ],
+    "salario3": [
+        "R$ 1.400,00"
+    ],
+    "atividades_empresa3": [
+        "ENTREGA DE MATERIAIS BIOLÓGICOS."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO; \r\nATUALMENTE ESTÁ RECEBENDO SEGURO DESEMPREGO, MAS TEM INTERESSE EM COMEÇAR A TRABALHAR E PARAR DE RECEBER AS PARCELAS;\r\nFUMA 5 CIGARROS POR DIA- SEGUNDO ELE NAO FUMA EM HORARIO DE TRABALHO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDESLOCAMENTO SERIA DE MOTO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDISPONIVEL PARA INICIO IMEDIATO.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

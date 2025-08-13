@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "ANDERSON CORDEIRO DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32140400"
+    ],
+    "endereco": [
+        "RUA CENTO E TRINTA E SEIS"
+    ],
+    "numero": [
+        "213"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "JARDIM LAGUNA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 99892-8869"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "VÁRZEA DA PALMA"
+    ],
+    "data_nasc": [
+        "1987-01-28"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "079.542.546-58"
+    ],
+    "cursos_realizados": [
+        "CURSO DE PORTARIA\r\n\r\nCONTROLADOR DE ACESSO\r\n\r\nOPERADOR DE PONTE ROLANTE \r\n\r\nINFO: BASICO\r\n\r\nDIGITAÇÃO: MEDIA."
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "CERVEJARIA PETROPOLES"
+    ],
+    "funcao1": [
+        "AJUDANTE DE MOTORISTA"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO POR QUE IRIA VOLTAR PRA MINAS"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        "REGRA LOGÍSTICA "
+    ],
+    "funcao2": [
+        "AJUDANTE DE MOTORISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "SAIU POR QUE RECEBEU UMA OPORTUNIDADE MELHOR. "
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "RS"
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI SEM CARTEIRA ASSINADA "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "TEM 3 FILHOS ( 15 MORA COM ELE, 12 E 11 MORA COM A MÃE)\r\n\r\n\r\n\r\nPONTO POSITIVO: PONTUAL\r\n\r\nPONTO NEGATIVO: PRECISA APERFEIÇOAR SEUS ESTUDOS. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM CONHECIMENTO EM INFORMATICA E PERFIL.( BAIXO)"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "AILTON JUNIO RODRIGUES LOURENCO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31578230"
+    ],
+    "endereco": [
+        "Rua José Romão dos Santos"
+    ],
+    "numero": [
+        "171"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Lagoa"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98353-2710"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2003-11-11"
+    ],
+    "idade": [
+        "21"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70499953630"
+    ],
+    "cursos_realizados": [
+        "FEZ CURSO DE VIGILANTE "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "VENDE TENIS E ROUPAS - LOJA ONLINE - 1.500,00"
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- BELO CELL ACESSORIOS  01/12/2023- 23/09/2024"
+    ],
+    "funcao1": [
+        "ESTOQUISTA "
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, PEDIRAM PARA ELE FAZER UMA COISA QUE NÃO ESTAVA NA FUNÇÃO DELE E ELE NÃO QUIS "
+    ],
+    "salario1": [
+        "R$ 1.578,25"
+    ],
+    "atividades_empresa1": [
+        "ESTOQUE \r\nVENDAS "
+    ],
+    "empresa2": [
+        "MARCO ANTONIO DO ESPIRITO SANTO PACHECO LTDA 18/02/2022-28/04/2022"
+    ],
+    "funcao2": [
+        "AJUDANTE DE OBRAS"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, SERVIÇO MUITO PESADO "
+    ],
+    "salario2": [
+        "R$ 1.381,60"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "PLENA TRANSPORTES E TURISMO LTDA 16/12/2019-02/09/2021 "
+    ],
+    "funcao3": [
+        "APRENDIZ "
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 516,22"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DO COLEGA QUE TRABALHA NA JB - FABRICIO \r\nDESEMPREGADO- 11/2024 \r\nCASADO COM REGISTRO CIVIL, 2 ENTEADOS \r\nDISPONIBILIDADE PARA SER APOIO OU FERISTA- DIURNO \r\nCONHECIMENTO EM INFORMÁTICA BÁSICO- NÃO PRATICA USO DE COMPUTADOR \r\nACESSO \r\nALEGA QUE CONTROLE DE ACESSO PRECISA TER ATENÇAÕ E SABER LIDAR COM PESSOAS. \r\nRECOMENDO A CONTRATAÇÃO PARA MENSAGEIRO OU PORTEIRO FERISTA. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

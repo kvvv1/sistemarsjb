@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17486"
+    ],
+    "nome_completo": [
+        "LIGIA APARECIDA GOMES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32183180"
+    ],
+    "endereco": [
+        "RUA SANTA MARIA"
+    ],
+    "numero": [
+        "286"
+    ],
+    "complemento": [
+        "PRORPIO"
+    ],
+    "bairro": [
+        "PEDRA AZUL"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 98721-7119"
+    ],
+    "email": [
+        "ligia-gomes255@hotmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1982-04-13"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "COLÍRIO NOS OLHOS"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01261660641"
+    ],
+    "cursos_realizados": [
+        "INFO: BASICO - SABE MEXER E SISTEMA PRONTO, CONSEGUE REALIZAR CADASTROS."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CENTRO OFTALMOLÓGICO"
+    ],
+    "funcao1": [
+        "RECEPICIONISTA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "TEMPORÁRIO PARA COBRIR LICENÇA MATERNIDADE"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "MARCA EXAME\r\nMARCA CONSULTAS\r\nAUTORIZAÇÃO DE CONVÊNIOS"
+    ],
+    "empresa2": [
+        "MARTINS E GODOY"
+    ],
+    "funcao2": [
+        "RECPICIONISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POR QUE RECEBEU UMA OPORTUNIDADE AUTÔNOMA"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "ENTREGAVA RESULTADO\r\nPROTOCOLAVA DOCUMENTOS\r\nRECEBIA PACIENTE"
+    ],
+    "empresa3": [
+        "HAPVIDA"
+    ],
+    "funcao3": [
+        "ATENDENTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "10"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A EMPRESA FEZ UMA DEMISSÃO EM MASSA, E ELA QUIS SAIR POR QUE ESTAVA TRABALHANDO COMO CALL CENTER."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "MARCAR CONSULTA\r\nMARCAR EXAME\r\nMARCAR CIRURGIA"
+    ],
+    "observacoes": [
+        "MORA COM UM FILHO\r\nTEM DOIS FILHOS ( 23 E 24 ANOS)\r\nDE ACORDO COM SALARIO"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

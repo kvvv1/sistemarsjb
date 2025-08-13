@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12258"
+    ],
+    "nome_completo": [
+        "ANGELA MARIA ROSA DOS REIS DIAS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33900200"
+    ],
+    "endereco": [
+        "621"
+    ],
+    "numero": [
+        "RUA 31"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SANTA FÉ"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98904-2448"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1974-10-15"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03528909676"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "IMPACTO CONSERVADORA- CHATEAU VERMONT"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia1_anos": [
+        "11"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "A JB IRÁ IMPLANTAR CONTRATO NOVO NO CONDOMÍNIO CHATEAU VERMONT, E A ANGELA FOI INDICADA PELO CONDOMINIO PARA VIR PARA A JB."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DA PORTARIA;\r\nLIMPEZA DA ACADEMIA, SALA DE JOGOS, ESPAÇO KIDS;\r\nAJUDA O ZELADOR NA LAVAÇÃO;\r\nVARREÇÃO DO PASSEIO."
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA; NUNCA FEZ ENTREVISTA NA JB;\r\nCONHECE A JB ATRAVÉS DE COLEGAS DA IMPACTO QUE JA TRABALHARAM NA JB;\r\n2 FILHOS (21,17);\r\nMORA COM O MARIDO E OS FILHOS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nANGELA GOSTA DO CONDOMÍNIO QUE ELA TRABALHA E ELA DESEJA CONTINUAR LÁ.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

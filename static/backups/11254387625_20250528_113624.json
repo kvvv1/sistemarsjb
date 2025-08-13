@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17425"
+    ],
+    "nome_completo": [
+        "ERICK SOARES CALVACANTE SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33903100"
+    ],
+    "endereco": [
+        "RUA CONTORNO"
+    ],
+    "numero": [
+        "121"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "LABANCA (JUSTINÓPOLIS)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 9119-9338"
+    ],
+    "email": [
+        "ericktoti09@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1994-12-01"
+    ],
+    "idade": [
+        "30"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11254387625"
+    ],
+    "cursos_realizados": [
+        "INFO: WORD E EXCEL.\r\nHIDRÁULICA: REPARO DE CANO, IDENTIFICAR VAZAMENTO.\r\nELETRICA: PASSAR FIO, TROCAR TOMADA, IDENTIFICAR CABO ROMPIDO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "INOVA"
+    ],
+    "funcao1": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO PARA CUIDAR DA ESPOSA QUE ALEM DE SOFRE ACIDENTE DE MOTO, PERDEU O PAI"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "FISCALIZAR O SERVIÇO DAS ASG E PORTARIA\r\nACIONAVA O SINDICO QUANDO HAVIA PROBLEMAS\r\nALGUM PEQUENOS REPAROS"
+    ],
+    "empresa2": [
+        "SMART"
+    ],
+    "funcao2": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "EMPRESA DECRETOU FALENCIA"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "IMPACTO"
+    ],
+    "funcao3": [
+        "FAXINEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO POR QUE PEDIU UMA OPORTUNIDADE COMO ZELADOR E COMO NÃO CONSEGUIU SAIU."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM UMA COMPANHEIRA E TEM UMA FILHA DE 7 ANOS. \r\nCNHA - B\r\nPONTO POSITIVO: HONESTO\r\nPONTO NEGATIVO: NÃO SOUBE DIZER"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PRA VAGA"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

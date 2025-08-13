@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17633"
+    ],
+    "nome_completo": [
+        "JACQUELINE SOUZA COSTA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33145400"
+    ],
+    "endereco": [
+        "RUA LOURDES MARY VIANA"
+    ],
+    "numero": [
+        "100"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "MARIA ANTONIETA MELLO AZEVEDO (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 99743-8152"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "SABARÁ"
+    ],
+    "data_nasc": [
+        "1976-02-10"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA."
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06221028698"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SERVICOS DE DIAGNOSTICO- CLINICA DE EXAMES DE ENDOSCOPIA"
+    ],
+    "funcao1": [
+        "ASG- 02/01/2025-09/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO DEVIDO A PROBLEMAS PESSOAIS."
+    ],
+    "salario1": [
+        "R$ 1.551,72"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE CONSULTÓRIOS, COZINHA, RECEPÇÃO, SALAS DE EXAMES, LAVANDERIA E ESCRITÓRIO;\r\nLIMPEZA PESADA, MANUAL, NAO BATIA MÁQUINA."
+    ],
+    "empresa2": [
+        "FUNDACAO UNIVERSITARIA MENDES PIMENTEL"
+    ],
+    "funcao2": [
+        "ASG- 01/2024-12/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A REDUCAO DO QUADRO DE FUNCIONARIAS, SEGUNDO ELA."
+    ],
+    "salario2": [
+        "R$ 1.587,05"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE PÁTIO;\r\nLIMPEZA DA COZINHA, SALÕES, ÁREA EXTERNA E SALAS DE ADM;\r\nNAO BATIA MAQUINA;\r\nVARRECAO."
+    ],
+    "empresa3": [
+        "CONSORCIO OTIMO DE BILHETAGEM"
+    ],
+    "funcao3": [
+        "ATENDENTE COMERCIAL- 11/2024-08/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A REDUCAO DO QUADRO DE FUNCIONARIAS, SEGUNDO ELA."
+    ],
+    "salario3": [
+        "R$ 892,30"
+    ],
+    "atividades_empresa3": [
+        "VENDAS DE CARTOES DE PASSAGEM."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\nMORA COM O ESPOSO E O FILHO (19 ANOS);\r\nDE 2015 A 2021 TRABALHOU AUTONOMA COMO VENDEDORA DE ROUPAS DE CAMA; DE 2021 A 2024 FICOU SEM TRABALHAR EM CASA;\r\nOUTRAS EXPERIENCIAS: 2 ANOS NA TELEMONT COMO DESPACHANTE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA HORAS EXTRAS E DOBRAS;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        "REPROVADA JEFFERSON SOBREPES"
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "CLEONICE ROMULADA  COELHO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30810240"
+    ],
+    "endereco": [
+        "Rua Flor da Cachoeirinha"
+    ],
+    "numero": [
+        "83"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Jardim Alvorada"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98251-0823"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Bom Jesus do Galho"
+    ],
+    "data_nasc": [
+        "1974-02-06"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06016732630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "APARECIDA BELMIRO"
+    ],
+    "funcao1": [
+        "AUX DE COZINHA-03/2018-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "8"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA SER DEMITIDA COM SEUS DIREITOS, POIS ESTAVA CANSADA E QUERIA DESCANSAR, SEGUNDO ELA AGORA QUER VOLTAR PARA O MERCADO."
+    ],
+    "salario1": [
+        "R$ 1.575,00"
+    ],
+    "atividades_empresa1": [
+        "PREPARACAO DE ALIMENTOS;\r\nFAZIA SALADAS;\r\nLIMPEZA DA COZINHA, LAVAVA VASILHAS."
+    ],
+    "empresa2": [
+        "ANDRE FERREIRA"
+    ],
+    "funcao2": [
+        "LIMP DE VIDROS-01/2013-09/2017"
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS SEGUNDO ELA QUERIA IR TRABALHAR NA ÁREA DA COZINHA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LIMPAVA VIDROS E FAZIA FAXINA NO PRÉDIO;\r\nLIMPEZA DE CORRIMAO E JANELAS."
+    ],
+    "empresa3": [
+        "EFICIENCIA CONSERVADORA"
+    ],
+    "funcao3": [
+        "LIMP DE VIDROS- 01/2011-08/2012"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS NA ÉPOCA QUERIA BUSCAR UMA OPORTUNIDADE QUE GANHASSE MAIS."
+    ],
+    "salario3": [
+        "R$ 500,00"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DO CONDOMINIO E DAS AREAS EXTERNAS."
+    ],
+    "observacoes": [
+        "VIU VAGAS NO SITE DA EMPRESA; PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n1 FILHO (27 ANOS);\r\nESTA RECEBENDO SEGURO DESEMPREGO NO MOMENTO, FALTA 2 PARCELAS, QUER ESPERAR A PARCELA DO DIA 20/05 PARA SER CHAMADA CASO APROVADA;\r\nSEM RESTRICAO COM LIMPEZA PESADA; \r\nSEM QUESTOES DE SAUDE, OU CIRURGIA AGENDADA;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8107"
+    ],
+    "nome_completo": [
+        "ADRIANA NOGUEIRA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30512240"
+    ],
+    "endereco": [
+        "Rua São Geraldo"
+    ],
+    "numero": [
+        "204"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Cabana do Pai Tomás"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98589-4173"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1969-01-24"
+    ],
+    "idade": [
+        "56"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não se aplica "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "98922599634"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "FEIRÃO DA FARTURA "
+    ],
+    "funcao1": [
+        "MANIPULADORA DE ALIMENTOS / 04/2024-10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE TODA A EQUIPE FOI DISPENSADA POIS ESTÃO TROCANDO O CNPJ "
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "ALEGA QUE CONTINUA LÁ, CONTUDO SEM CARTEIRA ASSINADA/ PICA AS VERDURAS, SEPARA NOS POTES, MANIPULA OS ALIMENTOS. "
+    ],
+    "empresa2": [
+        "FATOR COMERCIO "
+    ],
+    "funcao2": [
+        "GARÇOM / 02/2020-02/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE ESTABELECIMENTO FECHOU NA EPOCA DA PANDEMIA "
+    ],
+    "salario2": [
+        "R$ 622,80"
+    ],
+    "atividades_empresa2": [
+        "GARÇONETE, COPEIRA / ESCALA: 07H AS 15H, SEGUNDA A SABADO. "
+    ],
+    "empresa3": [
+        "AZEVEDO MUNIZ COMERCIO E PRESTAÇÃO DE SERVIÇO "
+    ],
+    "funcao3": [
+        "COZINHEIRO GERAL /04/2013-04/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS NÃO ESTAVA DANDO MAIS CONTA "
+    ],
+    "salario3": [
+        "R$ 800,00"
+    ],
+    "atividades_empresa3": [
+        "COZINHEIRA, SALADEIRA, GARÇONETE / BAIRRO: NOVA SUISSA "
+    ],
+    "observacoes": [
+        "OBS: TEM CABELO ROXO \r\n/Filhos: 0 \r\n/Mora SOZINHO\r\n/Atualmente trabalha? NÃO \r\n/Ciente do salário e benefícios - OK  \r\n/Já foi funcionário na JB? NÃO \r\n/Tem veículo próprio? VT \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        "APARENCIA ENVELHECIDA, SEM PERFIL."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

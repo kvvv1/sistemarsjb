@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "9763"
+    ],
+    "nome_completo": [
+        "PAULO SILAS DAS NEVES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31870150"
+    ],
+    "endereco": [
+        "342"
+    ],
+    "numero": [
+        "Rua Papa Honório III"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "OURO MINAS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(37) 99959-4760"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "OLIVEIRA"
+    ],
+    "data_nasc": [
+        "1985-11-21"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08311715610"
+    ],
+    "cursos_realizados": [
+        "INFORMÁTICA BASICA "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "TRABALHA INFORMAL - MANUTENÇÃO EM REFORMAS EM GERAL ( 6.000,00) \r\nSERVIÇOS DE PEDREIRO \r\nSERALHEIRO \r\nPINTURA \r\nELETRICA \r\nHIDRAULICA "
+    ],
+    "empresa1": [
+        "MCM CONSERVADORA"
+    ],
+    "funcao1": [
+        "ZELADOR "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        "R$ 2.302,14"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "JB CONSERVADORA "
+    ],
+    "funcao2": [
+        "ZELADOR "
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO "
+    ],
+    "salario2": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "DESEMPREGADO- 7 MESES \r\nTRABALHA INFORMAL- \r\nCASADO COM REGISTRO CIVIL, 1 FILHA 17 ANOS \r\nEX FUNCIONÁRIO JB- TRABALHOU 3 ANOS, FOI DEMITIDO, PERDA DE CONTRATO COM O SETOR E CONTINUO NO SETOR COM OUTRA EMPRESA (MCM) \r\nSUPERVISOR LEANDRO  E GEOVANNE ( SETOR TORRES DO HORIZONTE) \r\nCIENTE DOS SALARIOS E BENEFICIOS \r\nDISPONIBILIDADE PARA INICIAR NA PROXIMA SEMANA- SEGUNDA-FEIRA PORQUE ESTA TERMINANDO ALGUNS SERVIÇOS. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

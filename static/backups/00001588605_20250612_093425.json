@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19060"
+    ],
+    "nome_completo": [
+        "MOISES GOMES MOREIRA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31080010"
+    ],
+    "endereco": [
+        "Rua Gustavo da Silveira"
+    ],
+    "numero": [
+        "1000"
+    ],
+    "complemento": [
+        "C320 APT 103 "
+    ],
+    "bairro": [
+        "Santa Inês"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98825-7288"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1976-05-07"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO."
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00001588605"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONDOMINIO PRINCIPE DE GALES"
+    ],
+    "funcao1": [
+        "PORTEIRO- 2020- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS A VAGA É NOTURNA E ELE BUSCA VAGA DIURNA HOJE. NAO HÁ POSSIBILIDADE DE IR PARA DIURNO POIS O CONDOMINIO É PEQUENO."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "NOTURNO;\r\nRECEBIMENTO DE ENCOMENDAS;\r\nENTRADA E SAIDA DE PESSOAS;\r\nREGISTRO PELO LIVRO DO CONDOMINIO."
+    ],
+    "empresa2": [
+        "IMPACTO- TRABALHOU EM CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao2": [
+        "PORTEIRO- 2020-04/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS ESTAVA TRABALHANDO EM 2 EMPREGOS E ESTAVA MUITO CANSADO, AGORA BUSCA TRABALHAR SOMENTE EM UM."
+    ],
+    "salario2": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa2": [
+        "DIURNO;\r\nRECEBIMENTO DE ENCOMENDAS;\r\nENTRADA E SAIDA DE PESSOAS;\r\nREGISTRO PELO LIVRO DO CONDOMINIO."
+    ],
+    "empresa3": [
+        "ESQUADRA SEGURANCA- TRABALHAVA EM BANCOS"
+    ],
+    "funcao3": [
+        "VIGILANTE- 2010-2017"
+    ],
+    "tempo_permanencia3_anos": [
+        "7"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS FECHARAM DIVERSAS AGENCIAS DE BANCO"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "VIGILANCIA DE BANCO E RONDAS."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO; VIU VAGAS NO SITE DA JB;\r\n1 FILHA (14 ANOS);\r\nCASADO COM REGISTRO CIVIL- MORA COM A ESPOSA SOMENTE- A FILHA MORA COM SUA AVÓ;\r\nCIENTE DO SALÁRIO E BENEFICIOS;\r\nDISPONIVEL PARA DOBRAS;\r\nDESLOCAMENTO SERIA DE VEICULO PROPRIO- PREFERE SETOR PERTO DE CASA;"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

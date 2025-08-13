@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19386"
+    ],
+    "nome_completo": [
+        "LUCILENE PEREIRA DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33170050"
+    ],
+    "endereco": [
+        "Rua Governador Bias Fortes"
+    ],
+    "numero": [
+        "360"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "Chácaras Santa Inês (São Benedito)"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 97134-8495"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1992-06-21"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12009638654"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DISTRIBUIDORA DE MEDICAMENTO SANTA CRUZ"
+    ],
+    "funcao1": [
+        "AUX LOGISTICA- 06/2025- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS TRABALHA TODOS OS DIAS DE 19H AS 04H DA MANHÃ."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "É CONFERENTE DE MERCADORIAS."
+    ],
+    "empresa2": [
+        "ORGANIZACAO NUTRI DE REFEICOES- RESTAURANTE TERCEIRIZADO"
+    ],
+    "funcao2": [
+        "AUX DE COZINHA- 20/06/2024- 15/05/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS QUERIA SAIR, SEGUNDO ELA NAO TEVE MOTIVO."
+    ],
+    "salario2": [
+        "R$ 1.580,00"
+    ],
+    "atividades_empresa2": [
+        "PREPARACAO DE ALIMENTOS;\r\nLIMPEZA DA COZINHA."
+    ],
+    "empresa3": [
+        "ANDERSON SILVA"
+    ],
+    "funcao3": [
+        "SALADEIRA- 03/2023-06/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIG"
+    ],
+    "salario3": [
+        "R$ 1.518,00"
+    ],
+    "atividades_empresa3": [
+        "FAZIA TODAS AS SALADAS DO RESTAURANTE."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\nINFORMATICA RUIM- NUNCA UTILIZOU;\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

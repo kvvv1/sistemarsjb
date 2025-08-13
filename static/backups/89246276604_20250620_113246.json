@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19231"
+    ],
+    "nome_completo": [
+        "MARCIO DA SILVA DIAS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32280570"
+    ],
+    "endereco": [
+        "Rua Rio Aiuruoca"
+    ],
+    "numero": [
+        "144"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Riacho das Pedras"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 98650-5216"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1975-05-11"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "89246276604"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GHC PORTARIA E CONSERVACAO- TRABALHOU EM CONDOMINIO E EMPRESA"
+    ],
+    "funcao1": [
+        "PORTEIRO- 10/2023-03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A VAGA ERA PARA COBERTURA DE FERIAS, ELE NUNCA FICOU EM SETOR FIXO."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO;\r\nRONDAS;\r\nMONITORAMENTO CFTV;\r\nREGISTRO DE ENTRADA E SAIDA DE PESSOAS E VEICULOS."
+    ],
+    "empresa2": [
+        "POLLYRUBBER- TRABALHOU EM EMPRESA"
+    ],
+    "funcao2": [
+        "AGENTE DE PORTARIA-27/04/2021-10/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS A VAGA DA GHC ERA MELHOR."
+    ],
+    "salario2": [
+        "R$ 1.829,00"
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ACESSO;\r\nRONDAS;\r\nMONITORAMENTO CFTV;\r\nREGISTRO DE ENTRADA E SAIDA DE PESSOAS E VEICULOS."
+    ],
+    "empresa3": [
+        "GOLDEN PACK"
+    ],
+    "funcao3": [
+        "PORTEIRO- 04/2020-09/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS SEGUNDO ELE O CONTRATO ERA TEMPORARIO."
+    ],
+    "salario3": [
+        "R$ 1.640,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "TRABALHOU NA JB HÁ 20 ANOS ANOS, QUANDO A EMPRESA NEM ERA NESTE ENDEREÇO- SAIU DA EMPRESA DEVIDO A PERCA DE CONTRATO;\r\n2 FILHOS (17, 07);\r\nSEM QUESTOES DE SAUDE OU RESTRICAO COM O TRABALHO;\r\nCASADO COM REGISTRO CIVIL- MORA COM A ESPOSA E OS FILHOS;\r\nDESLOCAMENTO SERIA DE CARRO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nA SALA PARA TESTE DE INFORMATICA ESTAVA OCUPADA, MAS O CANDIDATO INFORMOU TER CONHECIMENTO BASICO, NAO PRATICA HÁ ALGUM TEMPO MAS ALEGA TER FACILIDADE.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

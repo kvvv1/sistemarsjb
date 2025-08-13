@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19073"
+    ],
+    "curriculo": [
+        "MARCOS LUIZ SOUZA PEREIRA.pdf"
+    ],
+    "nome_completo": [
+        "MARCOS LUIZ SOUZA PEREIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31260500"
+    ],
+    "endereco": [
+        "Avenida Cristiano Machado"
+    ],
+    "numero": [
+        "7700"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Suzana"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98404-9229"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1990-02-04"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "ACIDO VOLPROICO- PELEPSIA, CONVULSÃO "
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "09531082600"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FREELANCES- DESCARREGAMENTO DE CAMINHÃO "
+    ],
+    "empresa1": [
+        "IFLA FACILITE ( UPA CENTRO SUL) "
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, PERDA DE CONTRATO COM A UPA, NÃO QUIS IR PARA A OUTRA EMPRESA PARA DESCANSAR "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "LIBERAÇÃO DE PACIENTES, LIMITE DE ACOMPANHANTES \r\nTRABALHAVA DIURNO 07:00 AS 19:00 "
+    ],
+    "empresa2": [
+        "CARTENS ( TERCEIRIZADA DA COCA COLA) "
+    ],
+    "funcao2": [
+        "AJUDANTE DE MOTORISTA "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, TEVE DESENTENDIMENTO COM O RAPAZ, PORQUE ESTAVA BATENDO PONTO E NÃO ESTAVA REGISTRANDO E FOI COBRAR O ENCARREGADO ELE NÃO GOSTOU "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "AJUDAVA NAS ENTREGAS DE COCA COLA "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES NA JB NO SITE\r\nDESEMPREGADO- 6 MESES\r\nFAZENDO BICOS \r\nDISPONIBILIDADE PARA SER APOIO OU FERISTA \r\nALEGA SER DEDICADO AO TRABALHO, FAZ TUDO PARA MELHORAR CADA DIA QUE PASSA \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS, TROCA DE PLANTÕES\r\nINFORMATICA BASICO- CONSEGUE PRATICAR USO DE COMPUTADOR \r\nRECOMENDO CONTRATAÇÃO PARA PORTEIRO APOIO OU FERISTA "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

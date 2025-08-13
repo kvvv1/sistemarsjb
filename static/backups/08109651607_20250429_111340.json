@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "curriculo": [
+        "JESSICA LUANA BONUTI.pdf"
+    ],
+    "nome_completo": [
+        "JESSICA LUANA BONUTI"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30580240"
+    ],
+    "endereco": [
+        "Rua Natividade"
+    ],
+    "numero": [
+        "114"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Estrela do Oriente"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99062-0892"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1988-01-02"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "Pressão Alta- Losartana "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "08109651607"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AUTOPARK - ESTACIONAMENTO "
+    ],
+    "funcao1": [
+        "MOTORISTA "
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "ESTA QUERENDO SAIR DEVIDO A QUESTÃO SALARIAL "
+    ],
+    "salario1": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa1": [
+        "MANOBRAS DE CARROS E RECEBIMENTO DOS CLIENTES\r\nHORARIO DE TRABALHO 09:00 AS 21:00- 12X36 "
+    ],
+    "empresa2": [
+        "UNI TRANS UNIÃO TRANSPORTE E LOGISTICA 2015 A 2016 "
+    ],
+    "funcao2": [
+        "ENCARREGADA DE EXPEDIÇÃO "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "DEMITIDA, EMPRESA MUDOU DE LOCAL E DEMITIRAM "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES, PORQUE TRABALHA NA MEDPLEX  E A JB PRESTA SERVIÇOS LA \r\nEMPREGADA ATUALMENTE-  MANOBRISTA \r\nCONHECIMENTO EM INFORMATICA - INTERMEDIARIO \r\nCNHAB - SEM VEICULOS PROPRIO. \r\nDISPONIBILIDADE PARA SER FERISTA OU APOIO \r\nDISPOSTA A PEDIR DESLIGAMENTO DA EMRPESA ATUAL \r\nJA TRABALHOU AUTONOMA COM SEU CARRO PROPRIO DE UBER "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

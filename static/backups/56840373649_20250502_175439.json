@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARIA DO CARMO DE SOUSA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30620200"
+    ],
+    "endereco": [
+        "Rua dos Lavradores"
+    ],
+    "numero": [
+        "52"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Milionários (Barreiro)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98433-3310"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        ""
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1965-08-26"
+    ],
+    "idade": [
+        "59"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "56840373649"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FAXINAS QUANDO APARECIA "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- EDIF SAO TOMAS DE AQUINO 01/07/2019 -09/10/2024"
+    ],
+    "funcao1": [
+        "FAXINEIRA "
+    ],
+    "tempo_permanencia1_anos": [
+        "6"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, NÃO INFORMOU O MOTIVO, ELA SENTIU QUE O TEMPO DELA ENCERROU. "
+    ],
+    "salario1": [
+        "R$ 1.103,69"
+    ],
+    "atividades_empresa1": [
+        "GOSTAVA DE TRABALHAR NO LOCAL \r\nTRABALHAVA COM 1 PESSOA \r\nFICAVA TOMANDO CONTA DE  LIMPEZA 1 BLOCO - \r\n"
+    ],
+    "empresa2": [
+        "RESIDENCIAL RAPHAEL TURBETINI 03/05/2017- 07/01/2019 "
+    ],
+    "funcao2": [
+        "FAXINEIRA "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDA, REDUÇÃO DE CUSTOS DEVIDO A MAIORIA DAS PESSOAS NÃO ESTAREM PAGANDO CONDOMINIO CONTRATOU UMA DIARISTA PARA IR 2 VEZES NA SEMANA "
+    ],
+    "salario2": [
+        "R$ 1.012,32"
+    ],
+    "atividades_empresa2": [
+        "CONDOMINIO GRANDE \r\nLIMPEZA DOS BLOCOS "
+    ],
+    "empresa3": [
+        "PONTE NOVA 01/04/2010 -10/06/2013 "
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 2,44"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DO RAPAZ QUE TRABALHA NA EMPRESA \r\nDESEMPREGADA- 6 MESES \r\nESTAVA RECEBENDO SEGURO, TERMINOU AGORA. \r\n2 FILHOS TODOS MAIORES \r\nSEM LIMITAÇÕES \r\nDISPONIBILIDADE PARA TRABALHAR SABADOS E DOMINGOS ALTERNADOS \r\nFEZ CIRURGIA EM DEZEMBRO/ NÃO QUIS FALAR ONDE DEVIDO SER UMA PARTE DELICADA DO CORPO \r\nNÃO CONSEGUE BATER MAQUINARIOS \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS.\r\nFALTA 2 ANOS PARA APOSENTAR \r\nAPROVADA PARA LUGGO BURITIS "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Mauro Raidan"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

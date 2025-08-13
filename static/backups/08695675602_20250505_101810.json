@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "FREDERICO FERNANDES AMORIM"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30622450"
+    ],
+    "endereco": [
+        "Rua Francisca Tita Barbosa"
+    ],
+    "numero": [
+        "103"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Bonsucesso (Barreiro)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98625-6757"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1987-08-11"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08695675602"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "TBI SEGURANCA- TRABALHA NO BANCO ITAÚ"
+    ],
+    "funcao1": [
+        "VIGILANTE-01/08/2022- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR CASO CONSIGA VAGA EM SETOR FIXO, COMO PORTEIRO 12X36."
+    ],
+    "salario1": [
+        "R$ 12.700,35"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA DE 11H AS 16H;\r\nFAZ A VIGILÂNCIA DO BANCO SOMENTE."
+    ],
+    "empresa2": [
+        "HJR RECURSOS HUMANOS"
+    ],
+    "funcao2": [
+        "AUX INDUSTRIAL- 07/12/2020-17/03/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A VAGA ERA TEMPORÁRIA SEGUNDO ELE."
+    ],
+    "salario2": [
+        "R$ 7,19"
+    ],
+    "atividades_empresa2": [
+        "RECEBIA POR HORA TRABALHAVA;\r\nTIRAVA REBABAS DE MOTOR DE CARRO."
+    ],
+    "empresa3": [
+        "BELGO BEKAERT- EMPRESA DE PRODUCAO DE METAIS."
+    ],
+    "funcao3": [
+        "OP DE PRODUCAO II- 02/2014-05/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "6"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PANDEMIA DA COVID."
+    ],
+    "salario3": [
+        "R$ 11,53"
+    ],
+    "atividades_empresa3": [
+        "FAZIA MATÉRIA PRIMA PARA OUTRAS EMPRESAS, COMO PRODUCAO DE PARAFUSOS ETC."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n2 FILHOS (10,13);\r\nMORA COM A ESPOSA E OS FILHOS;\r\nQUER UMA VAGA PARA TRABALHAR EM SETOR FIXO;\r\nDE 2021 A 2024 TRABALHOU AUTONOMO, ABRIU UM BAR PRÓPRIO;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

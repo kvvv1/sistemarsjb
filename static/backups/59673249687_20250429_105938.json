@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "WANDERLEY CARDOSO DE FARIA "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "33110220"
+    ],
+    "endereco": [
+        "Avenida Joaquim Lourenço de Oliveira"
+    ],
+    "numero": [
+        "305"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "Conjunto Cristina (São Benedito)"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 99997-4286"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1965-05-23"
+    ],
+    "idade": [
+        "59"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "59673249687"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SOLIDES TECNOLOGIA"
+    ],
+    "funcao1": [
+        "ASG- 12/2022-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A EMPRESA TERCEIRIZOU OS SERVICOS DE LIMPEZA."
+    ],
+    "salario1": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa1": [
+        "LAVAVA BANHEIROS;\r\nLIMPAVA ESCADARIA;\r\nRECOLHIA LIXOS;\r\nLIMPAVA VIDROS;\r\nLIMPEZA DA AREA DE LAZER;\r\nBATIA MAQUINA LAVA E SECA."
+    ],
+    "empresa2": [
+        "ULTRA SOM"
+    ],
+    "funcao2": [
+        "ASG- 06/2022-12/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS ESTAVA COM SINTOMAS DE COVID, E PREFERIU SAIR."
+    ],
+    "salario2": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE ELEVADOR;\r\nRECOLHIA LIXO;\r\nLIMPEZA DA AREA EXTERNA."
+    ],
+    "empresa3": [
+        "CENTRO DE INTEGRAÇÃO EDUCACIONAL- UNOPAR"
+    ],
+    "funcao3": [
+        "FEIRANTE-2017-2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS A EMPRESA ATRASAVA MUITO O PAGAMENTO."
+    ],
+    "salario3": [
+        "R$ 937,00"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DE SALA DE AULAS;\r\nLIMPEZA MANUAL: VARRIA E PASSAVA PANO."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n2 FILHOS (22,24);\r\nMORA COM A COMPANHEIRA;\r\nFUMA 6 CIGARROS POR DIA- NAO FUMA EM HORARIO DE TRABALHO SEGUNDO ELE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATO TEM DISPONIBILIDADE TOTAL DE HORARIO, ATÉ MESMO PARA O DOMINGO;\r\nNAO TEM PROBLEMA COM LIMPEZA PESADA;\r\nDISPONIVEL PARA HORAS EXTRAS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

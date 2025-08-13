@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1812"
+    ],
+    "nome_completo": [
+        "WALQUIRIA LOPES DE SENA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "n/s"
+    ],
+    "endereco": [
+        "RUA H"
+    ],
+    "numero": [
+        "513"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "PRIMEIRO DE OUTUBRO"
+    ],
+    "cidade": [
+        "IBIRITÉ"
+    ],
+    "telefone": [
+        "(31) 97573-4743"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1993-12-05"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "TÉCNICO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11841558605"
+    ],
+    "cursos_realizados": [
+        "CURSANDO TÉCNICO EM ADM."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "CLINICA CENTRAL SAÚDE"
+    ],
+    "funcao1": [
+        "RECEPCIONISTA- 11/2024-12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        "45"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS A CLÍNICA ALEGOU QUE ELA NAO FAZIA PARTE DO PERFIL QUE A EMPRESA BUSCAVA"
+    ],
+    "salario1": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa1": [
+        "ATENDIMENTO NA RECEPÇÃO;\r\n\r\nFICHA DE CONSULTA."
+    ],
+    "empresa2": [
+        "CMD- EMPRESA QUE CONTRATAVA SERVIÇOS DE AMBULÂNCIA"
+    ],
+    "funcao2": [
+        "ASSISTENTE FINANCEIRO- 04/2024-07/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA APÓS O PERÍODO DE EXPERIENCIA, NAO SOUBE O MOTIVO"
+    ],
+    "salario2": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "CENTRO DE FORMAÇÃO DA CRIANÇA"
+    ],
+    "funcao3": [
+        "MONITORA INFANTIL"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A EMPRESA FEZ CORTE DE FUNCIONÁRIOS"
+    ],
+    "salario3": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "VIU VAGAS NO SITE DA JB; NUNCA HAVIA SIDO ENTREVISTADA NA JB;\r\n\r\nNÃO É EX FUNCIONÁRIA;\r\n\r\nA CANDIDATA DIZ TER BOA RELAÇÃO COM AS PESSOAS, ADAPTAVEL AS MUDANÇAS, RESPONSÁVEL. A CANDIDATA DIZ QUE PRECISA MELHORAR A ANSIEDADE E A COMUNICAÇÃO;\r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

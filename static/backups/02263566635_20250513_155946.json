@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "TALICIA RAFAELA SANTOS DE FREITAS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31525000"
+    ],
+    "endereco": [
+        "Rua Ministro Oliveira Salazar"
+    ],
+    "numero": [
+        "600"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Santa Mônica"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98637-0737"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2001-06-28"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02263566635"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CENTRO EDUCACIONAL IZA RIZZOTI"
+    ],
+    "funcao1": [
+        "ASG- 11/2021-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, POIS CORTOU O BRAÇO E FICOU AFASTADA 07 MESES, APÓS VOLTAR DO AFASTAMENTO FOI DESLIGADA, ENTAO ACREDITA QUE FOI POR ESSE MOTIVO."
+    ],
+    "salario1": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa1": [
+        "RECEBIA VALE ALIMENTACAO DE 300$ FIXO POR MES + VT;\r\nBATIA MÁQUINA JATEADORA;\r\nLIMPEZA DO BERCÁRIO E SALAS;\r\nLAVAVA TAPAMES;\r\nVERREÇÃO DO PÁTIO.\r\n"
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA;\r\nNAO TEM FILHOS, MORA COM A AVÓ ATUALMENTE;\r\nNAO HÁ QUESTOES DE SAUDE NEM RESTRICAO COM LIMPEZA PESADA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATA TEVE APENAS UMA EXPERIENCIA NA CTPS, ONDE FICOU QUASE 3 ANOS, CONFERI NA CTPS DIGITAL;\r\nALEGA QUE ESTÁ DISPOSTA A FAZER TODO TIPO DE LIMPEZA E APRENDER A BATER OUTROS TIPOS DE MÁQUINA, POIS ATÉ HOJE APENAS UTILIZOU JATEADORA;\r\nINDICADA VAGA GNC PAMPULHA\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

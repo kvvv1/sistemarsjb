@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17586"
+    ],
+    "nome_completo": [
+        "ELIZABETE ANTONIO"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31210720"
+    ],
+    "endereco": [
+        "RUA PEREIRA PASSOS"
+    ],
+    "numero": [
+        "88"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SÃO CRISTÓVÃO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99969-2072"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1969-04-04"
+    ],
+    "idade": [
+        "56"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "5"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "76784533615"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EPA SUPERMERCADO"
+    ],
+    "funcao1": [
+        "ASG-08/2024-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS PRECISOU DAR ATESTADO POIS TEVE PNEUMONIA, QUANDO VOLTOU DO ATESTADO FOI DEMITIDA."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "MARIA GORETTI SANTOS"
+    ],
+    "funcao2": [
+        "DOMESTICA- 06/2017-10/2017"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS O MARIDO DA DONA ESTAVA DOENTE E ELA NAO QUERIA OUTRAS PESSOAS EM CASA."
+    ],
+    "salario2": [
+        "R$ 1.000,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "GMS GESTAO"
+    ],
+    "funcao3": [
+        "LIMPADORA DE VIDROS- 08/2013-05/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS A MAE ESTAVA DOENTE E ELA PRECISARIA CUIDAR DA MÃE."
+    ],
+    "salario3": [
+        "R$ 737,88"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n5 FILHOS (MAIORES DE 24 ANOS);\r\nMORA COM OS FILHOS;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nDE 2017 A 2024 FICOU TRABALHANDO COMO DIARISTA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nEXPERIENCIAS VERIFICADAS NA CTPS FISICA."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATA FICOU MUITOS ANOS FORA DO MERCADO DE TRABALHO, AS EXPERIENCIAS ANTES DE 2017 NAO TIVERAM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

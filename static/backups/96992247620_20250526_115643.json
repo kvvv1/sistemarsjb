@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6991"
+    ],
+    "nome_completo": [
+        "DANIEL LUCIO RAMOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30550260"
+    ],
+    "endereco": [
+        "20"
+    ],
+    "numero": [
+        "Rua Carlos Quadros"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "SALGADO FILHO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99868-9746"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1973-01-03"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        ""
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "96992247620"
+    ],
+    "cursos_realizados": [
+        "CURSO DE DATILOGRAFIA\r\nINFO:  BAYDOR "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COND VILARO"
+    ],
+    "funcao1": [
+        "PORTIERO"
+    ],
+    "tempo_permanencia1_anos": [
+        "6"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU ACORDO PARA TERMINAR A CASA ONDE MORA E COM ISSO PRECISA DO ACERTO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO DE PESSOAS E VEICULOS\r\nREGISTRO DE PESSOSA E VISITANTE\r\nUTILIZAÇÃO DO BAYDOR\r\nCADASTRA FESTA E MUDANÇAS\r\n"
+    ],
+    "empresa2": [
+        "PORTO SEGURO."
+    ],
+    "funcao2": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia2_anos": [
+        "7"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "EMPRESA PERDEU O SETOR."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "COND VILA TOSCANA"
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU ACORDO POR QUE PRECISAVA DO ACERTO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PREFERE NOTURNO, ALEGA QUE CONSEGUE FICAR A NOITE TODA ACORDADO, ALEGA QUE TEM 15 ANOS Q TRABALHA NOTURNO. \r\nMORA COM UMA COMPANHEIRA E FILHA ( 16 ANOS)\r\nPREFERE VAGA EM NOVA LIMA. \r\nPONTO POSITIVO: COMUNICATIVO\r\nPONTO NEGATIVO: ESTUDOS\r\nHOBBY: CAMINHADA E ESPORTE ( FUTEBOL - TODO FINAL DE SEMANA)\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

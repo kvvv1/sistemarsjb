@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19148"
+    ],
+    "nome_completo": [
+        "POLIANA VITORIA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34000589"
+    ],
+    "endereco": [
+        "Rua Gilberto Blanco"
+    ],
+    "numero": [
+        "34"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Mingú"
+    ],
+    "cidade": [
+        "Nova Lima"
+    ],
+    "telefone": [
+        "(31) 99188-1613"
+    ],
+    "email": [
+        "polianavitoria605@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Nova Lima"
+    ],
+    "data_nasc": [
+        "2005-12-22"
+    ],
+    "idade": [
+        "19"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "18579992664"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Vila gourmet"
+    ],
+    "funcao1": [
+        "Graçonete"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Pediu demissão por que estava sobrecarregada, poucos funcionários."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "Atendimento da lanchonete no balcão e limpeza da loja."
+    ],
+    "empresa2": [
+        "SUPERMERCADOS BH"
+    ],
+    "funcao2": [
+        "operadora de caixa"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Pediu demissão por que mandaram para longe de casa- Do centro de nova lima para outra loja longe de casa em nova lima."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "Operadora de caixa 11:50 as 20:00 - Folga aos domingos."
+    ],
+    "empresa3": [
+        "Verdemar "
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Sa"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        ""
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

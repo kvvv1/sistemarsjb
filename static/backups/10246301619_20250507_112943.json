@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARILEIDE APARECIDA DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34545660"
+    ],
+    "endereco": [
+        "21"
+    ],
+    "numero": [
+        "Rua São Marcos"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "ROÇA GRANDE"
+    ],
+    "cidade": [
+        "SABARÁ"
+    ],
+    "telefone": [
+        "(31) 99125-5201"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "PEÇANHA"
+    ],
+    "data_nasc": [
+        "1987-07-30"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10246301619"
+    ],
+    "cursos_realizados": [
+        "CURSO DE PORTARIA;\r\nCURSO DE CFTV;"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MGS- TRABALHA PARA A PREFEITURA"
+    ],
+    "funcao1": [
+        "AGENTE DE ACAO SOCIAL- 2023- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR PARA TER UM EMPREGO NOTURNO E PODER CONTINUAR AUTONOMA PELO MERCADO LIVRE."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "AGENTE DE FISCALIZACAO DE VENDEDORES AMBULANTES."
+    ],
+    "empresa2": [
+        "GRUPO CONSERVO- TRABALHAVA PARA A UFMG"
+    ],
+    "funcao2": [
+        "PORTEIRA- 2022-2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A EMPRESA FALIU, ENTAO A PROPRIA UFMG FEZ A RESCISAO DELA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "FICAVA NO ALMOXARIFADO E NA BIBLIOTECA;\r\nANOTAVA ENTRADA E SAIDAS, PARA FAZER O CONTROLE DE ACESSO- UTILIZAVA O CADERNO E TAMBEM O COMPUTADOR.\r\n"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n3 FILHOS (18,16,9);\r\nMORA SOMENTE ELA E OS FILHOS;\r\nATUALMENTE TEM INTENCAO DE TRABALHAR 12X36 NOTURNO SOMENTE, POIS TRABALHA AUTONOMA COMO ENTREGADORA DO MERCADO LIVRE;\r\nDESLOCAMENTO SERIA DE VEICULO PRÓPRIO;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nCANDIDATA É BEM COMUNICATIVA, TEM BOA APRESENTAÇÃO PESSOAL;\r\nSEM NENHUMA QUESTAO DE SAUDE OU CIRURGIA AGENDADA.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

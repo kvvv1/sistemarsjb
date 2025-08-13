@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "7028"
+    ],
+    "nome_completo": [
+        "MOISES ALAN FIRMO LANES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30285190"
+    ],
+    "endereco": [
+        "571"
+    ],
+    "numero": [
+        "Rua Itamar"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "VERA CRUZ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98379-1133"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1988-11-03"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "LORZATANA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09395204605"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE\r\nCURSO DE MARKETING ( TRANCADO)\r\nINFO: TEM CONHECIMENTO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "DESDE 2018 É AUTÔNOMO  - FAZ SERVIÇO DE SEGURANÇA "
+    ],
+    "empresa1": [
+        "INSTITUTO ELO"
+    ],
+    "funcao1": [
+        "VIGIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ENTROU PARA COBRIR FERIAS"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "JB CONSERVADORA"
+    ],
+    "funcao2": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU POR QUE NÃO TINHA SETOR NOTURNO, PEDIU DEMISSÃO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ALPR"
+    ],
+    "funcao3": [
+        "VENDEDOR"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "10"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU POR QUE O FILHO NASCEU"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "EX-FUNCIONARIO - 2018 - ATLANTA - PEDIU DEMISSÃO. \r\nSÓ TEM DISPONIBILIDADE NOTURNA POR QUE DURANTE O DIA CUIDA DO FILHO. \r\nMORA COM A ESPOSA E TEM UM FILHO DE 7 ANOS"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "EX FUNCIONARIO, SEM PERFIL, MUITO TEMPO FORA DO MERCADO, SEM ESTABILIDADE. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

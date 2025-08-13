@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17514"
+    ],
+    "nome_completo": [
+        "EDERSON JORGE DE AZEVEDO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30510370"
+    ],
+    "endereco": [
+        "RUA CÂNDIDA FERRAZ GARCIA"
+    ],
+    "numero": [
+        "239"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "NOVA GAMELEIRA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98244-7479"
+    ],
+    "email": [
+        "edersona9@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1975-03-13"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "93675534634"
+    ],
+    "cursos_realizados": [
+        "INFO: AVANÇADO - CONHECE PACOTE OFFICE - DIGITAÇÃO \r\nHIDRÁULICA: TROCAR CANO, EMENDA, BUCHA, PEQUENOS REPAROS\r\nELÉTRICA: TROCAR TOMADA, FIAÇÃO, CHUVEIRO"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "STELANTIS"
+    ],
+    "funcao1": [
+        "OPERADOR DE OPERAÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO - REDUÇÃO DE CUSTOS"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "MONTAVA A PORTA DOS VEÍCULOS\r\nLINHA DE PRODUÇÃO"
+    ],
+    "empresa2": [
+        "JCM"
+    ],
+    "funcao2": [
+        "VIGIA"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PERDEU O SETOR"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "VIGIAVA PATIO \r\nENCAMINHAVA CARREGAR\r\nCONFERIA NOTA FISCAL"
+    ],
+    "empresa3": [
+        "PACTUAL"
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "RECEBEU UMA PROPOSTA MELHOR"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "RECEBIA CORRESPONDÊNCIA\r\nMONITORAVA CÂMERA\r\nPEQUENOS REPAROS"
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA, CASADO NO CIVIL, TEM FILHOS (32 ANOS)"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE - CONFERIDO EM CARTEIRA, MENCIONOU APENAS AS EXPERIÊNCIAS QUE FICOU MAIS TEMPO , COM TUDO NAS SUAS ULTIMAS 9 EMPRESAS NÃO FICOU MAIS DE 3 MESES"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

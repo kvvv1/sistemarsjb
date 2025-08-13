@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17362"
+    ],
+    "nome_completo": [
+        "JULIO CESAR OLIVEIRA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31080020"
+    ],
+    "endereco": [
+        "RUA CONCEIÇÃO DO PARÁ"
+    ],
+    "numero": [
+        "461"
+    ],
+    "complemento": [
+        "PRORPRIO"
+    ],
+    "bairro": [
+        "SANTA INÊS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98279-4082"
+    ],
+    "email": [
+        "deboraamaralpereria24111983@gmail.com"
+    ],
+    "estado_nasc": [
+        "RJ"
+    ],
+    "cidade_nasc": [
+        "RIO DE JANEIRO"
+    ],
+    "data_nasc": [
+        "1981-09-02"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01227121610"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AGILE - 2025"
+    ],
+    "funcao1": [
+        "COLETOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "45"
+    ],
+    "motivo_saida1": [
+        "NÃO FOI RENOVADO O CONTRATO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "PODA DO METRO\r\nALEGA QUE FOI TEMPORARIO"
+    ],
+    "empresa2": [
+        "LOJAS REDES"
+    ],
+    "funcao2": [
+        "SEGURANÇA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POIS ESTAVA SENDO AMEAÇADO DE FORMA CONSTANTE"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "INIBIR FURTO"
+    ],
+    "empresa3": [
+        "CREMOSAS LATICINIOS"
+    ],
+    "funcao3": [
+        "FISCAL"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DISPENSADO - REDUÇÃO DE QUADRO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM UMA COMPANHEIRA E TEM DOIS FILHOS ( 6 E 15 ANOS)\r\nPONTO POSITIVO: CAPRICHOSO\r\nPONTO NEGATIVO: NERVOSO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "AGURADANDO CTPS - ALEGA SER NERVOSO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

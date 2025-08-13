@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18712"
+    ],
+    "nome_completo": [
+        "FERNANDO ANTONIO RODRIGUES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30285100"
+    ],
+    "endereco": [
+        "Rua Arcos"
+    ],
+    "numero": [
+        "657"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Vera Cruz"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98745-1486"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1972-12-04"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "97079553687"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VIACAO GETULIO VARGAS-"
+    ],
+    "funcao1": [
+        "MANOBRISTA-12/2024-03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS MACHUCOU O PÉ E DEU ATESTADO, APÓS VOLTAR DO ATESTADO FOI DEMITIDO."
+    ],
+    "salario1": [
+        "R$ 2.300,00"
+    ],
+    "atividades_empresa1": [
+        "MANOBRISTA"
+    ],
+    "empresa2": [
+        "PEPSICO"
+    ],
+    "funcao2": [
+        "VENDEDOR- 04/2016-09/2016"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A REDUCAO DO QUADRO DE FUNCIONARIOS."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "CERVEJARIA PETROPOLIS"
+    ],
+    "funcao3": [
+        "VENDEDOR- 02/2014-11/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A CORTE DE FUNCIONARIO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; VEIO POR RECOMENDACAO DE UM AMIGO QUE TRABALHA NA JB;\r\n2 FILHOS (3,8);\r\nMORA SOMENTE ELE E A ESPOSA- CASADO COM REGISTRO CIVIL;\r\nNAO TEM QUESTOES DE SAUDE OU RESTRIÇÕES DE MOBILIDADE OU SERVIÇO PESADO;\r\nDESLOCAMENTO SERIA DE CARRO PRÓPRIO OU ONIBUS;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

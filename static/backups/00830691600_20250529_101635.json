@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17490"
+    ],
+    "nome_completo": [
+        "VALERIA APARECIDA DE JESUS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32072040"
+    ],
+    "endereco": [
+        "RUA PETROQUISA"
+    ],
+    "numero": [
+        "97"
+    ],
+    "complemento": [
+        "102"
+    ],
+    "bairro": [
+        "PETROLÂNDIA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 99541-5767"
+    ],
+    "email": [
+        "valeriadejesus1975@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "VIRGOLÂNDIA"
+    ],
+    "data_nasc": [
+        "1975-03-02"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00830691600"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "JAT TRANSPORTES"
+    ],
+    "funcao1": [
+        "ASG- 11/03/2025- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS ESTA TRABALHANDO NOTURNO, E O FILHO ESTÁ DORMINDO SOZINHO."
+    ],
+    "salario1": [
+        "R$ 1.534,95"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "JAMEF"
+    ],
+    "funcao2": [
+        "ASG- 13/01/2025-03/03/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "45"
+    ],
+    "motivo_saida2": [
+        "DESEJA SAIR POIS ESTAVA TRABALHANDO NOTURNO, E O FILHO ESTÁ DORMINDO SOZINHO, ELA ENTROU COM A PROMESSA DE QUE SERIA DIURNO."
+    ],
+    "salario2": [
+        "R$ 1.534,95"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "JAT TRANSPORTES"
+    ],
+    "funcao3": [
+        "ASG- 21/11/2024-04/01/2025"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "45"
+    ],
+    "motivo_saida3": [
+        "DESEJA SAIR POIS ESTAVA TRABALHANDO NOTURNO, E O FILHO ESTÁ DORMINDO SOZINHO, ELA ENTROU COM A PROMESSA DE QUE SERIA DIURNO."
+    ],
+    "salario3": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA;\r\n2 FILHOS (14,24);\r\nMORA SOMENTE ELA E A FILHA MAIS NOVA;\r\nSEM CIRURGIA AGENDADAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA HORA EXTRA;\r\nCONFERI AS ULTIMAS 5 EXPERIENCIAS NA CTPS DIGITAL E A CANDIDATA NAO FICOU MAIS DE 3 MESES EM NENHUMA."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

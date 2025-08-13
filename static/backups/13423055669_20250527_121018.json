@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "313"
+    ],
+    "nome_completo": [
+        "MATEUS SEVERO DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31660160"
+    ],
+    "endereco": [
+        "RUA ANTÔNIO MARÇAL SAMPAIO"
+    ],
+    "numero": [
+        "48"
+    ],
+    "complemento": [
+        "CASA 12"
+    ],
+    "bairro": [
+        "MANTIQUEIRA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99357-8609"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1995-06-23"
+    ],
+    "idade": [
+        "29"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Não se aplica "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13423055669"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "SUSHI MAN (4 MESES)  / SERVIÇOS GERAIS - RESTAURANTE (2 SEMANAS) / LIMPEZA NO MINEIRÃO / LIMPEZA NO EXPOMINAS - LIMPEZA EM EVENTOS "
+    ],
+    "empresa1": [
+        "HOSPITAL ODILON BERES "
+    ],
+    "funcao1": [
+        "ROUPARIA "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Alega perda de setor "
+    ],
+    "salario1": [
+        "None"
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        "X-TUDO "
+    ],
+    "funcao2": [
+        "CHAPISTA "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Alega que mudou de endereço e empresa não quis alterar o Vale Transporte "
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "None"
+    ],
+    "funcao3": [
+        "None"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "FILHOS 1 (6) \r\n\r\nMORA SOZINHO - ALUGUEL \r\n\r\nATUALMENTE TRABALHA? NÃO \r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n\r\nJÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n\r\nAPROVADO COM RESTRIÇÃO \r\n\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "Reprovado Alex. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

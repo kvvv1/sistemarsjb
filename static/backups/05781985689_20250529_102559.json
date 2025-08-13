@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17494"
+    ],
+    "nome_completo": [
+        "SAMUEL LEANDRO OLIVEIRA DE SOUZA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30670050"
+    ],
+    "endereco": [
+        "RUA COLETORA"
+    ],
+    "numero": [
+        "235"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "VILA PINHO VALE DO JATOBÁ (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99266-6381"
+    ],
+    "email": [
+        "leandrosamuel@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1982-07-24"
+    ],
+    "idade": [
+        "42"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05781985689"
+    ],
+    "cursos_realizados": [
+        "INFO: BÁSICO - DIGITAÇÃO."
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONAPE"
+    ],
+    "funcao1": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "25"
+    ],
+    "motivo_saida1": [
+        "FEZ ACORDO POR QUE IRIA FAZER UMA MISSÃO NA AFRICA."
+    ],
+    "salario1": [
+        "R$ 1.975,60"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO\r\nENTRADA E SAIDA DE PESSOAS\r\nBOTONS\r\nRONDAS\r\nRADIO"
+    ],
+    "empresa2": [
+        "CONARTES"
+    ],
+    "funcao2": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FINAL DE OBRA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "FISCALIZAR VESTIMENTA PARA ENTRAR NA OBRA"
+    ],
+    "empresa3": [
+        "SICOOB"
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DELIGADO POR QUE FOI IMPLANTADO SEGURANÇA ARMADO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "PORTA GIRATÓRIA"
+    ],
+    "observacoes": [
+        "aprovado pra banco - indicado para vigia cenario. \r\nMORA COM A ESPOSA E FILHOS ( 06, 11  E 13 ANOS)\r\nPONTO POSITIVO: PONTUAL\r\nPONTO NEGATIVO:  NÃO ACEITA COISAS ERRADAS\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS ATE O SETOR."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

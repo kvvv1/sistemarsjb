@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7325"
+    ],
+    "nome_completo": [
+        " WANDERSON AUGUSTO DE OLIVEIRA GUIMARAES "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32185-420"
+    ],
+    "endereco": [
+        "405"
+    ],
+    "numero": [
+        "Rua Rita Camargos"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "BOM JESUS"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 99271-1158"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1998-02-04"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01988535646"
+    ],
+    "cursos_realizados": [
+        "CURSO DE PROCESSOS ADMINISTRATIVOS\r\nINFO: AVANÇADO - HARD E SOFT - PACOTE OFFICE"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GOL TO BE"
+    ],
+    "funcao1": [
+        "AUX DE SEPARAÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTAVA DIFICIL O ACESSO E A EMPRESA PAGAVA SÓ UMA PASSAGEM - FEZ UM ACORDO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "SEPARAVA ENCOMENDAS\r\nDESCARREGAVA E CARREGAVA CAMINHÃO "
+    ],
+    "empresa2": [
+        "VIPAL"
+    ],
+    "funcao2": [
+        "AJD DE VIDRACEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU DEVIDO A DISTANCIA"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "DAFE"
+    ],
+    "funcao3": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ENTROU PRA COBRIR FERIAS"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "GILBERTO MARIANO DE OLIVEIRA - FALOU COM ELE SOBRE A VAGA.\r\nMORA COM A ESPOSA\r\nPONTO POSITIVO: SOCIAVEL\r\nPONTO NEGATIVO: ORGANIZAÇÃO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE PROFISSIONAL. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

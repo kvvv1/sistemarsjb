@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7337"
+    ],
+    "nome_completo": [
+        " VICTOR HENRIQUECAMPOS GONCALVES "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34600420"
+    ],
+    "endereco": [
+        "326"
+    ],
+    "numero": [
+        "Rua Francisco Sá"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "NOSSA SENHORA DE FÁTIMA"
+    ],
+    "cidade": [
+        "SABARÁ"
+    ],
+    "telefone": [
+        "(31) 98884-3504"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1999-09-30"
+    ],
+    "idade": [
+        "25"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02229435647"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RKM 05 PIAUI EMPREENDIMENTOS IMOBILIARIOS"
+    ],
+    "funcao1": [
+        "AUXILIAR ALMOXARIFADO / 11/2023-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA FIM DE OBRA"
+    ],
+    "salario1": [
+        "R$ 1.554,87"
+    ],
+    "atividades_empresa1": [
+        "RECEBIMENTO DE MATERIAL, DISTRIBUIA FERRAMENTA. / ESCALA: SEGUNDA A SEXTA/ LOCAL: FUNCION"
+    ],
+    "empresa2": [
+        "CONSORCIO RIBEIRÃO PAMPULHA "
+    ],
+    "funcao2": [
+        "AUXILIAR DE ALMOXARIFADO /10/2022-06/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA "
+    ],
+    "salario2": [
+        "R$ 1.463,71"
+    ],
+    "atividades_empresa2": [
+        "RECEBIMENTO DO MATERIAIS, DISTRIBUIA, ABASTECIA. / ESCALA: SEGUNDA A SEXTA / BAIRRO: SÃO GABRIEL "
+    ],
+    "empresa3": [
+        "DISTRIBUIDORA DE FRUTAS OTHIL "
+    ],
+    "funcao3": [
+        "ENTREGADOR / 06/2020-07/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DESLIGAMENTO. "
+    ],
+    "salario3": [
+        "R$ 1.122,54"
+    ],
+    "atividades_empresa3": [
+        "PUXAVA CARRINHO E DESCARREGAVA CAMINHÃO. "
+    ],
+    "observacoes": [
+        "/OUTRO NÚMERO PARA CONTATO: \r\n/FILHOS: 0 \r\n/MORA COM MÃE \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO\r\n/TEM VEÍCULO PRÓPRIO? VT (MAS PODE UTILIZAR O CARRO) \r\n/ INFORMATICA BASICA: DIGITAÇÃO MAIS LENTA, NÃO TEM O HABITO DE UTILIZAR \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PARA PORTARIA "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

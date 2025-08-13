@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "cpf": [
+        "06028140651"
+    ],
+    "recrutador": [
+        "Wilson Monteiro"
+    ],
+    "registro_id": [
+        "17469"
+    ],
+    "name": [
+        "MABLY CIBELE HENRIQUES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30830050"
+    ],
+    "endereco": [
+        "RUA OLINTO MAGALHÃES"
+    ],
+    "numero": [
+        "1633"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "DOM BOSCO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99375-7764"
+    ],
+    "email": [
+        "mablybh@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1982-01-16"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        "TECNICO DE SEGURANÇA NO TRABALHO\r\nCURSO DE VIGILANTE\r\nINFO: AVANÇADO - WORD E EXCEL, INTERNET."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CLUB DO CRUZEIRO"
+    ],
+    "funcao1": [
+        "ATENDENTE DE PORTARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI IMPLANTADO PORTARIA VIRTUAL"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ATENDIA SÓCIOS\r\nLIBERAVA PORTARIA\r\nCONFERIA INGRESSO DO CLUB"
+    ],
+    "empresa2": [
+        "TBI SEGURANÇA"
+    ],
+    "funcao2": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FOI DESLIGADA POR QUE PEGOU COVID"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "MONITORAVA  CAMERA"
+    ],
+    "empresa3": [
+        "GOCIL"
+    ],
+    "funcao3": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "TEMPORÁRIO - COPA AMERICA"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "VIGIAVA O HOTEL ONDE OS JOGADORES ESTAVAM HOSPEDADOS."
+    ],
+    "observacoes": [
+        "TEM INTERESSE EM VAGA DE APOIO. \r\nPONTO POSITIVO: RESPONSÁVEL.\r\nPONTO NEGATIVO: TIMIDEZ"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "8192"
+    ],
+    "nome_completo": [
+        "JUNIO ERNANI MICHETTI "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        " 33054-060"
+    ],
+    "endereco": [
+        "1020"
+    ],
+    "numero": [
+        "Avenida Barão de Macaúbas"
+    ],
+    "complemento": [
+        "BL 15 AP 201"
+    ],
+    "bairro": [
+        "FECHO"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 99240-1039"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1982-10-20"
+    ],
+    "idade": [
+        "42"
+    ],
+    "escolaridade": [
+        "TÉCNICO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PARA PRESSÃO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05850485686"
+    ],
+    "cursos_realizados": [
+        "CURSO TÉCNICO DE ENFERMAGEM"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AGUÇA GOSTO ALIMENTOS"
+    ],
+    "funcao1": [
+        "VENDEDOR-04/2024-10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS NAO ESTAVA VIÁVEL PARA A EMPRESA VENDEDOR DE VAREJO, E ELE ESTAVA NO VAREJO."
+    ],
+    "salario1": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa1": [
+        "VENDAS DE CARNES NO VAREJO;\r\nNEGOCIAÇÃO DO TRANSPORTE."
+    ],
+    "empresa2": [
+        "HOSPITAL SOFIA FELDEMAN"
+    ],
+    "funcao2": [
+        "PORTEIRO- 2015-2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "8"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PROBLEMAS INTERNOS DA EMPRESA, ENTAO A EMPRESA FEZ UM CORTE DE FUNCIONÁRIOS"
+    ],
+    "salario2": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO AOS PACIENTES;\r\nLIBERAÇÃO DOS PACIENTES;\r\nRECEPÇÃO E CADASTRO DE VISITAS E ACOMPANHANTES."
+    ],
+    "empresa3": [
+        "DADALTO"
+    ],
+    "funcao3": [
+        "VENDEDOR- 2013-2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA FECHOU"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "FAZIA VENDAS E NEGOCIAÇÃO DE PRODUTOS DE CAMA, MESA E BANHO."
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA; NUNCA FEZ ENTREVISTA ANTERIORMENTE NA JB;\r\nSE ENQUADRA EM PCD- POSSUI LAUDO;\r\nMORA COM A COMPANHEIRA, NÃO É CASADO NO PAPEL; SEM FILHOS;\r\nPOSSUI DISPONIBILIDADE PARA HORAS EXTRAS E DOBRAS SE NECESSÁRIO;\r\nPOSSUI DISPONIBILIDADE PARA INÍCIO IMEDIATO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMÁTICA- PREENCHEU TUDO CORRETAMENTE."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARIA DAS GRACAS SOUSA BARREIROS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30285-350"
+    ],
+    "endereco": [
+        "Rua Padre Feijó"
+    ],
+    "numero": [
+        "1136"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "Vera Cruz"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99115-9981"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1970-04-19"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "5"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05867683605"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DENISE MARIA SILVA- CASA DE FAMILIA"
+    ],
+    "funcao1": [
+        "EMPREGADA DOMÉSTICA- 10/2018-01/2021"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, DEVIDO A PANDEMIA."
+    ],
+    "salario1": [
+        "R$ 1.050,00"
+    ],
+    "atividades_empresa1": [
+        "LAVAR, PASSAR E COZINHAR;"
+    ],
+    "empresa2": [
+        "ALQUIMIRIA OLIVEIRA"
+    ],
+    "funcao2": [
+        "EMPREGADA DOMESTIVA-07/2017-09/2017"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A DONA DA CASA NAO PAGAVA AS PASSAGENS DE ONIBUS QUE ELA PRECISAVA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n5 FILHOS (TODOS MAIORES DE 30 ANOS);\r\nFUMA 2 CIGARROS POR DIA;\r\nDISPONIVEL PARA HORA EXTRA;\r\nPREFERE VAGAS MAIS PRÓXIMO DE CASA;\r\nATUALMENTE TRABALHA FAZENDO FAXINAS- COBRA 200$ POR DIÁRIA- MAS É ESPORÁDICAMENTE- AS VEZES 2X NA SEMANA OU DE 15 EM 15 DIAS- RENDA MEDIA MENSAL ATUALMENTE É DE 800$;\r\nNUNCA BATEU MAQUINA;\r\nTEM DISPONIBILIDADE PARA APRENDER A BATER MÁQUINA;\r\nESTÁ HÁ 4 ANOS SEM TRABALHAR DE CARTEIRA ASSINADA- DESEJA VOLTAR PARA TRABALHAR DE CARTEIRA ASSINADA POIS QUER TER ESTABILIDADE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nQUER TRABALHAR 44H, NAO QUER VAGA 12X36;\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

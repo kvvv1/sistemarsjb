@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19508"
+    ],
+    "nome_completo": [
+        "AILTON ALVES DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30285540"
+    ],
+    "endereco": [
+        "Rua Serra Azul"
+    ],
+    "numero": [
+        "145"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Alto Vera Cruz"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98493-9351"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1971-09-14"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "87954800644"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FAZ SERVIÇOS DE PINTURA, BOMBEIRO HIDRAULICO, "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO-  TEXMEDY IND TEXTIL 02/03/2023-31/07/2024"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, EMPRESA ESTAVA FALINDO E TENDO REDUÇÃO DE QUADRO "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "ESTAMPARIA DE LENÇOIS, CAMISETAS. \r\nTRABALHAVA DE 08:00 AS 18:00- SEG A SEX \r\n"
+    ],
+    "empresa2": [
+        "RANDSTAD BRASIL TEC HUMANOS LTDA 18/08/2020"
+    ],
+    "funcao2": [
+        "AUX DE CARGA E DESCARGA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, TROCA DE TODA A EQUIPE "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "ENTREGA ROUPA NA LOJA ZARA- FAZIA A CARGA E DESCARGA "
+    ],
+    "empresa3": [
+        "SELT ENGENHARIA LTDA 11/11/2019- 17/03/2020"
+    ],
+    "funcao3": [
+        "AUXILIAR DE MONTAGEM "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 998,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DA AMIGA \r\nDESEMPREGADO- 8 MESES\r\nSEMPRE TRABALHOU COMO VIGIA NOTURNO - \r\n1 FILHA 28 ANOS \r\nSEM CONHECIMENTO EM INFORMATICO "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PARA POR"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

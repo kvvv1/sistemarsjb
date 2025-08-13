@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "ADRIANA DOS REIS DUARTE MOREIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33943120"
+    ],
+    "endereco": [
+        "Rua Aristides Costa"
+    ],
+    "numero": [
+        "45"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Eliane (Justinópolis)"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 99759-6690"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1979-11-07"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06973816681"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ROSALIA MARIA LIMA"
+    ],
+    "funcao1": [
+        "EMPREGADA DOMESTICA- 02/2024-02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS A TIA VEIO MORAR COM A FAMÍLIA, E ELA IRIA CUIDAR DA CASA, ENTAO NAO PRECISARIA MAIS DOS SERVICOS DA ADRIANA."
+    ],
+    "salario1": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa1": [
+        "CUIDAVA DA CRIANÇA, FILHA DA DONA;\r\nTAMBEM LIMPAVA A CASA."
+    ],
+    "empresa2": [
+        "VERDEMAR"
+    ],
+    "funcao2": [
+        "ASG- 04/2022-01/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA ATÉ AS 22H ENTAO CHEGAVA EM CASA AS 23H, E SURGIU A OPORTUNIDADE NA ROSALIA QUE SERIA DE 07H AS 16H."
+    ],
+    "salario2": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa2": [
+        "LAVAVA BANHEIROS;\r\nLIMPAVA O REFEITÓRIOS;\r\nRECOLHIA O LIXO;\r\nLIMPEZA DO PISO;\r\nJA BATEU MAQUINA- LAVADORA."
+    ],
+    "empresa3": [
+        "ANA LUCIA DOS SANTOS"
+    ],
+    "funcao3": [
+        "EMPREGADA DOMÉSTICA- 02/2019-03/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A VAGA ERA TEMPORÁRIA, SEGUNDO ELA."
+    ],
+    "salario3": [
+        "R$ 998,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n4 FILHOS (29,26,23,16);\r\nMORA COM O ESPOSO, FILHO MAIS NOVO E SOBRINHO;\r\nSEM QUESTOES DE SAUDE; SEM CIRURGIA AGENDADA;\r\nDISPONIVEL PARA HORAS EXTRAS E DOBRAS;\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

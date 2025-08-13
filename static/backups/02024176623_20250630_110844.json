@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1145"
+    ],
+    "nome_completo": [
+        "JUNIO GABRIEL ALVES DOS SANTOS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30295190"
+    ],
+    "endereco": [
+        "AV SANTA TEREZA"
+    ],
+    "numero": [
+        "388"
+    ],
+    "complemento": [
+        "APARTAMENTO ALUGADO"
+    ],
+    "bairro": [
+        "TAQUARIL"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98115-7508"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1998-10-07"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02024176623"
+    ],
+    "cursos_realizados": [
+        "TEM CURSO DE VIGILANTE MAS NAO ESTA ATIVO;"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHA DE UBER MOTO ATUAL;\r\n\r\n"
+    ],
+    "empresa1": [
+        "MGS- TRABALHAVA NA SEDE DA MGS"
+    ],
+    "funcao1": [
+        "VIGIA- 03/2023- 10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS VIU QUE NAO TERIA OPORTUNIDADE DE CRESCIMENTO NA EMPRESA."
+    ],
+    "salario1": [
+        "R$ 2.083,00"
+    ],
+    "atividades_empresa1": [
+        "OPERADOR DE MONITORAMENTO;\r\n\r\nCADASTRO DE PESSOAS;\r\n\r\nLIBERAVA E BLOQUEAVA CRACHÁS;\r\n\r\nCADASTRO DE ENTRADA DE VEÍCULOS;\r\n\r\nCADASTRO TODO PELO COMPUTADOR."
+    ],
+    "empresa2": [
+        "TOTAL PRIME- SENAI"
+    ],
+    "funcao2": [
+        "PORTEIRO DE EDFÍCIOS"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS A EMPRESA ESTAVA ATRASANDO MUITO O SALÁRIO"
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "RONDA;\r\n\r\nCADASTRO MANUAL DE ENTRADA E SAIDA DE PESSOAS;\r\n\r\nCADASTRO DE VEÍCULOS."
+    ],
+    "empresa3": [
+        "CASA ADMINISTRADORA"
+    ],
+    "funcao3": [
+        "PORTEIRO- 11/2022 A 03/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO PARA IR PARA MGS E NA MGS ELE TERIA ESTABILIDADE."
+    ],
+    "salario3": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa3": [
+        "ERA UM CONDOMÍNIO"
+    ],
+    "observacoes": [
+        "CONHECE A JB POIS A MÃE JA TRABALHOU NA JB; SEGUNDA ENTREVISTA NA JB- 11/2024 E 30/06/2025\r\n\r\n2 FILHOS (2 ANOS; 3 ANOS);\r\n\r\nMORA COM A ESPOSA E OS FILHOS;\r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nSEGURPRO- PORTEIRO INTERMITENTE- 12/06/2025- ATUAL- NAO TEM INTERESSE EM SAIR, E SIM EM CONCILIAR POIS LA É INTERMITENTE;\r\nTOP SERVICE- 01/02/2025-05/2025- 3 MESES- NAO PASSOU NO PERIODO DE EXPERIENCIA, SEGUNDO ELE;\r\nTOTAL PRIME- 10 MESES EM 2024- PEDIU DESLIGAMENTO\r\n\r\n\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "EXPLICAÇÃO DE SAIDA DAS EMPRESAS MUITO CONFUSAS; PEDIU DESLIGAMENTO DE TODOS OS ULTIMOS 5 EMPREGOS POR NÃO ESTAR SATISFEITO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

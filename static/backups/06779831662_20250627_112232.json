@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19360"
+    ],
+    "nome_completo": [
+        "ONICIA SABINO"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "30660340"
+    ],
+    "endereco": [
+        "Rua Professora Aspásia Ayer"
+    ],
+    "numero": [
+        "670"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Olaria (Barreiro)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99422-3073"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1977-01-07"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "AO REMEDIO CLOFENACO."
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06779831662"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "IMPACTO-CONDOMINIOS"
+    ],
+    "funcao1": [
+        "ASG- 02/2025-21/06/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS O SALARIO NAO CAIA NO DIA COMBINADO."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "IFLA- LIMPEZA EM ESCRITORIOS"
+    ],
+    "funcao2": [
+        "ASG- 07/2024-01/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS FEZ UMA CIRURGIA PARA TIRAR A UNHA DO DEDO E FICOU DE ATESTADO 14 DIAS E A EMPRESA NAO FEZ O PAGAMENTO DO SALARIO DELA."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE MESAS, CADEIRAS;\r\nPASSAVA PANO, FAZIA VARRECAO."
+    ],
+    "empresa3": [
+        "VERZANI & SANDRINI- TRABALHOU NO HOSPITAL CELIO DE CASTRO"
+    ],
+    "funcao3": [
+        "ASG-08/2021-06/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A PERCA DE LICITACAO."
+    ],
+    "salario3": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA PESADA;\r\nLIMPEZA DE LEITOS;\r\n"
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\n4 FILHOS (29,24,22,16);\r\nMORA COM OS DOIS FILHOS MAIS NOVOS E SUA NORA;\r\nNAO QUER TRABALHAR EM HOSPITAL "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

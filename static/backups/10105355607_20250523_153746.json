@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17401"
+    ],
+    "nome_completo": [
+        "RENATO TEIXEIRA DA CRUZ"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32113491"
+    ],
+    "endereco": [
+        "RUA CLEMENTE ANIBAL BRANCO"
+    ],
+    "numero": [
+        "125"
+    ],
+    "complemento": [
+        "AP 202 BLOCO 4"
+    ],
+    "bairro": [
+        "DISTRITO INDUSTRIAL DOUTOR HÉLIO PENTAGNA GUIMARÃES"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 9704-1297"
+    ],
+    "email": [
+        "renato.corretor.minas@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "PEDRA AZUL"
+    ],
+    "data_nasc": [
+        "1988-11-21"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10105355607"
+    ],
+    "cursos_realizados": [
+        "INFORMATICA BASICA \r\nVIGILANTE- SEM RECICLAGEM"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MGS - ESCOLA E  FACULDADE"
+    ],
+    "funcao1": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO PARA IR NA EMPRESA DE FRETAMENTO PORQUE O SALARIO ERA MELHOR."
+    ],
+    "salario1": [
+        "R$ 1.829,84"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "SUPER NOSSO COMERCIAL DAHANA LTDA"
+    ],
+    "funcao2": [
+        "FISCAL"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PORQUE A MGS CONVOCOU NA EPOCA E PREFERIU IR PARA MGS POR CONTA DA ESCALA DE TRABALHO."
+    ],
+    "salario2": [
+        "R$ 1.200,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "TBI SEGURANÇA LTDA 14/06/2014-30/11/2015"
+    ],
+    "funcao3": [
+        "AGENTE DE PROTEÇÃO DE AEROPORTO"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "DEMITIDO, PERDA DE CONTRATO"
+    ],
+    "salario3": [
+        "R$ 890,40"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DO LINKEDIN \r\nDESEMPREGADO- NOVEMBRO 2024\r\nCONTRATO DE FRETAMENTO - 5 MESES ( ENTREGA DE ALIMENTO HOSPITALAR) \r\nEMPRESA ESTAVA ATRASANDO O PAGAMENTO DO SALARIO. 7.300,00 - PAGAVA FUNCIONÁRIO, COMBUSTIVEL. \r\nNOIVO, MORA COM A NOIVA \r\nJÁ TRABALHOU NO DIAMOND COM ACESORISTA, CONTROLADOR DE ACESSO. \r\nVAI MUDAR PARA CONTAGEM - PREVISÃO DE MÊS QUE VEM \r\nPRATICA O USO DE COMPUTADOR \r\nDISPONIBILIDADE PARA HORAS EXTRAS DE ACORDO COM AS REGIÕES, INICIO IMEDIATO. \r\nBOA COMUNICAÇÃO E ESTABILIDADE NOS EMPREGOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

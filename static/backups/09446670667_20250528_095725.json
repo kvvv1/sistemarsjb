@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17354"
+    ],
+    "nome_completo": [
+        "PEDRO FERREIRA BARROS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30120020"
+    ],
+    "endereco": [
+        "AVENIDA PARANÁ"
+    ],
+    "numero": [
+        "466"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "CENTRO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(33) 98894-5498"
+    ],
+    "email": [
+        "peuz4in@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1989-07-25"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "AZAPINA E PAROXETINA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09446670667"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR COMPLETO EM ENGENHARIA DE TELECOMUNICAÇÕES"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "DA AULA DE FORMA AUTONOMA DE MATEMATICA, QUIMICA E FISICA."
+    ],
+    "empresa1": [
+        "SUPERNOSSO"
+    ],
+    "funcao1": [
+        "ATENDENTE DE PADARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR DEVIDO A CARGA HORARIA"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "PREFEITURA MUNICIPAL DE RUBIM"
+    ],
+    "funcao2": [
+        "SUPERVISOR DE CURSO"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "TROCA DE GESTÃO POLITICA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "AEC"
+    ],
+    "funcao3": [
+        "TELEMARKETING"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU DEVIDO A HORARIO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DA VAGA ATRAVÉS DO JÚNIOR \r\nMORA COM A ESPOSA E FILHA (1 ANO E 1 MES)\r\nQUER VAGA QUE OU PEGUE APENAS UM ONIBUS OU VÁ A PÉ \r\nPONTO POSITIVO: VOLUNTARIOSO\r\nPONTO NEGATIVO: DESATENÇÃO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "REPROVADO POR QUADRO PSICOLÓGICO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

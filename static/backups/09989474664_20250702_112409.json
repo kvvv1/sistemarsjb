@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19500"
+    ],
+    "nome_completo": [
+        "MATEUS DOS SANTOS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "34585080"
+    ],
+    "endereco": [
+        "Rua Vespasiano"
+    ],
+    "numero": [
+        "246"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Itacolomi"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 99379-4508"
+    ],
+    "email": [
+        "correia.mateus.2020@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Sabará"
+    ],
+    "data_nasc": [
+        "1993-08-28"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09989474664"
+    ],
+    "cursos_realizados": [
+        "Info: básico - não tem conhecimento - tem bastante tempo que não utiliza o computador \r\nhidraulica: trocar cano, passar cola\r\neletrica: trocar caixa, conectar fio. \r\nbrigadista"
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AUTO ESCOAL PODIUM"
+    ],
+    "funcao1": [
+        "INSTRUTOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR POR QUE QUER MAIS TEMPO PRA ESTUDAR. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "ensina o aluno a andar de moto."
+    ],
+    "empresa2": [
+        "cfc magenta"
+    ],
+    "funcao2": [
+        "instrutor de transito"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "a auto escola fechou"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "stola do brasil"
+    ],
+    "funcao3": [
+        "op de produção"
+    ],
+    "tempo_permanencia3_anos": [
+        "9"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "empresa perdeu o setor"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "mora com a esposa. "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

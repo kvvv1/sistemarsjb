@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "12453"
+    ],
+    "nome_completo": [
+        " LILIAN ALVES DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32113545"
+    ],
+    "endereco": [
+        "25"
+    ],
+    "numero": [
+        "Rua Vinte e Dois"
+    ],
+    "complemento": [
+        "APT 202 BLOCO A - PROPRIO"
+    ],
+    "bairro": [
+        "ARVOREDO 2ª SEÇÃO"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 97139-3090"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1978-07-22"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04039182600"
+    ],
+    "cursos_realizados": [
+        "CURSO DE GUARDIÃ \r\nINFO: BÁSICO - WORD E EXCEL\r\n "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "NÚCLEO MAIS SAUDE - 1 MES, PEDIU DEMISSÃO POR QUE ESTAVA PAGANDO PASSAGEM PARA TRABALHAR. "
+    ],
+    "empresa1": [
+        "HOSPITAL EVANGELICO"
+    ],
+    "funcao1": [
+        "ATENDIMENTO"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "SAIU POR QUE RECEBEU UMA PROPOSTA MELHOR"
+    ],
+    "salario1": [
+        "R$ 1.512,00"
+    ],
+    "atividades_empresa1": [
+        "AGENDAMENTO DE CONSULTA\r\nMARCAÇÃO DE EXAME\r\nATENDIMENTO DE TELEFONE"
+    ],
+    "empresa2": [
+        "CLINICA DE OLHOS "
+    ],
+    "funcao2": [
+        "SECRETARIA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "O MEDICO APOSENTOU E FECHOU CLINICA "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "RECEPÇÃO DE CLIENTE\r\nATENDIMENTO DE CONVENIO\r\nSECRETARIA DO MEDICO\r\nPAGAMENTO DE FUNCIONÁRIO\r\nCOMPRA DE MATERIAL "
+    ],
+    "empresa3": [
+        "OLON ESPAÇO DINAMICO"
+    ],
+    "funcao3": [
+        "RECEPCINOSTA"
+    ],
+    "tempo_permanencia3_anos": [
+        "6"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A PANDEMIA. "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "ATENDIA CLIENTE \r\n"
+    ],
+    "observacoes": [
+        "MORA COM A FILHA DE 19 ANOS.\r\nPONTO POSITIVO: PRESTATIVA\r\nPONTO NEGATIVO: ANSIEDADE\r\nHOBBY: GOSTA DE ASSISTIR FILME\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

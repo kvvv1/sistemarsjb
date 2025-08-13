@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NORTE,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "João da Silva"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30130-010"
+    ],
+    "endereco": [
+        "Rua Exemplo, 123"
+    ],
+    "numero": [
+        "456"
+    ],
+    "complemento": [
+        "Apto 202"
+    ],
+    "bairro": [
+        "Centro"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 91234-5678"
+    ],
+    "email": [
+        "joao@email.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1990-01-01"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Nenhuma"
+    ],
+    "qual_medicamento": [
+        "Antialérgico"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "SOCIAL"
+    ],
+    "cpf": [
+        "591.371.780-59"
+    ],
+    "cursos_realizados": [
+        "Informática Básica, Atendimento ao Cliente"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "Trabalhei como vendedor autônomo."
+    ],
+    "empresa1": [
+        "Empresa A"
+    ],
+    "funcao1": [
+        "Auxiliar Administrativo"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "15"
+    ],
+    "motivo_saida1": [
+        "Melhor oportunidade"
+    ],
+    "salario1": [
+        "1500"
+    ],
+    "atividades_empresa1": [
+        "Organização de documentos e atendimento."
+    ],
+    "empresa2": [
+        "Empresa B"
+    ],
+    "funcao2": [
+        "Atendente"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Contrato temporário"
+    ],
+    "salario2": [
+        "1200"
+    ],
+    "atividades_empresa2": [
+        "Atendimento ao público."
+    ],
+    "empresa3": [
+        "Empresa C"
+    ],
+    "funcao3": [
+        "Serviços Gerais"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "20"
+    ],
+    "motivo_saida3": [
+        "Redução de quadro"
+    ],
+    "salario3": [
+        "1100"
+    ],
+    "atividades_empresa3": [
+        "Limpeza e manutenção do local."
+    ],
+    "observacoes": [
+        "Disponível para início imediato."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Warlley Martins"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

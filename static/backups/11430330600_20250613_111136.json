@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19089"
+    ],
+    "nome_completo": [
+        " ARLETE RAMOS DA CRUZ"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32809394"
+    ],
+    "endereco": [
+        "Rua Santa Bárbara"
+    ],
+    "numero": [
+        "189"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "Santa Cecília"
+    ],
+    "cidade": [
+        "Esmeraldas"
+    ],
+    "telefone": [
+        "(31) 98924-0206"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Mendes Pimentel"
+    ],
+    "data_nasc": [
+        "1993-07-12"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11430330600"
+    ],
+    "cursos_realizados": [
+        "CURSO DE PORTEIRA;\r\nCURSO DE INFORMÁTICA."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COND VILA GREEN"
+    ],
+    "funcao1": [
+        "PORTEIRA- 12/2024-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS A VAGA ERA FERISTA."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "VAGA ERA FERISTA PARA NOITE;\r\n"
+    ],
+    "empresa2": [
+        "WDL MULTISERVICOS- CONDOMINIO PIEMONT"
+    ],
+    "funcao2": [
+        "PORTEIRA- 04/2024-09/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS HOUVE TROCA DE SINDICOS E ELA FOI DESLIGADA."
+    ],
+    "salario2": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ABBA ASSESSORIA EMPRESARIAL-CONDOMINIO PIEMONT"
+    ],
+    "funcao3": [
+        "PORTEIRA- 11/2019-20/06/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A ABBA PERDEU CONTRATO E ENTAO ELA FOI TRABALHAR PELA WDL."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; VIU VAGAS EM GRUPO DE WHATSAPP;\r\n1 FILHA (10 ANOS);\r\nMORA COM A FILHA SOMENTE;\r\nINFORMATICA INTERMEDIARIA: FACILIDADE COM PLANILHAS E DIGITACAO RAPIDA;\r\nDESLOCAMENTO SERIA DE CARRO OU ONIBUS;\r\nOUTRA EXPERIENCIA: GRAVADORA LOBENWEIN -2 ANOS DE 2016 A 2018- ALIMENTADOR DE LINHA DE PRODUCAO- PEDIU DESLIGAMENTO POIS IA SE MUDAR DE BH;\r\nHORARIO DO BELVEDERE ESMERALDAS ATENDE A ELA;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

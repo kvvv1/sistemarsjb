@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "PRISCILA APARECIDA MARTINS DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34710620"
+    ],
+    "endereco": [
+        "Avenida Amália"
+    ],
+    "numero": [
+        "332"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Vila Nova Vista"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 98981-0753"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1991-12-10"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "AEROLIN- ASMA "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12814374680"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EMPREGO ATUAL- MOTEL SAVEGE "
+    ],
+    "funcao1": [
+        "CAMAREIRA "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTA QUERENDO TROCAR PORQUE NÃO TEM BENEFICIOS "
+    ],
+    "salario1": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa1": [
+        "NÃO RECEBE BENEFICIOS \r\nTRABALHA 12X36 - 07:00 AS 19:00 \r\nLIMPEZA DE BANHEIROS \r\nLIMPEZA DE CAMAS\r\nESPELHO, VIDROS, JANELAS. \r\nLAVAÇÃO DE ROUPAS SUJAS \r\nREALIZA LIMPEZAS PESADAS - ALTA DEMANDA DE LIMPEZA POR CONTA DAS SAIDAS \r\nFERIAS ESTA VENCIDA \r\n"
+    ],
+    "empresa2": [
+        "BAR E RESTAURANTE LTDA 2023 a 2024 "
+    ],
+    "funcao2": [
+        "BALCONISTA "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PARA IR NO MOTEL "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "SEMPRE TRABALHOU NESSE BAR, PRESTOU SERVIÇO LA 10 ANOS \r\nTRABALHAVA DE DOMINGO A DOMINGO "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DE INDICAÇÃO EMERSON CAETANO- ZELADOR DO ATLANTA II \r\nEMPREGADA ATUALMENTE- QUERENDO MUDAR DE EMPREGO \r\n4 FILHOS( 16,14,6,1 ANO E 6 MESES) TEM REDE DE APOIO E COM QUEM DEIXAR OS FILHOS \r\nMORA DE ALUGUEL COM OS FILHOS \r\nFUMA MAS ALEGA QUE ESTA PARANDO DE FUMAR ( 3 POR DIA), ESTA USANDO ADESIVO. FICAR NO AMBIENTE DE TRABALHO SEM FUMAR E TRANQUILO \r\nTEM ASMA MAS ALEGA QUE USAR PRODUTOS FORTES E TRANQUILO, QUE NO EMPREGO ATUAL USA VARIOS PRODUTOS E NUNCA TEVE PROBLEMA \r\nDISPOSTA A PEDIR O DESLIGAMENTO DO EMPREGO ATUAL. \r\nMOSTRA DISPOSIÇÃO PARA TRABALHAR \r\nVAGA OFERTADA FOUR SEASONS \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

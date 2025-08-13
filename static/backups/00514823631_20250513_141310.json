@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "ANDREA APARECIDA DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "RUA DEZESSETE"
+    ],
+    "numero": [
+        "245"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "CAPITAO EDUARDO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97151-0848"
+    ],
+    "email": [
+        "andreaaparecida2523@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1971-01-05"
+    ],
+    "idade": [
+        "54"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "FLUXECTINA - CLONEZAPAN ."
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00514823631"
+    ],
+    "cursos_realizados": [
+        "CUIDADORA DE IDOSO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SIRVASE"
+    ],
+    "funcao1": [
+        "AUX DE COZINHA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA - FOI DESLIGADA POR QUE FALTOU PARA ACOMPANHA A FILHA EM TRABALHO DE PARTO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPAVA\r\nLAVAVA VASILHA\r\nLAVAVA PAREDE\r\nCHÃO\r\nBANHEIRO\r\nPREPRAVA ALIMENTO"
+    ],
+    "empresa2": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FEZ ACORDO NA JUSTIÇA - ALEGA QUE ESTAVA SENDO HUMILHADA E TRABALHANDO MUITO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA\r\nLAVAVA BANHEIRO\r\nFAZIA SERVIÇO DE COPA\r\nENCERADEIRA"
+    ],
+    "empresa3": [
+        "MARIA LUCIA"
+    ],
+    "funcao3": [
+        "DOMESTICA"
+    ],
+    "tempo_permanencia3_anos": [
+        "7"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A CONTRATANTE FALECEU"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "LAVAVA, PASSAVA, COZINHAVA, CUIDAVA DA CASA."
+    ],
+    "observacoes": [
+        "MORA SOZINHA\r\nTEM 4 FILHOS ( 34, 33, 23 E 18 ANOS)\r\nPONTO POSITIVO: NÃO GOSTA DE FOFOCA\r\nPONTO NEGATIVO:  NÃO PUXA SACO DE NINGUEM\r\nTEM UM PERFIL MAIS SIMPLES, MAS TEM UMA BOA POSTURA, BOA COMUNICAÇÃO, DEMONSTRA VONTADE DE TRABALHAR ."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "medicamentos p"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

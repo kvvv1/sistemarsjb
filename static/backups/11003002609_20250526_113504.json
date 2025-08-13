@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6955"
+    ],
+    "nome_completo": [
+        "POLIANA GERMANA DE OLIVEIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30286100"
+    ],
+    "endereco": [
+        "220"
+    ],
+    "numero": [
+        "Rua Monte Real"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "GRANJA DE FREITAS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98246-9581"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1991-09-13"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11003002609"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GR SERVIÇOS E ALIMENTAÇÃO "
+    ],
+    "funcao1": [
+        "AJUDANTE DE COZINHA / 01/2025-ATUALMENTE "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE FOI SOMENTE PERIODO DE CUMPRIMENTO DE FERIAS. "
+    ],
+    "salario1": [
+        "R$ 1.607,04"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "LM GESTÃO DE SERVIÇOS LTDA "
+    ],
+    "funcao2": [
+        "FAXINEIRO / 07/2023-07/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS PASSOU NO CONCURSO DA MGS "
+    ],
+    "salario2": [
+        "R$ 7,01"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE CONDOMINIO, AREA EXTERNA, INTERNA, GARAGEM, JARDIM "
+    ],
+    "empresa3": [
+        "SO EVENT SPORTS BH "
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS / 01/2023-06/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE NÃO ESTAVAM FORNECENDO PASSAGEM E QUE ESTAVA TENDO QUE TIRAR DO SEU BOLSO. "
+    ],
+    "salario3": [
+        "R$ 1.526,70"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "/OUTRO NÚMERO PARA CONTATO: \r\n/FILHOS 4 (19, 18, 15, 14) \r\n/MORA COM NAMORADO E FILHO DE 14 - ALUGUEL \r\n/ATUALMENTE TRABALHA? SIM, APENAS NO HORÁRIO DA MANHÃ\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/ TEM OS DENTES DA FRENTE FALTANDO \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE EM CTPS. TEM OS DENTES DA FRENTE FALTANDO. PERFIL MUITO SIMPLES. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

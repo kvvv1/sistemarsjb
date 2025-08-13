@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "19252"
+    ],
+    "nome_completo": [
+        "MADSON DEYVID BATISTA LOPES "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30120064"
+    ],
+    "endereco": [
+        "Rua dos Carijós"
+    ],
+    "numero": [
+        "679"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "Centro"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98229-0665"
+    ],
+    "email": [
+        "deyvidlopess@outlok.com"
+    ],
+    "estado_nasc": [
+        "PA"
+    ],
+    "cidade_nasc": [
+        "Santa Isabel do Pará"
+    ],
+    "data_nasc": [
+        "1999-02-09"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05361402273"
+    ],
+    "cursos_realizados": [
+        "esta cursando segurança do trabalho - EAD. - tem provas no polo. \r\nInfo: basico. - excel e word"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "Freelance - garçom ou op de caixa. \r\nNão esta pegando seguro "
+    ],
+    "empresa1": [
+        "Burguera irmaõ snta rita"
+    ],
+    "funcao1": [
+        "garçom"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Pediu demissão"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "atendia cliente, servia os pedidos e convertia vendas.\r\n"
+    ],
+    "empresa2": [
+        "m l f c "
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "saiu para entrar na burgueria"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "limpava, fazia hambuegue, operava caixa."
+    ],
+    "empresa3": [
+        "fundação instit"
+    ],
+    "funcao3": [
+        "entrevistador"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "temporario"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "coletava dados para o ibge."
+    ],
+    "observacoes": [
+        "divide apartamento. \r\nquer apenas setor que tenha que pegar apenas um onibus.\r\ntem o cabelo descolorido, tem comunicação razoável. "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "6780"
+    ],
+    "nome_completo": [
+        "MARIA EMILANO JUSTO "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        " 32432-065"
+    ],
+    "endereco": [
+        "95"
+    ],
+    "numero": [
+        "Beco Mantiqueira"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "JARDIM DAS ROSAS - 2ª SEÇÃO (PARQUE DURVAL DE BARROS)"
+    ],
+    "cidade": [
+        "IBIRITÉ"
+    ],
+    "telefone": [
+        "(31) 98657-5489"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "BA"
+    ],
+    "cidade_nasc": [
+        "CARAVELAS"
+    ],
+    "data_nasc": [
+        "1963-11-15"
+    ],
+    "idade": [
+        "61"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "39337979500"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CLINICA FORMA"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS- 01/2015-10/2019"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DESLIGADA POIS PRECISAVA CUIDAR DA MÃE."
+    ],
+    "salario1": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPAVA SALAS E ESCRITÓRIOS;\r\nLIMPAVA O BLOCO CIRURGICO;\r\nBATIA MAQUINA ENCERADEIRA NO CHÃO."
+    ],
+    "empresa2": [
+        "7 1/2 FILMES"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS- 07/2016-08/2018"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A EMPRESA FALIU."
+    ],
+    "salario2": [
+        "R$ 1.050,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DE VAGAS ATRAVÉS DE UMA AMIGA QUE VIU NA INTERNET; NÃO É EX FUNCIONÁRIA;\r\nJA FEZ ENTREVISTA NA JB HÁ 01 ANO;\r\n1 FILHO (34 ANOS):\r\nMORA SOMENTE ELA E O FILHO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "IDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

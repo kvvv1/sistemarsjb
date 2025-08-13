@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "DERNI LUCIO DE OLIVEIRA MELO "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31525010"
+    ],
+    "endereco": [
+        "Rua Olavo Bilac"
+    ],
+    "numero": [
+        "734"
+    ],
+    "complemento": [
+        "CASA 5 "
+    ],
+    "bairro": [
+        "Santa Mônica"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99863-6783"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Oriente"
+    ],
+    "data_nasc": [
+        "1968-02-11"
+    ],
+    "idade": [
+        "57"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00128990627"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ROCHE- TRABALHOU EM CONDOMINIOS"
+    ],
+    "funcao1": [
+        "PORTEIRO- 23/05/2024-23/11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, POIS A VAGA ERA FERISTA SOMENTE."
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "PERIODICAL- CONDOMINIO EM NOVA LIMA"
+    ],
+    "funcao2": [
+        "PORTEIRO- 04/02/2024-24/04/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS VAGA ERA APENAS PARA COBRIR FERIAS."
+    ],
+    "salario2": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "BARBARA QUEIROZ STARLING- CASA DE FAMILIA"
+    ],
+    "funcao3": [
+        "MOTORISTA PARTICULAR-01/06/2023-10/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A FAMILIA MUDOU DE PAIS."
+    ],
+    "salario3": [
+        "R$ 2.731,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n2 FILHOS (25,32);\r\nMORA COM A COMPANHEIRA;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nOUTRA EXPERIENCIA: 11 MESES COMO PORTEIRO NO NUCLEO PEDAGOGICO; E OUTRAS 2 EXPERIENCIAS DE 2 MESES- CANDIDATO SEM ESTABILIDADE, EM APENAS 1 EXPERIENCIA FICOU MAIS DE 6 MESES;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "MARIA DA PIEDADE CONCEIÇÃO SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31240220"
+    ],
+    "endereco": [
+        "AV SARAMENHA "
+    ],
+    "numero": [
+        "4861"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "GUARANI"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98754-4439"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1965-03-02"
+    ],
+    "idade": [
+        "60"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "PARA PRESSAO E COLESTEROL."
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "57918147634"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARTEBRILHO- TRABALHOU EM EMPRESAS, ESCRITÓRIOS"
+    ],
+    "funcao1": [
+        "ASG- 08/2023-10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA COMO APOIO E ESTAVA HÁ MESES O SUPERVISOR DIZIA QUE CONSEGUIRIA UM SETOR FIXO PARA ELA MAS NAO CONSEGUIU."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "LAVAVA BANHEIROS;\r\nLIMPEZA DE ESCRITÓRIOS;\r\nCOBRIA NA COPA;\r\nBATIA MÁQUINA."
+    ],
+    "empresa2": [
+        "SUPERMERCADO UBERABA"
+    ],
+    "funcao2": [
+        "ASG-2018-2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO POIS PRECISARIA CUIDAR DA MÃE, QUE ESTAVA COM PROBLEMAS DE SAÚDE."
+    ],
+    "salario2": [
+        "R$ 1.150,00"
+    ],
+    "atividades_empresa2": [
+        "TRABALHAVA DE 13:20 AS 22:20H;\r\nLIMPAVA BANHEIROS, CORREDORES, FRENTE DE CAIXA E FRENTE DE AÇOUGUE."
+    ],
+    "empresa3": [
+        "SUPERNOSSO"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS ELA PRECISOU VIAJAR PARA RESOLVER QUESTÕES FAMILIARES"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "HIGIENIZACAO DA PADARIA;\r\nLIMPEZA DE PISO, PAREDES E MÁQUINAS DE PÃES."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTYA NA JB; NAO É EX FUNIONARIA;\r\n2 FILHOS (32,34);\r\nMORA SOZINHA ATUALMENTE;\r\nPRESSÃO E COLESTEROL CONTROLADOS;\r\nFUMA 2 CIGARROS POR DIA, SEGUNDO ELA NAO FUMA EM HORÁRIO DE TRABALHO DE FORMA ALGUMA;\r\nDE 2020 A 2023 FICOU SEM TRABALHAR POIS PRECISOU CUIDAR DA MÃE, QUE ESTAVA COM PROBLEMA DE SAÚDE;\r\nNAO TEM PROBLEMAS EM MEXER COM SANGUE;\r\nEXPERIENCIA COM BATER MÁQUINA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

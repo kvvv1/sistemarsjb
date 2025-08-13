@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "JANE KELLY MARTA DA SILVA CONCEICAO"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31975272"
+    ],
+    "endereco": [
+        "Rua Lincoln Amarante Ribeiro"
+    ],
+    "numero": [
+        "100"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "Jardim Vitória"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98306-8280"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1978-06-24"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03831105642"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ESTILO TELEMARKETING"
+    ],
+    "funcao1": [
+        "ASG- 11/2024- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS BUSCA VAGAS COM SALARIO E BENEFICIOS MELHORES E TAMBEM BUSCA VAGAS HORARIO COMERCIAL POIS TRABALHA DE 12H AS 21H"
+    ],
+    "salario1": [
+        "R$ 1.518,00"
+    ],
+    "atividades_empresa1": [
+        "VR DE 18$/DIA;\r\nLIMPEZA DE ESCRITÓRIO;\r\nVARRER, PASSAR PANO E TIRAR POEIRA."
+    ],
+    "empresa2": [
+        "CONSERVAR SERVICOS- TRABALHOU NA UAI PRAÇA 7"
+    ],
+    "funcao2": [
+        "ASG-08/2024-10/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS COLOCARAM EM TURNO NOTURNO MAS ELA NAO SE ADAPTOU."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "BATIA MAQUINA;\r\nVARRER, PASSAR PANO E LAVAR BANHEIROS."
+    ],
+    "empresa3": [
+        "ANDREA MARIA DE BARROS FATTINI"
+    ],
+    "funcao3": [
+        "EMPREGADA DOMESTICA- 10/2007-07/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "17"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A MOTIVOS FINANCEIROS DA FAMILIA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "LAVAR;\r\nPASSAR;\r\nCOZINHAR."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\nDIVORCIADA E MORA SOZINHA;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS SE NECESSÁRIO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA APRENDER AO QUE FOR NECESSÁRIO NO CONDOMINIO, SEGUNDO ELA ESTÁ TOTALMENTE DISPONIVEL;\r\nEM CONVERSA COM ANDRÉ- PARA APRESENTAR SUMMERTIME OU ENTAO DA PARA BROOKLYN"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

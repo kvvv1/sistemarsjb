@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "JESSICA DE SOUZA PIMENTA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31985130"
+    ],
+    "endereco": [
+        "Rua Vicência"
+    ],
+    "numero": [
+        "16"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "São Gabriel"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99480-6042"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1991-06-13"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMÉDIO PARA HIPERTENSÃO"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09455764636"
+    ],
+    "cursos_realizados": [
+        "TECNOLOGO EM RECURSOS HUMANOS- FINALIZA DIA 04/06."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GRUPO FACIL"
+    ],
+    "funcao1": [
+        "ANALISTA DE CONTAS MEDICAS-09/2024- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS ESTA NA ÁREA DA SAÚDE HÁ MUITO TEMPO ENTAO QUER BUSCAR UMA NOVA EXPERIÊNCIA."
+    ],
+    "salario1": [
+        "R$ 2.500,00"
+    ],
+    "atividades_empresa1": [
+        "FAZ RECURSOS DE EXAMES MÉDICOS, ENVIA PARA AS OPERADORAS PARA COBRAR PAGAMENTOS DE EXAMES;\r\nENVIO DE DOCUMENTOS."
+    ],
+    "empresa2": [
+        "HOSPITAL BELO HORIZONTE"
+    ],
+    "funcao2": [
+        "ASSISTENTE DE AUDITORIA-09/2022-09/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS SURGIU UMA VAGA QUE SERIA UMA OPORTUNIDADE MELHOR."
+    ],
+    "salario2": [
+        "R$ 1.914,00"
+    ],
+    "atividades_empresa2": [
+        "FAZ RECURSOS DE EXAMES MÉDICOS, ENVIA PARA AS OPERADORAS PARA COBRAR PAGAMENTOS DE EXAMES;\r\nENVIO DE DOCUMENTOS."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS SE NECESSÁRIO, DIPONIVEL PARA 12X36 A PARTIR DE JUNHO, POR ENQUANTO SUA DISPONIBILIDADE SERIA SOMENTE DE SEGUNDA A SÁBADO, DEVIDO A UM CURSO QUE ESTÁ FAZENDO ATUALMENTE;\r\nMORA COM OS PAIS SOMENTE;\r\nFAZ CONTROLE PARA HIPERTENSÃO, ESTÁ CONTROLADA SEGUNDO ELA; NAO HÁ CIRURGIA AGENDADA;\r\nINTERESSE PARA VAGAS DE RECEPCIONISTA SOMENTE;\r\nBUSCA VAGAS DE RECEPCAO POIS ALEGA QUE ESTÁ NA ÁREA DE FATURAMENTO DESDE 2011 E DESEJA IR PARA NOVA ÁREA, ACREDITA QUE SE DARIA BEM NESSA EXPERIENCIA NOVA;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

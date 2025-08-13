@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19143"
+    ],
+    "nome_completo": [
+        "MARCO AURELIO GERALDO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "RUA JOSE INACIO FILHO "
+    ],
+    "numero": [
+        "1001"
+    ],
+    "complemento": [
+        "APT 302"
+    ],
+    "bairro": [
+        "INGA "
+    ],
+    "cidade": [
+        "BETIM "
+    ],
+    "telefone": [
+        "(31) 98653-7457"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1962-09-23"
+    ],
+    "idade": [
+        "62"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "56228546600"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONDOMINIO DO EDIFICIO LIBERDADE- HOTEL ALLIA GRAN"
+    ],
+    "funcao1": [
+        "RECEPCIONISTA-01/2023-05/06/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA SER DEMITIDO COM SEUS DIREITOS, POIS JA ESTAVA DESGASTADO COM ACUMULO DE FUNCOES."
+    ],
+    "salario1": [
+        "R$ 2.311,59"
+    ],
+    "atividades_empresa1": [
+        "ENTREGA NOS APARTAMENTOS;\r\nCHECK IN E CHEK OUT;\r\nCONTROLE NA PORTARIA DE ENTRADA E SAIDA;\r\nFECHAMENTO DO SISTEMA E FAZIA AUDITORIA FINANCEIRA DO HOTEL."
+    ],
+    "empresa2": [
+        "HPC EMPREENDIMENTOS"
+    ],
+    "funcao2": [
+        "RECEPCIONISTA-10/2021-09/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU PARA SER DEMITIDO COM SEUS DIREITOS POIS TRABALHAVA NO INTERIOR E IA SE MUDAR PARA BH."
+    ],
+    "salario2": [
+        "R$ 1.540,58"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO NA RECEPCAO;\r\nMONTAVA CAFÉ DOS HOSPEDES."
+    ],
+    "empresa3": [
+        "C.P FERREIRA"
+    ],
+    "funcao3": [
+        "VIGIA- 09/2021-11/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA FALIU E FECHOU."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "VIGILANCIA DE PREDIOS RECEBEM CONSTRUIDOS, EM OBRA."
+    ],
+    "observacoes": [
+        "VEIO POR INDICACAO DE ANDERSON PORTEIRO QUE TRABALHA NO SETOR DA JB NA R GONCALVES DIAS, 89;\r\nCASADO COM REGISTRO CIVIL- 1 FILHO (13 ANOS); MORA COM A ESPOSA E O FILHOS\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nSEM QUESTOES DE SAUDE; SEM LIMITACAO COM TRABALHO PESADO OU FICAR EM PÉ;\r\nOUTRA EXPERIENCIA: 4 ANOS NO ED LIBERDADE- HOTEL GRAN COMO MENSAGEIRO SAIU DEVIDO A CORTE DE FUNCIONARIOS;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nAPESAR DA IDADE, DEMONSTRA TOTAL DISPOSICAO."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

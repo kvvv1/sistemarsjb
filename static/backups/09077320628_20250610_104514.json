@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "976"
+    ],
+    "nome_completo": [
+        "HUGO DE SOUZA LEVY JANUARIO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32185550"
+    ],
+    "endereco": [
+        "RUA MINAS GERAIS"
+    ],
+    "numero": [
+        "100"
+    ],
+    "complemento": [
+        "BLOCO 5 APT 201"
+    ],
+    "bairro": [
+        "CAIAPÓS"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 99361-4941"
+    ],
+    "email": [
+        "hugorpg94@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1994-11-24"
+    ],
+    "idade": [
+        "30"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "SOCIAL"
+    ],
+    "cpf": [
+        "09077320628"
+    ],
+    "cursos_realizados": [
+        "ESTÁ CURSANDO INGLES E CURSO DE IA (CURSOS ONLINE)\r\nInfo: básico - excel, word, \r\ncurso de inglês - 1 ano - online."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "ROCHe - CONDOMINIO NO JARDIM RIACHE"
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "perdeu o setor. "
+    ],
+    "salario1": [
+        "R$ 1.995,38"
+    ],
+    "atividades_empresa1": [
+        "RECEBIMENTO DE MORADORES, CLIENTES, PRESTAMENTO DE SERVIÇOS PARA CONTADORES, RECEBIMENTO DE ENTRAGAS, ABERTURA E FECHAMENTO DE PORTÕES \r\n\r\n7 ÁS 19"
+    ],
+    "empresa2": [
+        "SANTA CASA"
+    ],
+    "funcao2": [
+        "RECEPCIONISTA "
+    ],
+    "tempo_permanencia2_anos": [
+        "10"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FECHAMENTO DE SETOR, OPTARAM EM FAZER A DISPENSA"
+    ],
+    "salario2": [
+        "R$ 1.415,00"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO AO PÚBLICO, ORIENTAÇOES DE PACIENTES "
+    ],
+    "empresa3": [
+        "IMA "
+    ],
+    "funcao3": [
+        "ALMOXARIFE "
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A EMPRESA MUDOU DE LOCAL - ENCERROU O CONTRATO  COM ELE"
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "SEPARAÇÃO DE TECIDOS, GUARDAR EM GALPOES"
+    ],
+    "observacoes": [
+        "QUALIDADES \r\n\r\nCOMPROMETIMENTO\r\n\r\nINDIVIDUAL E EM GRUPO\r\n\r\nNÃO TEM PROBLEMAS TRABALHANDO EM EQUIPES\r\n\r\nVALOR SALÁRIO ATENDE\r\n\r\n\r\n\r\nDEFEITO: TIMIDEZ \r\n\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

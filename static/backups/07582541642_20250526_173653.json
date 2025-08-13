@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12562"
+    ],
+    "nome_completo": [
+        "LEIDIMAR ROBERTO DA SILVA DE SOUZA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31650-590"
+    ],
+    "endereco": [
+        "88"
+    ],
+    "numero": [
+        "Rua José Lourival da Silva"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SERRA VERDE (VENDA NOVA)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98447-4295"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1985-02-24"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07582541642"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "DESDE 2021 TRABALHA COMO FAXINEIRA E DIARISTA."
+    ],
+    "empresa1": [
+        "GERAIS SOLUCOES- TRABALHAVA EM SUPERMERCADO"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS-04/2020-10/2021"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, DEVIDO A REDUÇÃO DE FUNCIONÁRIOS."
+    ],
+    "salario1": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA COM CARRINHO MOP;\r\nLAVAVA BANHEIROS."
+    ],
+    "empresa2": [
+        "JNL LANCHES"
+    ],
+    "funcao2": [
+        "BALCONISTA- 06/2017-05/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA, MAS NAO LEMBRA O MOTIVO"
+    ],
+    "salario2": [
+        "R$ 1.200,00"
+    ],
+    "atividades_empresa2": [
+        "ATENDIA OS CLIENTES E FICAVA NO CAIXA;\r\nREPOSIÇÃO DE MERCADORIAS."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VIU VAGAS NO SITE DA EMPRESA; NÃO É EX FUNCIONARIA, NUNCA TRABALHOU NA JB;\r\n1 FILHO (1 ANO E 07 MESES);\r\nMORA COM O ESPOSO E O FILHO;\r\nTEM DISPONIBILIDADE APENAS 12X36, PODE 44H SE A VAGA FOR 07 AS 16H E PERTO DE CASA, POIS PRECISA BUSCAR O FILHO NA ESCOLA AS 17:30H;\r\nRENDA MÉDIA MENSAL ATUALMENTE GIRA EM TORNO DE $1000;\r\nATUALMENTE BUSCA UMA VAGA FIXA, DE CARTEIRA ASSINADA, PARA TER MAIS BENEFÍCIOS E UM SALÁRIO FIXO;\r\nTEM MUITO INTERESSE DE TRABALHAR E TER ESTABILIDADE SEGUNDO ELA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nAGUARDANDO CANDIDATA ENVIAR A CTPS DIGITAL;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

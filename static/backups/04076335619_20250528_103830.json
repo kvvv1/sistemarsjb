@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "5689"
+    ],
+    "nome_completo": [
+        "ADRIANA MARTINS MIRANDA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31580250"
+    ],
+    "endereco": [
+        "RUA NARCÍSIO TEIXEIRA ABREU"
+    ],
+    "numero": [
+        "180"
+    ],
+    "complemento": [
+        "CS"
+    ],
+    "bairro": [
+        "CÉU AZUL"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99940-5920"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1978-03-29"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04076335619"
+    ],
+    "cursos_realizados": [
+        "PORTARIA "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FREELANCE: MINAS SHOPPING (AUXILIAR DE COZINHA) / SUPERMERCADO DIA (CAIXA) "
+    ],
+    "empresa1": [
+        "LIFE BOX "
+    ],
+    "funcao1": [
+        "AUXILIAR DE COZINHA "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE É CONTRATO TEMPORÁRIO, ENCERRANDO EM 08/01/2025"
+    ],
+    "salario1": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa1": [
+        "Salário + benefícios e comissões/ COZINHA, PICAR LEGUMES, FAZER MOLHOS \r\n\r\nESCALA: 6X1 - 08H AS 16H "
+    ],
+    "empresa2": [
+        "CONSERVADORA - NÃO LEMBROU O NOME E A CTPS DIGITAL NÃO ESTAVA ABRINDO "
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS REMANEJARAM ELA PARA UM SETOR MUITO DISTANTE. "
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "SETOR: EMPRESA DE TELEMARKETING / LIMPEZA DO ESCRITÓRIO, COZINHA, BANHEIROS E AREA EXTERNA. "
+    ],
+    "empresa3": [
+        "KHAN ESPORTE E SAUDE - ACADEMIA "
+    ],
+    "funcao3": [
+        "FAXINEIRA / 08/2018-08/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FECHOU"
+    ],
+    "salario3": [
+        "R$ 998,00"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DOS EQUIPAMENTOS, AREA EXTERNA, BANHEIROS. \r\n\r\n44 HORAS SEMANAIS. \r\n\r\nCTPS DIGITAL - OK "
+    ],
+    "observacoes": [
+        "/FILHOS 1 MENOR DE IDADE (14) \r\n\r\n/ PERFIL PARA ASG COM ACUMULO DE COPEIRA \r\n\r\n/MORA COM FILHA - ALUGUEL \r\n\r\n/ATUALMENTE TRABALHA? SIM, CONTRATO ESTA ENCERRANDO \r\n\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n\r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n\r\n/ BOA APARENCIA E COMUNICAÇÃO \r\n\r\n/ INFORMATICA BASICA: DIGITAÇÃO MAIS LENTA, ESTÁ TENTANDO APRENDER O WORD, PLANILHAS"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

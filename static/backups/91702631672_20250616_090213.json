@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19104"
+    ],
+    "nome_completo": [
+        "RICARDO GERALDO FERREIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31155290"
+    ],
+    "endereco": [
+        "Rua José Cleto"
+    ],
+    "numero": [
+        "1859"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Santa Cruz"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99149-6633"
+    ],
+    "email": [
+        "rick.bh.mg@hotmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1976-05-03"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "91702631672"
+    ],
+    "cursos_realizados": [
+        "Info: Avançado - word, excel, power point.\r\nHidráulica: não tem conhecimento.\r\nElétrica: não tem conhecimento.\r\nsuperior completo em adm."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "Atualmente esta trabalhando como Uber. "
+    ],
+    "empresa1": [
+        "Drogaria Usefarm 2012 - 2017"
+    ],
+    "funcao1": [
+        "Encarregado de estoque"
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "estava formando em adm e saiu para tentar em sua area "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "Artman"
+    ],
+    "funcao2": [
+        "encarregado de expedição"
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "a empresa decretou falência. "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "fazia grade, cadastrava no sistema, etiquetava "
+    ],
+    "empresa3": [
+        "Supermercado sales"
+    ],
+    "funcao3": [
+        "motorista"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "pediu demissão para fazer entrega de moto"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "fazia entrega"
+    ],
+    "observacoes": [
+        "Mora sozinho, \r\nnão tem interesse em area de limpeza\r\ntem boa comunicação, mas apresenta leve sobrepeso, barba grande !\r\nnão tem perfil de zelador. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "muito tempo fora do mercado, se recusou a participar da limpeza como zelador e não tem conhecimento em hidráulica e elétrica "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

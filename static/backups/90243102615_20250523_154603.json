@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17313"
+    ],
+    "nome_completo": [
+        "REGINALDO DE MENDONCA ROSA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32141130"
+    ],
+    "endereco": [
+        "RUA TRINTA E TRÊS"
+    ],
+    "numero": [
+        "74"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "OITIS"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 99657-1936"
+    ],
+    "email": [
+        "levitaeternodedeus.40@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "JOÃO PINHEIRO"
+    ],
+    "data_nasc": [
+        "1975-09-18"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "90243102615"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SAMPAIO SEGURANCA- CONTRATO INTERMITENTE"
+    ],
+    "funcao1": [
+        "VIGILANTE- 14/06/2024- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "CONTRATO ABERTO E INTERMITENTE, TEM INTERESSE DE ENCERRAR CASO SEJA CHAMADO PARA A JB."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "RECEBE POR HORA TRABALHADA.\r\nVIGILANCIA EM CASA DE SHOWS, EVENTOS E JOGOS."
+    ],
+    "empresa2": [
+        "BROMO SEGURANCA- CONTRATO INTERMITENTE"
+    ],
+    "funcao2": [
+        "VIGILANTE- 11/2023- ATUAL"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "CONTRATO ABERTO E INTERMITENTE, TEM INTERESSE DE ENCERRAR CASO SEJA CHAMADO PARA A JB."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "RECEBE POR HORA TRABALHADA.\r\nVIGILANCIA EM CASA DE SHOWS, EVENTOS E JOGOS."
+    ],
+    "empresa3": [
+        "ANGRA SERVICOS- TRABALHOU EM UM GALPÃO"
+    ],
+    "funcao3": [
+        "VIGIA- 02/2024-30/04/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A VAGA ERA FERISTA, ELE JA ENTROU SABENDO QUE SERIA APENAS 3 MESES."
+    ],
+    "salario3": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n2 FILHOS (20,29);\r\nMORA COM A ESPOSA SOMENTE;\r\nSEM QUESTOES DE SAUDE OU CIRURGI AGENDADA;\r\nOUTRAS EXPERIENCIAS QUE NAO FORAM INTERMITENTES: SUPERMERCADOS BH- FISCAL DE LOJA 09 MESES; JULIANO AUGUSTO PORTEIRO- CONDOMINIO RESIDENCIAL- 1 ANO E 05 MESES;\r\nINFORMÁTICA BASICA: TEM EXPERIENCIA COM USO DO COMPUTADOR, JA UTILIZOU NO CONDOMINIO PARA FAZER5 CADASTROS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "cpf": [
+        "09504884610"
+    ],
+    "recrutador": [
+        ""
+    ],
+    "registro_id": [
+        "14223"
+    ],
+    "name": [
+        "WALACE ISAIAS MOREIRA DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30620500"
+    ],
+    "endereco": [
+        "50"
+    ],
+    "numero": [
+        "Rua Belém de Juda"
+    ],
+    "complemento": [
+        "CS A - PROPRIO"
+    ],
+    "bairro": [
+        "MILIONÁRIOS (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99162-0532"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1990-06-15"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        "HIDRÁULICA: COLAR CANO, REPARO, TROCAR REGISTRO, SIFÃO\r\nELÉTRICA: INSTALAÇÃO, LIGAR DISJUNTOR, MEDIR VOLTAGEM. \r\nINFO: TEM CONHECIMENTO "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "REAL ESTRUTURAS"
+    ],
+    "funcao1": [
+        "AUX ADM (MOTOQUEIRO)"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DISPENSADO POR REDUÇÃO DAS ATIVIDADES, DEVIDO A INFORMATIZAÇÃO DAS TAREFAS"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ENTREGA, IA EM BANCO, CARTÓRIO."
+    ],
+    "empresa2": [
+        "MV"
+    ],
+    "funcao2": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU POR QUE RECEBEU UMA OPORTUNIDADE QUE IRIA RECEBER MAIS"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ACESSO - FEITO ATRAVÉS DE COMPUTADOR "
+    ],
+    "empresa3": [
+        "SOUZA LIMA"
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "EMPRESA ATRASAVA SALARIO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "EX-FUNCIONÁRIO DE 2015 A 2016 - FOI DISPENSADO - GEOVANE\r\nQUER VOLTAR PRA JB POR QUE HOJE TRABALHA COMO UBER E NÃO ESTA CONSEGUINDO PAGAR AS CONTAS E POR QUE GOSTAVA DE TRABALHAR NA JB. \r\nMORA COM A MÃE E TEM DOIS FILHOS ( 17 E 11 ANOS) - MORAM COM A MÃE.\r\nPONTO POSITIVO: PERSISTENTE\r\nPONTO NEGATIVO: ANSIEDADE\r\nCNH: A E B"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

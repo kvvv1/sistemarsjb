@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17617"
+    ],
+    "nome_completo": [
+        "RUBIA DANIELE DE OLIVEIRA ANDRADE DOS SANTOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30620250"
+    ],
+    "endereco": [
+        "RUA AMÍLCAR CABRAL"
+    ],
+    "numero": [
+        "330"
+    ],
+    "complemento": [
+        "APT 103 BLOCO G - ALUGADO"
+    ],
+    "bairro": [
+        "MILIONÁRIOS (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 9935-2486"
+    ],
+    "email": [
+        "rubiadaniele92@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1986-02-17"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07750812644"
+    ],
+    "cursos_realizados": [
+        "FORMADA EM GESTÃO HOSPITALAR\r\nINFO: AVANÇADO - EXCEL, WORD, DIGITAÇÃO"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "FUNDAÇÃO LIBERTA DE SEGURIDADE SOCIAL"
+    ],
+    "funcao1": [
+        "ASSISTENTE DE GESTÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "12"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "A EMPRESA ESTA FAZENDO CORTE DE FUNCIONÁRIOS E ELA FOI DESLIGADA."
+    ],
+    "salario1": [
+        "R$ 3.891,17"
+    ],
+    "atividades_empresa1": [
+        "AUTORIZAÇÃO DE PROCEDIMENTOS.\r\nRELACIONAMENTO COM CLIENTE\r\nATENDIMENTO PELO WPP\r\nPOR EMAIL. \r\nCORPORATIVO\r\nSOLICITAVA AMBULÂNCIA\r\nAUTORIZAÇAO DE CIRURGIA"
+    ],
+    "empresa2": [
+        "HOSPITAL SOCOR"
+    ],
+    "funcao2": [
+        "RECEPCIONISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PARA ENTRAR NA FUNDAÇÃO"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "CRISTIAN LAINE - ASG.\r\nCASADA E TEM DOIS FILHOS ( 16 E 9 ANOS) - TEM REDE DE APOIO. \r\nPONTO POSITIVO: COMUNICATIVA\r\nPONTO NEGATIVO: ORATÓRIA"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "APESAR DE UMA ÓTIMA ESTABILIDADE E CONHECIMENTO EM INFORMATICA, NÃO RECOMENDO A CONTRATAÇÃO PELO PERFIL."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

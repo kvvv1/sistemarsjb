@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12556"
+    ],
+    "nome_completo": [
+        " DALMI RAMOS TEIXEIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32180738"
+    ],
+    "endereco": [
+        "249"
+    ],
+    "numero": [
+        "Rua Seis"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "NOVO RECANTO"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 98805-2191"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1983-05-29"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06486191686"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CAFÉ DOM PEDRO"
+    ],
+    "funcao1": [
+        "VENDEDOR EM COMERCIO ATACADISTA / 08/2011-05/2022"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE MONTOU UMA DISTRIBUIDORA DE BEBIDAS. FEZ ACORDO. "
+    ],
+    "salario1": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa1": [
+        "PRODUTO: CAFÉ / VENDEDOR, PRONTA ENTREGA. VISITAVA OS CLIENTES PARA REALIZAR AS VENDAS, FAZIA A ROTA DE VENDAS DE CARRO/ ESCALA: SEGUNDA A SEXTA / "
+    ],
+    "empresa2": [
+        "INSTITUTO METODISTA"
+    ],
+    "funcao2": [
+        "PORTEIRO / 11/2008-01/2011"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE TEVE OPORTUNIDADE MELHOR "
+    ],
+    "salario2": [
+        "R$ 1.123,40"
+    ],
+    "atividades_empresa2": [
+        "FACULDADE - ISABELA HENDRIX / LOCAL: PRAÇA DA LIBERDADE / ESCALA: SEGUNDA A SEXTA / CONTROLE DE ACESSO, ALMOXARIFADO/ "
+    ],
+    "empresa3": [
+        "SUCEFARMA DO BRASIL "
+    ],
+    "funcao3": [
+        "ALMOXARIFE / 10/2003-03/2007"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POR QUESTÃO SALARIAL "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "/OUTRO NÚMERO PARA CONTATO: \r\n/FILHOS 2 (17, 8)\r\n/MORA COM ESPOSA E 2 FILHOS \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO\r\n/TEM VEÍCULO PRÓPRIO? VT \r\n/INFORMATICA BASICA: DIGITAÇÃO LENTA\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM INFORMATICA - SEM PERFIL - RETRAIDO "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

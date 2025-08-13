@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "EDSON RODRIGUES MARTINS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31748111"
+    ],
+    "endereco": [
+        "26"
+    ],
+    "numero": [
+        "Rua Alberto Martins"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "JAQUELINE"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98854-8362"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1969-08-04"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "78076331668"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EDIFICIO MALETA"
+    ],
+    "funcao1": [
+        "PORTARIA RESIDENCIAL-01/2024- 06/01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS O CONDOMINIO COLOCOU PORTARIA ELETRONICA, ENTAO DESLIGOU OS PORTEIROS DIURNOS."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "IDENTIFICAÇÃO DE VISITANTES E MORADORES;\r\nFAZIA REGISTRO MANUAL;\r\n"
+    ],
+    "empresa2": [
+        "HOSPITAL DAS CLINICAS"
+    ],
+    "funcao2": [
+        "PORTEIRO- 2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PERCA DE CONTRATO, NAO HAVIA OUTRO SETOR PARA REMANEJA-LO"
+    ],
+    "salario2": [
+        "R$ 1.995,00"
+    ],
+    "atividades_empresa2": [
+        "IDENTIFICAR PACIENTES E VISITANTES;\r\nRECOLHIMENTO DE CRAHÁ, CADASTRO DE CRACHÁ."
+    ],
+    "empresa3": [
+        "ARAUJO"
+    ],
+    "funcao3": [
+        "AGENTE DE PREVENCAO DE PERDAS-06/2016-01/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "7"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO DEVIDO A ESTAR DESGASTADO COM A FUNCAO DE FISCAL, SEMPRE TINHA QUE AVERIGUAR ROUBOS E LEVAR PARA DELEGACIA, ENTAO ESTAVA DESGASTADO."
+    ],
+    "salario3": [
+        "R$ 1.555,00"
+    ],
+    "atividades_empresa3": [
+        "FISCALIZAO DA LOJA;\r\nVIGILANCIA."
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIO; NUNCA FEZ ENTREVISTA NA JB; VIU VAGAS NA INTERNET;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nMORA SOMENTE ELE E A EPOSA;\r\nESTABILIDADE BOA;\r\nBOA APRESENTAÇÃO PESSOAL E BOA COMUNICAÇÃO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMÁTICA INTERMEDIÁRIA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

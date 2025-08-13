@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18750"
+    ],
+    "nome_completo": [
+        "WELLISON TIAGO DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32215210"
+    ],
+    "endereco": [
+        "Rua Rui Barbosa"
+    ],
+    "numero": [
+        "271"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Jardim Industrial"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 97306-5871"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Bocaiúva"
+    ],
+    "data_nasc": [
+        "1989-06-24"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09796840642"
+    ],
+    "cursos_realizados": [
+        "INFORMATICA BASICO-  CONSEGUE PRATICAR USO DE COMPUTADOR "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FREELANCE NA AREA PORTARIA E SEGURANÇA- PRESTA SERVIÇO PARA GT SEGURANÇA ( 2.000,00) "
+    ],
+    "empresa1": [
+        "CENTA TRANSMISSÕES ( EMPRESA DE ACOPLAMENTO) "
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO, SALARIO ESTAVA RUIM. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA EM DUAS EMPRESAS DIFERENTES NO MESMO LOCAL/ QUARTEIRÃO. \r\nFAZIA ATENDIMENTO NAS DUAS EMPRESAS. \r\nRECEBIMENTO DE CLIENTE, PEÇAS, ATENDIMENTO AO TELEFONE, IA NO CORREIOS PARA ENTREGAR CORRESPONDECIAS \r\nCONTROLE DE ACESSO- GUARITA, PORTARIA MANUAL "
+    ],
+    "empresa2": [
+        "ASSOCIAÇÃO ASPROMBAJI "
+    ],
+    "funcao2": [
+        "AUXILIAR DE ESCRITORIO "
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMTIIDO, ASSOCIAÇÃO DO BAIRRO TROCA GESTÃO 4 ANOS "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "DESEMPREGADO- 8 MESES \r\nTRABALHA COM FREELANCE\r\n1 FILHA ( 9 ANOS) - MORA COM OS PAIS, CASA PROPRIA \r\nDISPONIBILIDADE PARA INICIO IMEDIATO \r\nDISPOSTO A OFERECER A SER UM BOM FUNCIONÁRIO, QUE NÃO CHEGA ATRASADO, ALEGA TER BOAS REFERENCIAS. \r\nALEGA QUE E COMUNICATIVO, GOSTA DE TRABALHAR EM EQUIPE. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Warlley Martins"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

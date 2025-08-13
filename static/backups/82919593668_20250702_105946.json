@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19496"
+    ],
+    "nome_completo": [
+        "JOSE GERALDO DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31995450"
+    ],
+    "endereco": [
+        "Rua São Teófilo"
+    ],
+    "numero": [
+        "325"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Paulo VI"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99437-8308"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1968-07-12"
+    ],
+    "idade": [
+        "56"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "82919593668"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CAMARA MUNICIPAL"
+    ],
+    "funcao1": [
+        "VIGILANTE- 2022-2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        "R$ 2.200,00"
+    ],
+    "atividades_empresa1": [
+        "FAZIA A VIGILANCIA DO PATRIMONIO;\r\nSEGURANCA DOS VEREADORES."
+    ],
+    "empresa2": [
+        "ESTADO DE MINAS GERAIS"
+    ],
+    "funcao2": [
+        "AGENTE PENITENCIARIO- 2002-2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "19"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "TÉRMINO DE CONTRATO, POIS FORAM ABERTOS VAGAS POR CONCURSO PUBLICO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CONDUCAO DE DETENTOS;\r\nVIGILANCIA DO PATRIMONIO;\r\nESCOLTA E SEGURANCA."
+    ],
+    "empresa3": [
+        "CENTRO ESPORTIVO SANTA TEREZA"
+    ],
+    "funcao3": [
+        "VIGILANTE- 2002"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO; VIU VAGAS DA JB NA INTERNET;\r\n2 FILHOS (14,12);\r\nMORA COM A COMPANHEIRA E OS FILHOS;\r\nINFORMATICA BASICA- TEM FACILIDADE EM UTILIZAR O COMPUTADOR;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALARIO E BENEFÍCIOS;\r\nINTERESSADO EM VAGAS DE VIGILANTE \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

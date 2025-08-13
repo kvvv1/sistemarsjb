@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "KELLY CRISTINA BRAGA FIDELIS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31998616"
+    ],
+    "endereco": [
+        "Rua Floresta Tropical"
+    ],
+    "numero": [
+        "44"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Capitão Eduardo"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99907-5862"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Sabará"
+    ],
+    "data_nasc": [
+        "2000-04-10"
+    ],
+    "idade": [
+        "25"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "LEVOTIRAXINA PARA TIREOIDE"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02355348626"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EVERY DAY BOLOS"
+    ],
+    "funcao1": [
+        "AUX DE PRODUCAO- 05/2022-09/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS GANHOU NENEM E NAO TINHA REDE DE APOIO NA ÉPOCA."
+    ],
+    "salario1": [
+        "R$ 1.498,00"
+    ],
+    "atividades_empresa1": [
+        "FAZIA BOLO;\r\nLIMPEZA DA FABRICA, LAVAVA FORMAS, LIMPAVA BANHEIROS E LIMPAVA A ÁREA EXTERNA DA FÁBRICA."
+    ],
+    "empresa2": [
+        "MORCATTI COMERCIO"
+    ],
+    "funcao2": [
+        "OP DE CAIXA- 11/2021-04/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A HOUVE MUDANCA DE DONO NA PADARIA E O NOVO TROCOU TODA A EQUIPE."
+    ],
+    "salario2": [
+        "R$ 1.350,00"
+    ],
+    "atividades_empresa2": [
+        "ATENDIA NO CAIXA."
+    ],
+    "empresa3": [
+        "GOLD PAO"
+    ],
+    "funcao3": [
+        "AUX DE PRODUCAO- 08/2021-09/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A PADARIA FALIU."
+    ],
+    "salario3": [
+        "R$ 1.175,70"
+    ],
+    "atividades_empresa3": [
+        "FAZIA PÃES."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n2 FILHOS (2 ANOS, 08 MESES- TEM REDE DE APOIO, SEGUNDO ELA);\r\nDESDE 2023 ESTÁ SEM TRABALHAR DE CARTEIRA ASSINADA. TRABALHA AUTONOMA COM DIÁRIA DE FAXINA E TAMBEM É TATUADORA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nNAO TEM PROBLEMA EM PEGAR 2 ONIBUS;\r\nDISPONIVEL PARA HORA EXTRA E DOBRAS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "REPROVADA POR GILSON POIS TEM BEBE DE 08 MESES E ACREDITA QUE ISSO TRARÁ TRANSTORNOS."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

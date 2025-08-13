@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7002"
+    ],
+    "nome_completo": [
+        "MAURICIO JOSE SANTIAGO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30250210"
+    ],
+    "endereco": [
+        "93"
+    ],
+    "numero": [
+        "Rua Bateria"
+    ],
+    "complemento": [
+        "CSA A "
+    ],
+    "bairro": [
+        "SANTANA DO CAFEZAL"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97337-7818"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1969-03-20"
+    ],
+    "idade": [
+        "56"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "87668505687"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "JMV CONSTRUTORA E SERVICOS LTDA"
+    ],
+    "funcao1": [
+        "CARPINTEIRO- 17/01/2025 - ABERTO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "15"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS A EMPRESA NAO REPASSA AS PASSAGEN CORRETAMENTE, E COMO ELE TRABALHA EM ITABIRITO O DESLOCAMENTO É BEM DISTANTE."
+    ],
+    "salario1": [
+        "R$ 2.449,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "PMG CONSTRUCAO E LOCACAO LTDA"
+    ],
+    "funcao2": [
+        "PEDREIRO- 01/11/2024 - 15/12/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "15"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A EMPRESA PERDEU CONTRATO COM A PREFEITURA."
+    ],
+    "salario2": [
+        "R$ 2.476,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "MINAS LOCADORA DE IMOVEIS"
+    ],
+    "funcao3": [
+        "AUXILIAR DE MANUTENÇÃO PREDIAL- 04/07/2024 - 05/09/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS O PATRÃO GRITAVA COM ELE."
+    ],
+    "salario3": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONÁRIO;  NUNCA HAVIA FEITO ENTREVISTA NA JB;\r\n3 FILHOS (29,30,17 ANOS);\r\nMORA COM A COMPANHEIRA E O FILHO MAIS NOVO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nTEM DISPONIBILIDADE PARA DOBRAS E HORAS EXTRAS;\r\nATÉ 2 ONIBUS DE DESLOCAMENTO SERIA TRANQUILO PARA ELE."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE;\r\nCOMUNICAÇÃO RUIM."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

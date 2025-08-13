@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO PAMPULHA,REGIÃO VENDA NOVA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18995"
+    ],
+    "nome_completo": [
+        "JONATAN JANUARIO DE OLIVEIRA JUSTINO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33202748"
+    ],
+    "endereco": [
+        "Rua Castro Alves"
+    ],
+    "numero": [
+        "108"
+    ],
+    "complemento": [
+        "CA"
+    ],
+    "bairro": [
+        "Gávea I"
+    ],
+    "cidade": [
+        "Vespasiano"
+    ],
+    "telefone": [
+        "(31) 98607-9504"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1998-02-10"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13804360602"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR TRANCADO NO CURSO DE MIDIAS DIGITAIS- TEM INTERESSE EM VOLTAR;\r\nCURSO DE VIGIA E PORTEIRO NA WR EDUCACIONAL"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Rede Aliança - Janeiro 2024 até 12/2024"
+    ],
+    "funcao1": [
+        "SUB GERENTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A LOJA QUE ELE IRIA TRABALHAR QUE IRIA ABRIR, NAO ABRIU, E ENTROU NOVA GERENCIA QUE FEZ CORTE DE FUNCIONARIOS"
+    ],
+    "salario1": [
+        "R$ 2.300,00"
+    ],
+    "atividades_empresa1": [
+        "ORGANIZACAO DE FUNCIONARIOS;\r\nABERTURA E FECHAMENTO DE CAIXA;"
+    ],
+    "empresa2": [
+        "Resolv Serviço - Jan/ 2022 até Out/2023- TRABALHOU EM HOSPITAIS, CONCESSIONARIA"
+    ],
+    "funcao2": [
+        "SEGURANCA PATRIMONIAL"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ELE ERA INTERMITENTE E O COMBINADO ERA QUE ELE TIVESSE SETOR FIXO, ENTAO ELE PEDIU DESLIGAMENTO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "SEGURANCA DO LOCAL;\r\nVIGILANCIA;\r\nCONTROLE DE ENTRADA E SAIDA."
+    ],
+    "empresa3": [
+        "Expresso Gardênia - Nov/2021 até 01/2022"
+    ],
+    "funcao3": [
+        "CONFERENTE DE CARGA"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "TERMINO NO CONTRATO DE EXPERIENCIA POIS SURGIU A OPORTUNIDADE NA RESOLV"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "CARGA E DESCARGA."
+    ],
+    "observacoes": [
+        "CASADO COM REGISTRO CIVIL- MORA SOMENTE ELE E A ESPOSA;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nJA REALIZOU PROCESSO NA JB MAS SUA VAGA FOI CANCELADA NA EPOCA;\r\nSEM RESTRICAO DE SAUDE OU DE MOBILIDADE;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nATUALMENTE ESTA TRABALHANDO COMO UBER;\r\nOUTRAS EXPERIENCIAS: Rede Flex - Jul/2018 até Set/2020;\r\nDISPONIVEL PARA DOBRAS SE NECESSARIO;\r\nCIENTE DO SALARIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

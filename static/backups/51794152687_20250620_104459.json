@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19223"
+    ],
+    "nome_completo": [
+        "JOSE MOURA PEREIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31998300"
+    ],
+    "endereco": [
+        "Rua João Pinheiro"
+    ],
+    "numero": [
+        "16"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Beija Flor"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99924-0027"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Jampruca"
+    ],
+    "data_nasc": [
+        "1964-03-13"
+    ],
+    "idade": [
+        "61"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "Pressão Alta- Losartana "
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "51794152687"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GARCIA SERVIÇOS ( RESERVATORIO DA COPASA) "
+    ],
+    "funcao1": [
+        "VIGIA "
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMTIIDO, ACABARAM COM O SETOR E COLOCARAM ALARME "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO ATRAVES DE TELEFONE, LIGAVA E PERGUNTAVA SE PODIA LIBERAR OU NÃO. \r\n"
+    ],
+    "empresa2": [
+        "MGS ( HOSPITAL, MINEIRINHO, MINEIRÃO) "
+    ],
+    "funcao2": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        "11"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES NA JB- ATRAVES DA INTERNET- 1° VEZ QUE PARTICIPA EM PROCESSO SELETIVO NA JB  \r\nDESEMPREGADO- OUT 2024 \r\nDISPONIBILIDADE PARA INICIO IMEDIATO \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "IDADE ACIMA, FRANZINO, SEM CONHECIMENTO EM INFORMATICA "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

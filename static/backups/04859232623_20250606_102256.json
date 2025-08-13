@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18967"
+    ],
+    "nome_completo": [
+        "FERNANDO TADEU CHEBILE CANDIDO "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30720440"
+    ],
+    "endereco": [
+        "Rua Tuiuti"
+    ],
+    "numero": [
+        "221"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Padre Eustáquio"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99396-9193"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1980-10-28"
+    ],
+    "idade": [
+        "44"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04859232623"
+    ],
+    "cursos_realizados": [
+        "VIGILANTE "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "CHURRASQUEIRO, SEGURANÇA EM EVENTOS "
+    ],
+    "empresa1": [
+        "MARKA VEICULOS E PEÇAS S/A 24/07/2024- 17/02/2025 "
+    ],
+    "funcao1": [
+        "MOTORISTA ENTREGADOR "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, ACORDO EMPRESA ERA EM DIVINOPOLIS TINHA QUE IR E VOLTAR TODOS OS DIAS E ESTAVA FICANDO RUIM "
+    ],
+    "salario1": [
+        "R$ 1.706,97"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA NO HORARIO DE SEG A SEX 08:00 - SEM HORARIO PARA TERMINAR, ATE ACABAR AS ENTREGAS "
+    ],
+    "empresa2": [
+        "GI GROUP BRASIL RECURSOS HUMANOS LTDA 05/11/2022-16/11/2022 "
+    ],
+    "funcao2": [
+        "FISCAL "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "7"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, COBRINDO PLANTÕES DE FALTAS E ATESTADOS ( ALEGA QUE A EMRPESA NÃO TEVE OPORTUNIDADE DE EFETIVAÇÃO) "
+    ],
+    "salario2": [
+        "R$ 5,90"
+    ],
+    "atividades_empresa2": [
+        "FICAL DA C"
+    ],
+    "empresa3": [
+        "DMA DISTRIBUIDORA S/A 02/08/2022- 30/10/2022"
+    ],
+    "funcao3": [
+        "FISCAL "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 1.586,96"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DE UM CONHECIDO QUE TRABALHA NA JB \r\nDESEMPREGADO- FEV 2025 \r\nDIVORCIADO, MAS MORA JUNTO COM UMA COMPANHEIRA- FILHOS TODOS MAIORES"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "18970"
+    ],
+    "nome_completo": [
+        "CLAUDIO DE JESUS DA SILVA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "RUA JOAO PAULO II"
+    ],
+    "numero": [
+        "61"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "JARDIM AMERICA "
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 97519-7627"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1984-12-15"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO."
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06032703606"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONSERVADORA PREDISUL- CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao1": [
+        "ZELADOR-30/02/2025-30/05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE CONTRATO COM O CONDOMINIO"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE VIDROS;\r\nRECEBIMENTO DE ENCOMENDAS;\r\nCONTROLE DE ENTRADA E SAIDA;\r\nNAO FAZIA MANUTENCAO."
+    ],
+    "empresa2": [
+        "PERIODICAL- TRABALHOU EM CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao2": [
+        "ZELADOR-01/2023-01/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITACAO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE VIDROS;\r\nRECEBIMENTO DE ENCOMENDAS;\r\nCONTROLE DE ENTRADA E SAIDA;\r\nNAO FAZIA MANUTENCAO."
+    ],
+    "empresa3": [
+        "CONSERVADORA ELIANE- TRABALHAVA NA IGREJA BATISTA"
+    ],
+    "funcao3": [
+        "ASG-08/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PERCA DE SETOR."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VIU VAGAS NA INTERNET; PRIMEIRA ENTREVISTA NA JB;\r\nMORA COM A ESPOSA E O ENTEADO- SEUS PAIS MORAM NO ANDAR DE BAIXO;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

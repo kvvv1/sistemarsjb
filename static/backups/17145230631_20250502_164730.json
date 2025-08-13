@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "SARA VITORIA SILVA FREITAS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30220400"
+    ],
+    "endereco": [
+        "Rua Capivari"
+    ],
+    "numero": [
+        "1056"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Serra"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99267-2044"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2005-03-24"
+    ],
+    "idade": [
+        "20"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "17145230631"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "JA TRABALHOU COMO BABÁ EM CASA DE FAMILIA POR 03 MESES, SAIU DE LÁ POIS O SALÁRIO ERA MUITO BAIXO."
+    ],
+    "empresa1": [
+        "ALLIS CHALMERS SCARPELLI VILLACA"
+    ],
+    "funcao1": [
+        "LAVADOR- 12/09/2023- ATUALMENTE CUMPRINDO AVISO ATÉ 02/06"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "CONVERSOU COM O PATRÃO PARA SER DESLIGADA POIS ESTUDA DE 18:40 AS 22H E COMO TRABALHA ATÉ AS 18H ESTAVA SEMPRE CHEGANDO ATRASADA."
+    ],
+    "salario1": [
+        "R$ 1.575,00"
+    ],
+    "atividades_empresa1": [
+        "ACABAMENTO NOS CARROS;\r\nASPIRAVA, SECAVA;\r\nLAVAVA CARROS."
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\nMORA COM A MÃE E O TIO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nESTUDA AS 18:40 ENTAO DESEJA TRABALHAR NO HORARIO COMERCIAL 07H AS 16H OU DE 08 AS 17H, MAIS PRÓXIMO DE CASA;\r\nDISPONIVEL PARA HORA EXTRA;\r\nNAO QUER VAGA DE JOVEM APRENDIZ, APENAS DE ASG, EM HORARIO INTEGRAL;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

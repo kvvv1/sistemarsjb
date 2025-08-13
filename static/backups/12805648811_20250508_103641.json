@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARIA LUCIA DA COSTA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "Rua SAO VICENTE DE PAULO "
+    ],
+    "numero": [
+        "195"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "Granja de Freitas"
+    ],
+    "cidade": [
+        "BELO HORIZONTE "
+    ],
+    "telefone": [
+        "(31) 97545-3723"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1964-08-06"
+    ],
+    "idade": [
+        "60"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12805648811"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "FUNDACAO EDUCACIONAL- INSTITUTO DE OLHOS"
+    ],
+    "funcao1": [
+        "ASG- 10/2021- 10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS PASSARAM ELA PARA O TURNO DA NOITE E ELA NAO SE ADAPTOU."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA PESADA;\r\nLIMPEZA DE BLOCOS CIRURGICOS E LEITOS;\r\nBATIA MÁQUINA;\r\nLIMPEZA DE TETO E PAREDE."
+    ],
+    "empresa2": [
+        "SANTA CASA"
+    ],
+    "funcao2": [
+        "ASG- 09/2016-01/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A MUDANCA NA GESTÃO, QUE FEZ TROCA DE MUITOS FUNCIONÁRIOS."
+    ],
+    "salario2": [
+        "R$ 906,66"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA PESADA;\r\nLIMPESA DE ALAS;\r\nLIMPEZA NO ADM;\r\nBATIA MAQUINA;\r\nLIMPEZA DE TETO E PAREDE."
+    ],
+    "empresa3": [
+        "PROGEN- TRABALHOU NO MINAS TENIS"
+    ],
+    "funcao3": [
+        "CHAPISTA-2011-2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A PERCA DE MUITOS SETORES, ENTAO A EMPRESA CORTOU MUITOS FUNCIONARIOS."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHAS (35 E 27 ANOS);\r\nMORA SOZINHA;\r\nQUER VAGA 12X36 SOMENTE- POIS OLHA UMA IDOSA SEMPRE ELA PODE, E RECEBE POR DIÁRIA;\r\nCIENTE DO SALARIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19005"
+    ],
+    "curriculo": [
+        "ELISA ALVES.pdf"
+    ],
+    "nome_completo": [
+        "ELISA ALVES DA SILVA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32685-018"
+    ],
+    "endereco": [
+        "Avenida Pedro Diniz"
+    ],
+    "numero": [
+        "115"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Amazonas"
+    ],
+    "cidade": [
+        "Betim"
+    ],
+    "telefone": [
+        "(31) 99443-3096"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1998-05-06"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02171737646"
+    ],
+    "cursos_realizados": [
+        "CURSO DE INFORMATICA;\r\nCURSO DE VIGILANTE;\r\nCURSO DE BRIGADA DE INCENDIO;"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PORTO SEGURO- TRABALHA NA PLASCAR (EMPRESA QUE FAZ PEÇAS DE CARRO)"
+    ],
+    "funcao1": [
+        "VIGIA- 02/2024- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS TRABALHA EM UM BAIRRO ONDE A LOGISTICA DE ONIBUS É MUITO RUIM."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "REVISTA;\r\nMONITORAMENTO;\r\nRONDAS;\r\nATENDE NA RECEPCAO;\r\nATENDIMENTO AO PUBLICO"
+    ],
+    "empresa2": [
+        "ALIANCA"
+    ],
+    "funcao2": [
+        "AUX OPERACIONAL-05/2021-05/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "15"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS QUERIA IR PARA AREA DE VIGILANTE."
+    ],
+    "salario2": [
+        "R$ 1.105,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "GRANJA BRASILIA"
+    ],
+    "funcao3": [
+        "AJUDANTE DE PRODUCAO- 12/2020-03/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS QUERIA IR PARA AREA DE VIGILANTE."
+    ],
+    "salario3": [
+        "R$ 1.161,32"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\nNAO POSSUI NENHUM PROBLEMA DE SAUDE;\r\nDE 2021 A 2024 TRABALHOU AUTONOMA NA AREA DE CABELELEIRA;\r\nOUTRAS EXPERIENCIAS: TOP SERVICE-  11 MESES COMO PORTEIRA- FOI DESLIGADA DEVIDO A PERCA DE LICITACAO;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

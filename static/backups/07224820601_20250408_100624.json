@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "cpf": [
+        "07224820601"
+    ],
+    "recrutador": [
+        "Wilson Monteiro"
+    ],
+    "registro_id": [
+        "17466"
+    ],
+    "name": [
+        "ALEXANDRE FERREIRA DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30628-188"
+    ],
+    "endereco": [
+        "RUA DOIS"
+    ],
+    "numero": [
+        "85"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "SOLAR DO BARREIRO (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99516-0578"
+    ],
+    "email": [
+        "alexandre.f.silva85@gmail.com"
+    ],
+    "estado_nasc": [
+        "BA"
+    ],
+    "cidade_nasc": [
+        "REMANSO"
+    ],
+    "data_nasc": [
+        "1985-12-14"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "POEIRA"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        "Sim"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        "INFO; BÁSICO - EXCEL, INTERNET, WORD\r\nPROCESSO ADMINISTRATIVOS PELO SENAI"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "HOSPITAL PSIQUIATRICO ANDRE LUIZ"
+    ],
+    "funcao1": [
+        "AUX DE ADM"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE FOI DESLIGADO POR FALTA DE DEMANDA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "IMPRIMIR ORDEM DE SERVIÇO\r\nFAZIA CAFE"
+    ],
+    "empresa2": [
+        "ARAUJO"
+    ],
+    "funcao2": [
+        "OP DE LOGISTICO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DELISGADO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "VERDEMAR"
+    ],
+    "funcao3": [
+        "AUX DE APOIO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "SUBIA E DESCI ESCADA\r\nPEGAVA PESO"
+    ],
+    "observacoes": [
+        "TEM LAUDO SID T90.5\r\nALEGA QUE FUMA QUANDO CONSOME BEBIDA ALCOÓLICA E QUE CONSOME BEBIDA ALCOÓLICA NO FINAL DE SEMANA"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL E SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

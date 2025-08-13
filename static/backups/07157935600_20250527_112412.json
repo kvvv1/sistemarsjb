@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17325"
+    ],
+    "nome_completo": [
+        "RODION ROQUE MOREIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32240233"
+    ],
+    "endereco": [
+        "RUA DEZ"
+    ],
+    "numero": [
+        "401"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "SANTA MARIA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 99379-2361"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "SABARÁ"
+    ],
+    "data_nasc": [
+        "1986-01-31"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07157935600"
+    ],
+    "cursos_realizados": [
+        "CURSO SUPERIOR EM LOGÍSTICA."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "DA AULAS DE CAPOEIRA A PARTIR DAS 19 HORAS, FARIA O DESLOCAMENTO DE MOTO.\r\n\r\nTRABALHA MEI COMO PROFESSOR DE CAPOEIRA E MOTORISTA DE APLICATIVO"
+    ],
+    "empresa1": [
+        "VALE"
+    ],
+    "funcao1": [
+        "MAQUINISTA"
+    ],
+    "tempo_permanencia1_anos": [
+        "13"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "HORÁRIOS PUXADOS E TRABALHO DE RISCO."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "FEZ ACORDO POR PROBLEMAS PSICOLÓGICOS, EMPRESA COM MUITA PRESSÃO E FALTA DE OPORTUNIDADE DE CRESCIMENTO.\r\nCHEGOU A SER INSPETOR E LÍDER DE EQUIPE POR UM ANO E MEIO.\r\n\r\n\r\n"
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "ANTES DE TRABALHAR NA VALE TRABALHAVA NA COBERTURA DE ZELADORIA.\r\nCUIDAVA DE MATERIAIS DE LIMPEZA, MANUTENÇÃO E VIGIA.\r\nCUNHADO TRABALHA COMO SUPERVISOR DE CONDOMÍNIO \r\nALEGA TER CONDIÇÕES DE TRABALHAR SOB PRESSÃO E COM PRESSÃO PSICOLÓGICA.\r\nBOA COMUNICAÇÃO E APRESENTAÇÃO."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

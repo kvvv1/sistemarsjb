@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18924"
+    ],
+    "nome_completo": [
+        "VICTOR OLIVEIRA DA SILVA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31970324"
+    ],
+    "endereco": [
+        "Rua Padre Abdala Jorge"
+    ],
+    "numero": [
+        "60"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "Jardim Vitória"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99182-8509"
+    ],
+    "email": [
+        "victorgalofnk@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1992-06-04"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "10127841695"
+    ],
+    "cursos_realizados": [
+        "Info: básico - registro, protocolar, utilizou o infranet "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Perfil"
+    ],
+    "funcao1": [
+        "Porteiro"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "quer buscar por conflitos com colegas de trabalho. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "atualmente trabalha noturno.\r\nacompanha o pessoal da cozinha\r\nverifica bolsa de forma visual\r\nrecebe o pessoa da cozinha"
+    ],
+    "empresa2": [
+        "Ifla"
+    ],
+    "funcao2": [
+        "Porteiro"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "15"
+    ],
+    "motivo_saida2": [
+        "cobriu férias de 15 dias "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "Recpção de encomendas, verificar bolsa no final do turno, protocolar entrada de prestador de serviços"
+    ],
+    "empresa3": [
+        "GT serviços"
+    ],
+    "funcao3": [
+        "Controlador de acesso"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Perdeu o setor. "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "radio, passava informação, contrrole de piso, ronda, conferia porta, abertura e fechamento de loja"
+    ],
+    "observacoes": [
+        "mora com a esposa que esta gravida e uma filha ( 13 anos)\r\ncaso seja aprovado vai optar por ir de meios próprio\r\nponto positivo: pro ativo\r\nponto negativo: orgulhoso."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

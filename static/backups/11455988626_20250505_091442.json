@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        " JOANA HELENA OLIVEIRA DO CARMO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32675460"
+    ],
+    "endereco": [
+        "Rua Pouso Alegre"
+    ],
+    "numero": [
+        "321"
+    ],
+    "complemento": [
+        "alugado"
+    ],
+    "bairro": [
+        "Vila Cristina"
+    ],
+    "cidade": [
+        "Betim"
+    ],
+    "telefone": [
+        "(31) 99730-9724"
+    ],
+    "email": [
+        "joanahelenao30@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Betim"
+    ],
+    "data_nasc": [
+        "2001-01-30"
+    ],
+    "idade": [
+        "24"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Medicamento"
+    ],
+    "qual_medicamento": [
+        "mitrazapina"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11455988626"
+    ],
+    "cursos_realizados": [
+        "Curso de administração no sebraq \r\ninfo: intermediário - excel, word.  "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "patrus transporte"
+    ],
+    "funcao1": [
+        "aux adm"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "pediu demissão devido a atraso de salário"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "fazer o processo de admissão e demissão, \r\npega documentos, rescisão de contrato \r\nrotinas administrativas desses dois processos "
+    ],
+    "empresa2": [
+        "bunzl equipamento"
+    ],
+    "funcao2": [
+        "aux logistica"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "Pediu demissão por que mudou pra muito longe do trabalho e ficou inviável continuar "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "separava equipamento\r\nnotas para liberar caminhão."
+    ],
+    "empresa3": [
+        "dario alves"
+    ],
+    "funcao3": [
+        "aux adm"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "pediu demissão para começar na casa do epi devido a ser uma oportunidade melhor "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "vendedora, balconista e limpeza a loja "
+    ],
+    "observacoes": [
+        "Eliane trabalha na JB e ela ficou sabendo através dela. \r\nmora com o marido e tem uma filha ( 2 anos) - tem rede de apoio. \r\nnão tem problema de joelho e nem de coluna\r\nnão quer pegar dois ônibus ate o setor. \r\nPonto positivo: comunicativa\r\nPonto negativo: Ansiosa. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "Sem esta"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

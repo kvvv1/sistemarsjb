@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "VALDIRENE RODRIGUES DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        " 30451-095"
+    ],
+    "endereco": [
+        "Rua Isabel"
+    ],
+    "numero": [
+        "11"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "São Jorge I"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98700-5604"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1979-03-13"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05545330658"
+    ],
+    "cursos_realizados": [
+        "CURSO DE PORTARIA- 2009"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SANTA FE SERVICOS- TRABALHA NO TRIBUNAL DE JUSTIÇA"
+    ],
+    "funcao1": [
+        "COPEIRA-11/2024- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS TRABALHA MEIO PERIODO ENTAO O SALÁRIO É MENOR."
+    ],
+    "salario1": [
+        "R$ 1.142,14"
+    ],
+    "atividades_empresa1": [
+        "FAZ CAFÉ;\r\nASSA PÇAO DE QUEIJO;\r\nFAZ SALADA DE FRUTAS;\r\nLIMPEZA DA COPA"
+    ],
+    "empresa2": [
+        "LIDER SERVICOS- TRABALHOU EM CONDOMÍNIOS"
+    ],
+    "funcao2": [
+        "FAXINEIRA-04/09/2019-05/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS MANDAVAM ELA PARA VÁRIOS SETORES DIFERENTES, JA OCORREU DE MANDAREM PARA 4 SETORES NO MESMO DIA. ENTAO O DESLOCAMENTO ESTAVA MUITO CANSATIVO PARA ELA."
+    ],
+    "salario2": [
+        "R$ 7,00"
+    ],
+    "atividades_empresa2": [
+        "7,00 POR HORA TRABLHADA;\r\nLIMPEZA DA ÁREA EXTERNA;\r\nMANUTENCAO DO JARDIM;\r\nBATIA MAQUINA, MAS RARAMENTE."
+    ],
+    "empresa3": [
+        "IN CASA NOTURNA- RESTAURANTE"
+    ],
+    "funcao3": [
+        "AUXILIAR NOS SERVICOS DE ALIMENTAÇÃO- 03/2018-02/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA, DEVIDO A REDUCAO DO QUADRO DE FUNCIONARIOS."
+    ],
+    "salario3": [
+        "R$ 1.200,08"
+    ],
+    "atividades_empresa3": [
+        "FAZIA LIMPEZA DA COZINHA;\r\nPREPARAÇÃO DOS ALIMENTOS."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; \r\n3 FILHOS (22,22,13);\r\nMORA COM OS FILHOS SOMENTE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA HORA EXTRA SE NECESSÁRIO;\r\nTRANSPORTE SERIA DE ONIBUS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

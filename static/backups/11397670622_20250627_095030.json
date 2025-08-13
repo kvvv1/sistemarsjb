@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19345"
+    ],
+    "nome_completo": [
+        "GRAZIELLE TEODORO SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31250170"
+    ],
+    "endereco": [
+        "Rua Santa Josefina"
+    ],
+    "numero": [
+        "400"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Aparecida Sétima Seção"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 97340-1072"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1991-06-26"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11397670622"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CLINICA ODONTOLOGICA LUCIANE BOTELHO"
+    ],
+    "funcao1": [
+        "RECEPCIONISTA-04/2025- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS NAO SE ADAPTOU A EMPRESA, ALEGA QUE POR MOTIVOS PESSOAIS."
+    ],
+    "salario1": [
+        "R$ 2.078,00"
+    ],
+    "atividades_empresa1": [
+        "CONFIRMA AGENDA;\r\nATENDE NA RECEPCAO;\r\nORGANIZACAO DA CLINICA;\r\nABERTURA DE FICHA;\r\nAUXILIAR DE DENTISTA."
+    ],
+    "empresa2": [
+        "GP COMUNICACAO"
+    ],
+    "funcao2": [
+        "AUX DE ACABAMENTO GRAFICO-10/2014-10/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "10"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "CONVERSOU PARA SER DEMITIDA POIS QUERIA IR PARA NOVAS ÁREAS, SE SENTIA ESTAGNADA NA GRAFICA"
+    ],
+    "salario2": [
+        "R$ 1.700,00"
+    ],
+    "atividades_empresa2": [
+        "PRODUCAO, ATENDIMENTO DE CLIENTES;\r\nORGANIZACAO DE ESTOQUE."
+    ],
+    "empresa3": [
+        "COMERCIO DE BOLSAS"
+    ],
+    "funcao3": [
+        "VENDEDORA- 11/2011-07/2013"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS QUERIA BUSCAR NOVAS OPORTUNIDADES."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTEVISTA; NAO É EX FUNCIONARIA;\r\n1 FILHO (12 ANOS);\r\nMORA COM A MÃE E O IRMÃO;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nINTERESSADA PARA PORTARIA OU RECEPCAO;\r\nINFORMATICA INTERMEDIÁRIA;\r\nACREDITA TER PERFIL PARA PORTARIA OU RECEPCAO POIS ESTA HABITUADA A LIDAR COM O PUBLICO;\r\nDISPONIVEL PARA HORAS EXTRAS;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

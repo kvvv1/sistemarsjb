@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "cpf": [
+        "103.977.566-74"
+    ],
+    "recrutador": [
+        ""
+    ],
+    "registro_id": [
+        "6243"
+    ],
+    "name": [
+        "CARINA DA SILVEIRA MARTINS FERREIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33925290"
+    ],
+    "endereco": [
+        "233"
+    ],
+    "numero": [
+        "Rua Nove"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "LANDI (JUSTINÓPOLIS)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98294-5636"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1989-04-04"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RCA- HOSPITAL DAS CLINICAS"
+    ],
+    "funcao1": [
+        "SERVENTE DE LIMPEZA- 15/02/2022 - 12/10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS A RCA PERDEU CONTATO COM O HOSPITAL"
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DOS BANHEIROS;\r\nLIMPEZA DAS CAMAS, CHÃO, PAREDE, TETO;\r\nLIMPEZA DE ÁREA ISOLADA."
+    ],
+    "empresa2": [
+        "VERZANI & SANDRINI S.A.- SHOPPING ESTAÇÃO VILARINHO"
+    ],
+    "funcao2": [
+        "AGENTE DE ASSEIO E CONSERVAÇÃO-20/11/2021 - 28/01/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A REDUÇÃO DE FUNCIONARIOS NA PANDEMIA."
+    ],
+    "salario2": [
+        "R$ 1.352,49"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DOS CORREDORES DO SHOPPING;\r\nLAVAVA BANHEIROS;\r\nBATIA MÁQUINA ENCERADEIRA."
+    ],
+    "empresa3": [
+        "APPA SERVICOS TEMPORARIOS- SHOPPING ESTAÇAO VILARINHO"
+    ],
+    "funcao3": [
+        "SERVENTE DE LIMPEZA- 26/10/2020 - 23/01/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A APPA PERDEU CONTRATO PARA A VERZANI NA ÉPOCA."
+    ],
+    "salario3": [
+        "R$ 1.227,75"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DOS CORREDORES DO SHOPPING;\r\nLAVAVA BANHEIROS;\r\nBATIA MÁQUINA ENCERADEIRA."
+    ],
+    "observacoes": [
+        "NUNCA FEZ ENTREVISTA NA JB; NÃO É EX FUNCIONÁRIA;\r\n3 FILHOS (17,14,09);\r\nMORA COM O MARIDO E AS FILHAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATA TEM BOA COMUNICAÇÃO E APRESENTAÇÃO PESSOAL BOA, ESTAVA BEM VESTIDA E FOI BEM EDUCADA.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

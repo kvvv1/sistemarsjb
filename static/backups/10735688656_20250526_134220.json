@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7003"
+    ],
+    "nome_completo": [
+        "BRENO DE OLIVEIRA EVANGELISTA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        " 30620-460"
+    ],
+    "endereco": [
+        "64"
+    ],
+    "numero": [
+        "Rua Bandeira do Sul"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "ARAGUAIA (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99425-0652"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CAETÉ"
+    ],
+    "data_nasc": [
+        "1990-10-24"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10735688656"
+    ],
+    "cursos_realizados": [
+        "TECNICO EM MECANIA\r\nINFO: BASICO - EXCEL "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CEVA LOGISITACA"
+    ],
+    "funcao1": [
+        "FISCAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "EMPRESA PASSOU POR CRISE FINANCEIRA E FECHOU A SUA FILIAL "
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "SEGURANÇA DO GALPÃ DA FIAT\r\nE GARANTIA A SEGURANÇA "
+    ],
+    "empresa2": [
+        "SUPERMERCADO AVENIDA"
+    ],
+    "funcao2": [
+        "FISCAL"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ROLOU UM ROUBO E FOI TROCADA TODA A SEGURANÇA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ACELOMITAL"
+    ],
+    "funcao3": [
+        "TECNICO DE MECANIA"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ESTAGIO TERMINOU"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "MANUTENÇÃO DE MAQUINA PESADA. "
+    ],
+    "observacoes": [
+        "MORA SOZINHO, TEM FILHA ( 6 ANOS)\r\nFUMA 4 CIGARROS POR DIA.\r\nBOA COMUNICAÇÃO, BOA INFORMATICA. \r\nPONTO POSITIVO: GOSTA DE TRABALHAR EM EQUIEP\r\nPONTO NEGATIVO: PERDE O INTERESSE CONFORME É TRATADAO\r\nHOBBY: DESENHA\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS ATE O SETOR. \r\nTEM DISPONIBILIDADE PARA TIRAR A BARBA. \r\nCONSEGUE FICAR A NOITE TODA ACORDADO. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

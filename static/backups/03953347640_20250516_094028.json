@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18219"
+    ],
+    "nome_completo": [
+        "ERIVELTON GONCALVES CIRIACO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31615615"
+    ],
+    "endereco": [
+        "Rua P"
+    ],
+    "numero": [
+        "70"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Conjunto Minascaixa"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99748-7790"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Corinto"
+    ],
+    "data_nasc": [
+        "1979-05-19"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03953347640"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PERSONALITE SERVICOS E TECNOLOGIA"
+    ],
+    "funcao1": [
+        "PORTEIRO- 21/02/2020-21/10/2022"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO PARA TENTAR A VIDA TRABALHANDO COMO UBER."
+    ],
+    "salario1": [
+        "R$ 1.750,82"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "ESSENCIAL SISTEMA"
+    ],
+    "funcao2": [
+        "VIGILANTE- 06/12/2018-26/12/2018"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "20"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA EM ESTACOES DE ONIBUS E ELE NAO SE ADAPTOU POIS NAO TINHA HORARIO DE ALMOCO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "PERSONALITE SERVICOS"
+    ],
+    "funcao3": [
+        "VIGIA- 02/01/2016-02/09/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU O SEU GESTOR PARA DESLIGA-LO POIS PRECISAVA "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; JA REALIZOU ENTREVISTA NA JB HÁ CERCA DE 1 ANO 6M;\r\n2 FILHOS (23,23);\r\nMORA SOMENTE COM A ESPOSA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDISPONIBILIDADE TOTAL DE HORARIO;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

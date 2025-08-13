@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17417"
+    ],
+    "nome_completo": [
+        "WALISON DA COSTA SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33060294"
+    ],
+    "endereco": [
+        "RUA DOS CRISTAIS"
+    ],
+    "numero": [
+        "101"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "BOM DESTINO"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 97158-4141"
+    ],
+    "email": [
+        "walisonsantos964@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1999-05-21"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11870418662"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARTE BRILHO MULTI SERVIÇO ( IRANI, FABRICA DE PAPEL E EMBALAGENS)"
+    ],
+    "funcao1": [
+        "VIGIA NOTURNO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, PERDA DE CONTRATO COM O SETOR"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO DE TRABALHADORES\r\nFISCALIZAÇÃO DO PATRIMONIO. \r\nTRABALHAVA NOTURNO"
+    ],
+    "empresa2": [
+        "IMPERIO CERVAJARIA"
+    ],
+    "funcao2": [
+        "AUXILIAR DE LOGISTICA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, PARA ENTRAR NA ARTE BRILHO NO FIM DA EXPERIENCIA"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "Auxiliar na logística e monitoramento noturno do galpão entrada e saída de caminhões e cargas."
+    ],
+    "empresa3": [
+        "SITRAN "
+    ],
+    "funcao3": [
+        "AJUDANTE GERAL "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "Auxiliar na pintura de sinalização de faixas em rodovias e estradas, colocação de radares de velocidade\r\ne pintura de sinalização."
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES NO SITE DA EMPRESA\r\nDESEMPREGADO- 12/2024 \r\n1° VEZ QUE PARTICIPA DE PROCESSO SELETIVO \r\nALEGA JA TER EXPERIENCIA COMO PORTEIRO \r\nMORA COM OS PAIS, SEM FILHOS- CASA PROPRIA \r\nFUMA ( 10 CIGARROS POR DIA)- ALEGA QUE FICAR SEM FUMAR E TRANQUILO \r\nJÁ TRABALHOU COM HORÁRIO NOTURNO- VIGIA \r\nESTAVA RECEBENDO SEGURO- ULTIMA PARCELA JA RECEBIDA \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "FUMANTE. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

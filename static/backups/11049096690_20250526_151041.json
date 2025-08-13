@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "7357"
+    ],
+    "nome_completo": [
+        "JAOA PAULO DE OLIVEIRA CRUZ"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32071135"
+    ],
+    "endereco": [
+        "280"
+    ],
+    "numero": [
+        "Rua dos Antúrios"
+    ],
+    "complemento": [
+        "BLOCO 9 APT 204"
+    ],
+    "bairro": [
+        "SAPUCAIA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 99497-0521"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1991-07-29"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "ESPIRIDONA; CLONAZEPAN E RITALINA E OUTRO QUE NAO LEMBRA O NOME."
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11049096690"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "FUNDAÇÃO DE ASSITENCIA INTEGRAL A SAUDE"
+    ],
+    "funcao1": [
+        "PORTEIRO-09/2023-01/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "COMO ELE TEM TRANSTORNO BIPOLAR ELE PEDIU DESLIGAMENTO POIS TINHA MUITAS ALTERAÇÕES DE HUMOR."
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "ARCOS DOURADOS- MC DONALDS"
+    ],
+    "funcao2": [
+        "ATENDENTE DE RESTAURANTE- 03-09/2016"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "LOJAS AMERICANAS"
+    ],
+    "funcao3": [
+        "AUXILIAR DE LOJA -11-12/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU POIS A VAGA ERA TEMPORÁRIA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NUNCA FEZ ENTREVISTA NA JB; NÃO É EX FUNCIONÁRIO\r\n1 FILHO (3 ANOS)\r\nMORA SOMENTE COM A MÃE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISSE QUE SE ENQUADRA EM PCD MAS AINDA PRECISA PROVIDENCIAR O LAUDO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL;\r\nTOMA MUITOS REMÉDIOS."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

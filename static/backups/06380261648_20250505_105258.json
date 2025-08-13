@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARCONI ALVES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30525080"
+    ],
+    "endereco": [
+        "Rua Castro Menezes"
+    ],
+    "numero": [
+        "10"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "Santa Maria"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99560-8278"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1983-02-11"
+    ],
+    "idade": [
+        "42"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06380261648"
+    ],
+    "cursos_realizados": [
+        "CURSO TÉCNICO DE INFORMÁTICA"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SANTA CASA "
+    ],
+    "funcao1": [
+        "AGENTE DE ATENDIMENTO- 12/07/2023-16/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS SURGIU UMA OPORTUNIDADE MELHOR, CONTUDO NAO ERA OQUE ELE ESPERAVA E ELE ACABOU NAO INICIANDO NO NOVO EMPREGO."
+    ],
+    "salario1": [
+        "R$ 1.615,38"
+    ],
+    "atividades_empresa1": [
+        "CADASTRO DE ACOMPANHANTES;\r\nCARGA E DESCARGA."
+    ],
+    "empresa2": [
+        "SUPEMERCADO BH"
+    ],
+    "funcao2": [
+        "BALCONISTA DE AÇOUGUE- 18/08/2022-12/07/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS AÇOUGUE NAO ERA A ÁREA DELE."
+    ],
+    "salario2": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa2": [
+        "FICAVA NO AÇOUGUE."
+    ],
+    "empresa3": [
+        "SOCIEDADE MINEIRA- PUC MINAS"
+    ],
+    "funcao3": [
+        "LIMPADOR DE VIDROS- 02/2015-08/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA ACABOU COM O POSTOS DE TRABALHO DE LIMPADOR DE PERSIANAS."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "ERA TECNICO DE PERSIANA."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO;\r\nMORA SOZINHO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nNAO TEM QUESTOES DE SAUDE OU IMPEDIMENTOS COM SERVIÇO PESADO, SEGUNDO ELE TEM DISPONIBILIDADE TOTAL PARA  "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

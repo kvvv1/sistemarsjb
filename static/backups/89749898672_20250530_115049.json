@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOROESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "TEODORO DE LIMA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "n/s"
+    ],
+    "endereco": [
+        "rua do bentevi "
+    ],
+    "numero": [
+        "520"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "vida nova "
+    ],
+    "cidade": [
+        "vespasiano "
+    ],
+    "telefone": [
+        "(31) 97169-6609"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Diamantina"
+    ],
+    "data_nasc": [
+        "1969-10-23"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO."
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "89749898672"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COLEGIO CLARETIANO"
+    ],
+    "funcao1": [
+        "PORTEIRO- 07/2023-12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO COM TODOS OS SEUS DIREITOS POIS O COLEGIO FECHOU."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO DE ALUNOS;\r\nRECEBIMENTO DE PRESTADORES DE SERVIÇOS."
+    ],
+    "empresa2": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao2": [
+        "FISCAL DE LOJA- 11/2017-05/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FEZ ACORDO PARA SER DESLIGADO POIS ESTAVA TENDO PROBLEMAS DE SER AMEAÇADO POR CLIENTES DA LOJA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CO"
+    ],
+    "empresa3": [
+        "5 ESTRELAS SEGURANCA"
+    ],
+    "funcao3": [
+        "VIGILANTE- 11/2014-03/2016"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PERCA DE SETOR, NAO HAVIA SETOR PARA REMANEJA-LO"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO; VEIO ATRAVES DE RECOMENDACAO DE UM AMIGO QUE JA TRABALHOU NA JB;\r\n2 FILHOS (18,10);\r\nCASADO COM REGISTRO CIVIL;\r\nMORA COM A ESPOSA E OS FILHOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

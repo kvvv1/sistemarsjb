@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "7004"
+    ],
+    "nome_completo": [
+        "WELLINGTON RODRIGUES ESTEVAO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30690144"
+    ],
+    "endereco": [
+        "61"
+    ],
+    "numero": [
+        "Travessa Ferreira Neto"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "REGINA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99326-2842"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1976-05-31"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04173362684"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "PERIODICAL TIME SERVIÇOS - PORTEIRO (09/2015-04/2018) \r\nSAIDA: PERDA DE SETOR \r\nASSOCIAÇÃO MEDICA DE MG "
+    ],
+    "empresa1": [
+        "CONFIARE CONSERVADORA "
+    ],
+    "funcao1": [
+        "PORTEIRO / 03/2022-08/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA"
+    ],
+    "salario1": [
+        "R$ 1.750,82"
+    ],
+    "atividades_empresa1": [
+        "SETOR: RESERVA / SISTEMA BYDDOR / TRABALHAVA TIRANDO FÉRIAS, COBRINDO FALTAS, CONTROLE DE ENTRADA E SAIDA, RECEBIMENTO DE ENCOMENDAS. "
+    ],
+    "empresa2": [
+        "RENTAL ACESSO "
+    ],
+    "funcao2": [
+        "AJUDANTE / 01/2021-03/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS ERA DIFICIL LIDAR COM PIÃO DE OBRA, ALEGA QUE TEM MUITAS BRIGAS E CONFUSÕES. "
+    ],
+    "salario2": [
+        "R$ 1.100,00"
+    ],
+    "atividades_empresa2": [
+        " COORDENADOR DE OBRA, BOULEVARD ARRUDA/ SEGUNDA A SEXTA"
+    ],
+    "empresa3": [
+        "CONDOMINIO EUROPA "
+    ],
+    "funcao3": [
+        "PORTEIRO / 02/2019-01/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE ENTROU PARA COBRIR FALTAS E FERIAS DE TODOS OS PORTEIROS, MAS FOI EXTENDENDO. APÓS UM ANO FOI DISPENSADO. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "CONTROLE DE ENTRADA E SAIDA DE FUNCIONÁRIOS, GARAGEM, RECEBIMENTO DE ENCOMENDAS. - PORTARIA MANUAL."
+    ],
+    "observacoes": [
+        "/FILHOS: 0 \r\n/MORA COM ESPOSA \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? MOTO\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO,RECEPCIONISTA,PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "8571"
+    ],
+    "nome_completo": [
+        "GIZELE CRISTINE BERTOLDO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "542"
+    ],
+    "numero": [
+        "RUA OSSUAM "
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "ELDORADO"
+    ],
+    "cidade": [
+        "CONTAGEM "
+    ],
+    "telefone": [
+        "(31) 99512-9873"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "RIO PIRACICABA"
+    ],
+    "data_nasc": [
+        "1989-02-10"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "ANTICONCEPCIONAL "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08849905670"
+    ],
+    "cursos_realizados": [
+        "FORMADA EM RH E TEM POS EM GESTÃO DE PESSOAS."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AUTOPARK"
+    ],
+    "funcao1": [
+        "LIDER DE UNIDADE"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR POR QUE QUER UMA OPORTUNIDADE MELHOR E CRESCIMENTO"
+    ],
+    "salario1": [
+        "R$ 1.700,00"
+    ],
+    "atividades_empresa1": [
+        "LIDERA UMA EQUIPE DE 30 PESSOAS \r\nPARTE ADMINSITRATIVA\r\nFINANCEIRO\r\nREVERSAR A EQUIPE\r\nACOMPANHAR CAIXA\r\nORIENTAR \r\n\r\n"
+    ],
+    "empresa2": [
+        "LEROY MERLIM"
+    ],
+    "funcao2": [
+        "ASSESSORA DE VENDAS "
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "REDUÇAÕ DE QUADROS"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "AJUDAR O CLIENTE NA COMPRA DE LUMINARIAS "
+    ],
+    "empresa3": [
+        "NANCY"
+    ],
+    "funcao3": [
+        "LIDE DE IMPRESSÃO DE PLACAS"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "EMPRESA DECRETOU FALENCIA"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "LIDEROU UMA EQUIPE DE 14 PESSOAS \r\nACOMPANHAR PROCESSO\r\nCONFERIR\r\nPROGRAMAR MAQUINA\r\nEXPORTA PARA O SETOR DE ENTREGA\r\nORIENTAR EQUIPE. "
+    ],
+    "observacoes": [
+        "VEIO PARA UMA VAGA DE LIDERANÇA \r\nTEM VEICULO PRÓPRIO E NÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS\r\nJÁ TRABALHOU EM NOVA LIMA\r\nPONTO POSITIVO: DINAMINCA E COMUNICATIVA\r\nPONTO NEGATIVO: ANSIEDADE \r\nHOBBY: FESTA COM A FAMILIA E COZINHAR. \r\nBOA APARECIA, BOA COMUNICAÇÃO, PERFIL DE LIDERANÇA. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

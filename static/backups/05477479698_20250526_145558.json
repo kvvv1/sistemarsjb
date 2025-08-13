@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1757"
+    ],
+    "nome_completo": [
+        "RONALDO GOMES DOS SANTOS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32050-180"
+    ],
+    "endereco": [
+        "RUA VC-3"
+    ],
+    "numero": [
+        "875"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "NOVA CONTAGEM"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 98791-7008"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "SP"
+    ],
+    "cidade_nasc": [
+        "BARUERI"
+    ],
+    "data_nasc": [
+        "1981-07-28"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05477479698"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE\r\n\r\nINFO: BÁSICO - LANÇAR PLANILHA "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "ESSENCIAL"
+    ],
+    "funcao1": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "7"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "REDUÇÃO DE QUADRO - COM 5 ANOS ELES COMEÇAM A DISPENSAR."
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        "PROSEGURO"
+    ],
+    "funcao2": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "REDUÇÃO DE CUSTO - A PORTARIA NA QUAL ELE TRABALHAVA FOI ENCERRADA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "Entrada, saida e ronda"
+    ],
+    "empresa3": [
+        "JGARRA"
+    ],
+    "funcao3": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "REDUÇÃO DE QUADRO - O PATIO NO QUAL PRESTAVA SERVIÇO FOI DESCONTINUADO "
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA NO QUAL É CASADO NO CIVIL. \r\n\r\nCASO APROVADO IRÁ DESLOCAR DE MOTO. \r\n\r\nPONTO POSITIVO: HONESTIDADE\r\n\r\nPONTO NEGATIVO: DIGITAÇÃO"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "REPROV"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

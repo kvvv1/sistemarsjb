@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "ELISANGELA SANTOS DE ANDRADE"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "34002020"
+    ],
+    "endereco": [
+        "Rua Geraldo Ferreira das Mercês"
+    ],
+    "numero": [
+        "18"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Chácara Bom Retiro"
+    ],
+    "cidade": [
+        "Nova Lima"
+    ],
+    "telefone": [
+        "(31) 98120-8868"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "BA"
+    ],
+    "cidade_nasc": [
+        "Ubaitaba"
+    ],
+    "data_nasc": [
+        "1990-10-02"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04509998589"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ESCOLA MUNICIPAL MARTA DRUMMOND"
+    ],
+    "funcao1": [
+        "COZINHEIRA- 12/2024-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS A VAGA ERA APENAS PARA COBRIR FÉRIAS."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "VARRER, PASSAR PANO NAS SALAS;\r\nLAVAR BANHEIRO."
+    ],
+    "empresa2": [
+        "ESCOLA MUNICIPAL UNSSINO NASCIMENTO- TRABALHOU PELA PREFEITURA DE NOVA LIMA"
+    ],
+    "funcao2": [
+        "FAXINEIRA-10/2023-11/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS ERA UM CONTRATO COM TEMPO DEFINIDO, E NAO RENOVARAM POIS ABRIRAM VAGAS PELO CONCURSO PUBLICO"
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "FAZIA OS LANCHES E O ALMOÇO DAS CRIANCAS;\r\nLIMPEZA DA COZINHA."
+    ],
+    "empresa3": [
+        "TRABALHOU PELA PREFEITURA- TRABALHOU NA CASA LAR"
+    ],
+    "funcao3": [
+        "CUIDADORA DE IDOSOS-07/2022-10/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A TERMINO DE CONTRATO, NAO HOUVE RENOVACAO."
+    ],
+    "salario3": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa3": [
+        "CUIDAVA DE IDOSOS E CRIANÇAS"
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; VIU VAGAS EM GRUPO DE WHATSAPP DE VAGAS DE EMPREGO;\r\n2 FILHOS (18,9);\r\nMORA COM O MARIDO E OS FILHOS;\r\nDESEMPREGADA DESDE JANEIRO;\r\nSEM QUESTOES DE SAUDE NEM CIRURGIA AGENDADA, NAO HÁ RESTRIÇÃO COM TRABALHO PESADO;\r\nDISPONIVEL PARA HORAS EXTRAS E DOBRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nTEM EXPERIENCIA EM BATER MÁQUINA;\r\nDISPONIVEL PARA INICIO IMEDIATO."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17982"
+    ],
+    "nome_completo": [
+        "LUCILENE MARIA DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30240580"
+    ],
+    "endereco": [
+        "Rua Arauto"
+    ],
+    "numero": [
+        "20"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "São Lucas"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99104-7460"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1988-03-05"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08013946606"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "G&E SERVICOS- TRABALHOU NO TRIBUNAL FEDERAL"
+    ],
+    "funcao1": [
+        "AUX ADM- 10/2023-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS A EMPRESA SOLICITOU ENS MEDIO COMPLETO E ELA NAO TINHA."
+    ],
+    "salario1": [
+        "R$ 1.974,95"
+    ],
+    "atividades_empresa1": [
+        "DIGITALIZACAO DE DOCUMENTOS;\r\nRECEBIMENTO DE PROCESSOS."
+    ],
+    "empresa2": [
+        "PLANEJAR TERCEIRIZACAO-TRABALHOU NO TRIBUNAL FEDERAL"
+    ],
+    "funcao2": [
+        "AUX JUDICIARIO-02/2020-10/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A PLANEJAR PERDEU CONTRATO NA G&E E ELA FOI CONTRATADA PELA G&E"
+    ],
+    "salario2": [
+        "R$ 1.525,00"
+    ],
+    "atividades_empresa2": [
+        "DIGITALIZACAO DE DOCUMENTOS;\r\nRECEBIMENTO DE PROCESSOS."
+    ],
+    "empresa3": [
+        "MAXIMA SERVICOS"
+    ],
+    "funcao3": [
+        "MENSAGEIRA- 06/2014-02/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "6"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A MAXIMA PERDEU CONTRATO NA PLANEJAR E ELA FOI CONTRATADA PELA PLANEJAR."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "DIGITALIZACAO DE DOCUMENTOS;\r\nRECEBIMENTO DE PROCESSOS."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONÁRIA;\r\nDISPONIVEL PARA HORAS EXTRAS E DOBRAS;\r\nMORA COM O ESPOSO;\r\nESTA RECEBENDO A 3 PARCELA DO SEGURO DESEMPREGADO, MAS SE FOR CHAMADA DESEJA COMEÇAR A TRABALHAR- APENAS QUER RECEBER A PARCELA DO DIA  22/05;\r\nSEM QUESTOES DE SAUDE NEM RESTRICAO COM FAZER LIMPEZA PESADA;\r\nDISPONIVEL PARA VAGAS DE ASG OU MENSAGEIRA, TAMBEM TEM INTERESSE EM VAGAS DE PORTARIA;\r\nINFORMÁTICA INTERMEDIÁRIA, ESTA HABITUADA A UTILIZAR O COMPUTADOR.\r\nTEM INTERESSE EM VAGAS DE ASG OU PORTARIA;\r\nDISPONIVEL PARA INICIO IMEDIATO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

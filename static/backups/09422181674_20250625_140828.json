@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "8575"
+    ],
+    "nome_completo": [
+        " MARGARIDA TAVARES BEZERRA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "32678628"
+    ],
+    "endereco": [
+        "99"
+    ],
+    "numero": [
+        " Rua Guarujá"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "CAPELINHA"
+    ],
+    "cidade": [
+        "BETIM"
+    ],
+    "telefone": [
+        "(31) 98913-7919"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "RN"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1990-02-17"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "TIREOIDE "
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09422181674"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "INSTITUTO DE DIGNIDADE E DESENVOLVIMENTO SOCIAL "
+    ],
+    "funcao1": [
+        "ATENDENTE DE EDUCAÇÃO BASICA / 10/2021-03/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA "
+    ],
+    "salario1": [
+        "R$ 1.236,08"
+    ],
+    "atividades_empresa1": [
+        "APOIO PEDAGOGICO COM CRIANÇAS ESPECIAIS. / SEGUNDA A SEXRA ATÉ AS 12:00 /"
+    ],
+    "empresa2": [
+        "INOVAR RECURSOS HUMANOS "
+    ],
+    "funcao2": [
+        "OPERADOR DE PRODUÇÃO / 03/2021-04/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA  QUE FOI DESLIGADA EM VIRTUDE DA PANDEMIA "
+    ],
+    "salario2": [
+        "R$ 1.222,26"
+    ],
+    "atividades_empresa2": [
+        "PRODUÇÃO DE PARACHOQUE PARA A FIAT / ESCALA: 15:48 A 01:09 - SEGUNDA A SEXTA / LOCAL: BETIM "
+    ],
+    "empresa3": [
+        "MUNICIPIO DE BETIM"
+    ],
+    "funcao3": [
+        "SERVIÇOS DE LIMPEZA / 09/2017-09/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA FIM DE CONTRATO."
+    ],
+    "salario3": [
+        "R$ 1.218,10"
+    ],
+    "atividades_empresa3": [
+        " LIMPEZA DA SECRETÁRIA DA ESCOLA, DAVA SUPORTE NA SECRETARIA, ATENDIMENTO AOS PAIS, CADASTRO DE CRIANÇAS / ESCALA: SEGUNDA A SEXTA, 07H AS 16H /"
+    ],
+    "observacoes": [
+        "/APESAR DE NÃO TER EXPERIENCIA NA AREA, TEM ESTABILIDADE E BOA APARENCIA PARA PORTARIA. VALE DAR A OPORTUNIDADE \r\n/FILHOS 2 (6, 10)\r\n/MORA COM 2 FILHAS \r\n/ATUALMENTE TRABALHA? NÃO\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT\r\n/ INFORMATICA BASICA: DIGITAÇÃO MEDIANA - NÃO SOUBE DAR EXEMPLO DE FERRAMENTAS QUE UTILIZA. - MAS JÁ TEVE CONTATO COM SISTEMAS DE TRABALHO;\r\nWARLLEY OFERECEU VAGA DE MENSAGEIRA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Warlley Martins"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        "REPROVADA POIS FOI CHAMADA PARA OPORTUNIDADE MAS INFORMOU QUE NAO CONSEGUE INICIAR DEVIDO A ESTAR COM PNEUMONIA"
+    ]
+}

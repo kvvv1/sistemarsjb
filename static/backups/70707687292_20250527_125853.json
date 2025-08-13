@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17649"
+    ],
+    "nome_completo": [
+        "VICTOR HUGO CESPEDES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31250-040"
+    ],
+    "endereco": [
+        "RUA CLÁUDIO ANTÔNIO"
+    ],
+    "numero": [
+        "185"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "APARECIDA SÉTIMA SEÇÃO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99596-0307"
+    ],
+    "email": [
+        "não tem"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1988-03-07"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70707687292"
+    ],
+    "cursos_realizados": [
+        "FORMADO EM TECNICO AGRONOMO\r\nHIDRÁULICA: REPAROS PEQUENOS, TUBULAÇÕES DE ALTA PRESSÃO\r\nELETRICA: TROCA LAMPADA, TROCA DEJUNTO, QUADRO DE DISTRIBUIÇÃO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "METALÚRGICA  TOTAL PRODUTOS"
+    ],
+    "funcao1": [
+        "EXPEDIÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO - POR QUE ESTAVA FAZENDO HORA EXTRA E NÃO ESTAVA RECEBEND"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "DESCARREGAVA, MANUTENÇÃO E DISTRIBUÍA PRODUTOS DE FERRAGEM"
+    ],
+    "empresa2": [
+        "TOPIMIG"
+    ],
+    "funcao2": [
+        "MANUNTENÇÃO"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "NÃO FOI DE CARTEIRA ASSAINDA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "BOLIVIANO \r\nPONTO POSITIVO: DESEMPENHO\r\nPONTO NEGATIVO: NÃO SOUBE DIZER.\r\nTEM INTERESSE EM VAGA DE MANUTENÇÃO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

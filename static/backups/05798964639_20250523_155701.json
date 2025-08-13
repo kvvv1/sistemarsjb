@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18176"
+    ],
+    "nome_completo": [
+        " ADRIANO DE FARIA COELHO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33350000"
+    ],
+    "endereco": [
+        "RUA JOSE VERISIMO DA SILVA"
+    ],
+    "numero": [
+        "298"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "cachoieira"
+    ],
+    "cidade": [
+        "São José da Lapa"
+    ],
+    "telefone": [
+        "(31) 97201-2058"
+    ],
+    "email": [
+        "adrianofariacoelho@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1987-12-04"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05798964639"
+    ],
+    "cursos_realizados": [
+        "Vigilante\r\nbrigadista\r\narmas não letais\r\ne instrutor de veículos\r\ninfo: básico - cadastro de pessoas "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "grabe segurança"
+    ],
+    "funcao1": [
+        "vigilante"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "alega que era temporario cobrir licença"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "rondas, controle de acesso - atraves de planilha no computador"
+    ],
+    "empresa2": [
+        "esparta"
+    ],
+    "funcao2": [
+        "vigilante"
+    ],
+    "tempo_permanencia2_anos": [
+        "10"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "redução de gastos - desligado"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "patrulha no aeroporto\r\nmonitorar caminhão "
+    ],
+    "empresa3": [
+        "otimiza vigilancia"
+    ],
+    "funcao3": [
+        "agente de proteção de s aeroporto"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "foi para otimiza devido a proposta salarial"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "controle de portaria da gol\r\nhangares "
+    ],
+    "observacoes": [
+        "mora com a esposa\r\nponto positivo: personalidade\r\nponto negativo: ansiedade \r\ncaso seja aprovado vai optar de ir por meio próprio\r\ntem fácil acesso a região de lagoa santa. \r\ntem interesse em vagas na area de lagoa santos.\r\nde acordo com salario e benefiico, \r\ntem boa postura e comunicação. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

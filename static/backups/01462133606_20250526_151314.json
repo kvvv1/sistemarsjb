@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12468"
+    ],
+    "nome_completo": [
+        "ELMINHA APARECIDA DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31744540"
+    ],
+    "endereco": [
+        "711"
+    ],
+    "numero": [
+        "Rua da Galeria"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "JULIANA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99998-3950"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CEDRO DO ABAETÉ"
+    ],
+    "data_nasc": [
+        "1974-11-19"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01462133606"
+    ],
+    "cursos_realizados": [
+        "CURSO DE PORTARIA.\r\nCURSO DE ASSEDIO SEXUAL E MORAL."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SANTA CASA DE MISERICORDIA"
+    ],
+    "funcao1": [
+        "AGENDE DE ATENDIMENTO-09/2018-08/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "6"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "JA ESTAVA OCORRENDO ALGUMAS MUDANÇAS NA EMPRESA, JUNTO DISSO TAMBEM HAVIA O MOTIVO DO BAIXO SALÁRIO, ENTAO ELA CONVERSOU COM A EMPRESA PARA SER DESLIGADA."
+    ],
+    "salario1": [
+        "R$ 1.615,38"
+    ],
+    "atividades_empresa1": [
+        "FICAVA NA RECEPÇÃO;\r\nATENDIMENTO AOS PACIENTES;\r\nCADASTRO NO SISTEMA DE VISITANTES."
+    ],
+    "empresa2": [
+        "TRT- TRIBUNAL DA AV AUGUSTO DE LIMA"
+    ],
+    "funcao2": [
+        "ASCENSORISTA> RECEPCIONISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "11"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A CORTE DE GASTOS, O TRIBUNAL REDUZIU O QUADRO DE FUNCIONARIOS 44H E FICOU APENAS COM OS 12X36 E POR ISSO ELA FOI CORTADA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "FICAVA NA RECEPCAO DO TRIBUNAL;\r\nRESPONSÁVEL PELO QUADRO DE CHAVES;\r\nORIENTAÇÃO AOS CLIENTES."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA; FICOU SABENDO DE VAGAS ATRAVES DE SR NILTON SILVINO QUE TRABALHA COMO ZELADOR EM SANTA LUZIA;\r\nMORA COM O NAMORADO;\r\nATUALMENTE ESTÁ DESEMPREGADA DESDE 08/2024;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMÁTICA INTERMEDIÁRIA;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nEXPERIENCIAS FORAM CONFERIDAS NA CTPS;\r\nOTIMO PERFIL PARA PORTARIA OU RECEPÇÃO, A CANDIDATA TEM BOA COMUNICAÇÃO E BOA APRESENTAÇÃO."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

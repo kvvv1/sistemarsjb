@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19351"
+    ],
+    "nome_completo": [
+        "RENATO ALVES DOS SANTOS "
+    ],
+    "estado_civil": [
+        "VIÚVO"
+    ],
+    "cep": [
+        "32672700"
+    ],
+    "endereco": [
+        "Rua Vinte e Nove"
+    ],
+    "numero": [
+        "301"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Cruzeiro do Sul"
+    ],
+    "cidade": [
+        "Betim"
+    ],
+    "telefone": [
+        "(31) 97507-1778"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "RJ"
+    ],
+    "cidade_nasc": [
+        "Rio de Janeiro"
+    ],
+    "data_nasc": [
+        "1972-02-21"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "Pressão Alta- Losartana "
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01091304726"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHANDO COM UM AMIGO FABRICANDO BLOCOS DE ISOPOR "
+    ],
+    "empresa1": [
+        "LSH "
+    ],
+    "funcao1": [
+        "ATENDENTE "
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, ACORDO QUERIA VIM PARA MINAS GERAIS "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "RASH "
+    ],
+    "funcao2": [
+        "GARÇOM "
+    ],
+    "tempo_permanencia2_anos": [
+        "16"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PORQUE A ESPOSA FICOU DOENTE E PRECISOU CUIDAR DELA "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "DESEMPREGADO- \r\nVEM DO RIO DE JANEIRO \r\nJA TRABALHOU COM CONTRATO AM \r\n2 FILHOS ( 15,23 ANOS) - MORA DE ALUGUEL, COM O FILHO \r\n7 MESES EM BETIM \r\nDISPONIBILIDADE PARA INICIO IMEDIATO "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

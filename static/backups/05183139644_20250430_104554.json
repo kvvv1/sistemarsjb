@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "FABIO TABORDA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31742655"
+    ],
+    "endereco": [
+        "Rua José Furtado Sobrinho"
+    ],
+    "numero": [
+        "313"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "TUPI A"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98226-3060"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Conselheiro Pena"
+    ],
+    "data_nasc": [
+        "1983-11-27"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05183139644"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GT POLO DE ENSINO- ESCOLA GRAU TECNICO"
+    ],
+    "funcao1": [
+        "ASG- 19/02/2025- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS O SALARIO É ABAIXO DA CATEGORIA E O TICKET É DE 300$ FIXO POR MES, BUSCA VAGAS MELHORES."
+    ],
+    "salario1": [
+        "R$ 1.518,00"
+    ],
+    "atividades_empresa1": [
+        "BATE MAQUINA INDUSTRIAL;\r\nLIMPAVA BANHEIROS, CORREDORES E ESCRITÓRIOS."
+    ],
+    "empresa2": [
+        "EMPORIO QUINTAL COMERCIO"
+    ],
+    "funcao2": [
+        "OP DE CAIXA-13/03/2024-10/04/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS FALARAM QUE ELE IRIA PARA TURNO DA MANHÃ E ELE TRABALHAVA DE NOITE ATÉ AS 22:30, MAS NAO MUDARAM O TURNO DELE, ENTAO PEDIU DEMISSAO."
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO A CLIENTES NO CAIXA."
+    ],
+    "empresa3": [
+        "CONSTRUTORA DAVI & THOMAZ"
+    ],
+    "funcao3": [
+        "SERVENTE- 01/2021-08/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO AO TÉRMINO DE CONTRATO DE OBRA."
+    ],
+    "salario3": [
+        "R$ 1.421,20"
+    ],
+    "atividades_empresa3": [
+        "AUXILIAR O PEDREIRO;\r\nSERVIÇO PESADO."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA;\r\n3 FILHOS (22,22,13);\r\nMORA SOZINHO;\r\nSEM QUESTOES DE SAUDE OU CIRUGIA AGENDADA;\r\nNOS INTERVALOS SEM TRABALHAR ELE PRECISOU CUIDAR DA MÃE QUE ESTAVA COM PROBLEMAS DE SAUDE;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nHABITUADO A BATER MAQUINA;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

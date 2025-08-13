@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "14980"
+    ],
+    "nome_completo": [
+        "HELOARA RAMOS SILVA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31210680"
+    ],
+    "endereco": [
+        "144"
+    ],
+    "numero": [
+        "Rua Carmo do Rio Claro"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SÃO CRISTÓVÃO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98830-5102"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1996-08-25"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09350185652"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "WS SERVICOS TERCEIRIZADOS- CONDOMINIO COMERCIAL"
+    ],
+    "funcao1": [
+        "ASG INTERMITENTE- 10/2021-01/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, POIS A EMPRESA FECHOU."
+    ],
+    "salario1": [
+        "R$ 6,55"
+    ],
+    "atividades_empresa1": [
+        "RECEBIA POR HORA TRABALHADA;\r\nLIMPEZA DE CORREDORES, ELEVADORES, GARAGEM, ESCRITÓRIOS."
+    ],
+    "empresa2": [
+        "LIDERANCA LIMPEZA E CONSERVACAO"
+    ],
+    "funcao2": [
+        "ASG INTERMITENTE-12/2020-03/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA, POIS A EMPRESA FECHOU."
+    ],
+    "salario2": [
+        "R$ 6,55"
+    ],
+    "atividades_empresa2": [
+        "RECEBIA 6,55$ POR HORA TRABALHADA;\r\nLAVAVA BANHEIROS E REFEITÓRIOS;\r\nBATIA MAQUINA LAVA E SECA."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (5,8 ANOS);\r\nMORA COM O MARIDO E OS FILHOS;\r\nATUALMENTE ESTA DESEMPREGADA, SUA RENDA MENSAL ATUALMENTE É DO BOLSA FAMÍLIA;\r\nDISPONÍVEL PARA HORA EXTRA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nA CANDIDATA ACREDITA QUE SEU PONTO DE DESTAQUE É SER PRESTATIVA E GOSTAR DE TRABALHAR EM EQUIPE;\r\nDISPONIVEL PARA SETOR APOIO/FERISTA.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Warlley Martins"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NORTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13064"
+    ],
+    "nome_completo": [
+        "GRACIELE AMBROSIO DOS REIS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30451510"
+    ],
+    "endereco": [
+        "585"
+    ],
+    "numero": [
+        "Beco Clara"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "VILA ANTENA - RAJA "
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99194-2975"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1987-06-12"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07998539682"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FICOU UM PERIODO DE SEM CARTEIRA ASSINADA - TRABALHAVA INFORMALMENTE - FAZENDO EM MEDIA 3 DIARIAS POR SEMANA. \r\nTIRAVA APROXIMADAMENTE - ? - NÃO SOUBE RESPONDER "
+    ],
+    "empresa1": [
+        "CONDOMINIO JC CONDOMINAIS "
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE NÃO PAGAVAM CORRETAMENTE O SALÁRIO E VALE TRANSPORTE. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "SETOR: CONDOMINIO RESIDENCIAL / MEIO PERIODO- 08H A 12H / BAIRRO: HAVAI E MARIA GORETI / LIMPEZA DOS VIDROS, BANHEIROS, ESCADAS, GARAGENS, HALLS DE ENTRADA. "
+    ],
+    "empresa2": [
+        "LIFE CENTER "
+    ],
+    "funcao2": [
+        "ASG "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE MÃE ADOECEU E PEDIU DESLIGAMENTO. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "ESCALA: SEGUNDA A SEXTA / BATIA MAQUINA,  LIMPEZA DOS VIDROS, BANHEIROS, ESCADAS, GARAGENS, HALLS DE ENTRADA. "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "/FILHOS 2 (3, 1) - OS DOIS ESTÃO NA CRECHE \r\n/MORA COM FILHOS - CONTUDO A MÃE MORA NO LOTE AO LADO \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL, NÃO APRESENTOU A CTPS, NÃO SE RECORDAVA DAS INFORMAÇÕES SOLICITADAS. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

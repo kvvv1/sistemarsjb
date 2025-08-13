@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18923"
+    ],
+    "nome_completo": [
+        "MAURICIO DE SOUZA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31872380"
+    ],
+    "endereco": [
+        "Rua Serra da Mantiqueira"
+    ],
+    "numero": [
+        "965"
+    ],
+    "complemento": [
+        "apt 202 "
+    ],
+    "bairro": [
+        "Ribeiro de Abreu"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98612-2610"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1979-09-11"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05028911657"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ESSENCIAL SISTEMA-  TRABALHA EM BANCOS E EMPRESAS"
+    ],
+    "funcao1": [
+        "VIGILANTE HORISTA- 16/09/2024- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS A VAGA É HORISTA, ELE APENAS FAZ COBERTURAS PONTUAIS, POR ISSO O SALARIO VEM CERCA DE 1000$"
+    ],
+    "salario1": [
+        "R$ 10,39"
+    ],
+    "atividades_empresa1": [
+        "RECEBE 10$ POR HORA;\r\nCONTROLE DE ENTRADA E SAIDA EM BANCOS- PORTA GIRATÓRIA."
+    ],
+    "empresa2": [
+        "G4S- TRABALHAVA PARA A VALE RIO DOCE"
+    ],
+    "funcao2": [
+        "VIGILANTE CONDUTOR- 01/2023-05/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS HOUVE REDUCAO DO QUADRO"
+    ],
+    "salario2": [
+        "R$ 2.395,54"
+    ],
+    "atividades_empresa2": [
+        "RONDAS COM VEICULO;\r\nVIGILANCIA;\r\nENTRADA E SAIDA DE VEICULOS NA PORTARIA;\r\nREGISTRO DE OCORRENCIA DE DANOS, INVASOES."
+    ],
+    "empresa3": [
+        "VERZANI & SANDRINI- TRABALHOU TAMBEM NA VALE RIO DOCE"
+    ],
+    "funcao3": [
+        "VIGILANTE CONDUTOR- 05/2021-01/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A VERZANI PERDEU CONTRATO PARA A G4S"
+    ],
+    "salario3": [
+        "R$ 2.100,00"
+    ],
+    "atividades_empresa3": [
+        "RONDAS COM VEICULO;\r\nVIGILANCIA;\r\nREGISTRO DE OCORRENCIA DE DANOS, INVASOES."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n1 FILHA (10 ANOS);\r\nCASADO COM REGISTRO CIVIL, MORA COM A COMPANHEIRA E A FILHA;\r\nSEM QUESTOES DE SAUDE;\r\nCIENTE DO SALARIO E BENEFÍCIOS;\r\nINFORMATICA BASICA: JA UTILIZOU NAS EXPERIENCIAS DE TRABALHO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

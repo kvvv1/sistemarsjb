@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1002"
+    ],
+    "nome_completo": [
+        "DENILSON JOSE PADILHA MOTA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31842000"
+    ],
+    "endereco": [
+        "Rua Hermenegildo Chaves Monzeca"
+    ],
+    "numero": [
+        "905"
+    ],
+    "complemento": [
+        "CS"
+    ],
+    "bairro": [
+        "Tupi A"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99889-7340"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Alvorada de Minas"
+    ],
+    "data_nasc": [
+        "1969-06-02"
+    ],
+    "idade": [
+        "56"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "None"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "71779876653"
+    ],
+    "cursos_realizados": [
+        "INFORMATICA BASICO: WORD, EXCEL, WINDOWS "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "Autônomo- motorista de aplicativo ( 2.300,00)\r\n\r\nCarro proprio- CNHB \r\n\r\n"
+    ],
+    "empresa1": [
+        "CONAPE SERVIÇOS "
+    ],
+    "funcao1": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "Demitido, cobrindo férias ( não foi efetivado porque falaram que no momento não tinha vaga) "
+    ],
+    "salario1": [
+        "R$ 1.900,00"
+    ],
+    "atividades_empresa1": [
+        "Predio residencial. \r\n\r\nControle de acesso visitantes: identificação- rg, comunicava o morador e solicitava a autorização para liberar o acesso. \r\n\r\nAnotava o documento no caderno\r\n\r\nEncomendas e correspondências, recebia e depois a pessoa buscava na portaria.\r\n\r\n\r\n\r\n\r\n\r\n"
+    ],
+    "empresa2": [
+        "MGS "
+    ],
+    "funcao2": [
+        "PORTEIRO/ VIGIA "
+    ],
+    "tempo_permanencia2_anos": [
+        "10"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "Demitido, redução de quadro "
+    ],
+    "salario2": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa2": [
+        "Trabalhou na cidade administrativa, estação vilarinho, palacios das artes, hemominas e SINES. \r\n\r\nteve experiencia com portarias informatizadas"
+    ],
+    "empresa3": [
+        "JR HIGIENIZAÇÃO "
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "Pediu demissão para ir na MGS porque surgiu a vaga. "
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "Condomínios teve experiência com portarias informatizadas "
+    ],
+    "observacoes": [
+        "O candidato tomou conhecimento da vaga por meio do Indeed. Está desempregada há 1 ano e 2 meses e possui experiência como porteiro, com atuação em portaria automatizada. É casado (com registro civil) e tem o hábito de utilizar o computador em casa.\r\nTem interesse na área de portaria e não tem participado de outros processos seletivos no momento. Deseja conciliar o trabalho com o Uber nos dias de folga, mas pretende rodar menos.\r\nO candidato se descreve como atencioso, ágil, e garante que a empresa pode contar com sua pontualidade e honestidade. Também possui disponibilidade para realizar horas extras quando necessário.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

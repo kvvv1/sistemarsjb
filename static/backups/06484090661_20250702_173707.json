@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19164"
+    ],
+    "nome_completo": [
+        "CLEIDE JESUS JANUARIO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30260270"
+    ],
+    "endereco": [
+        "Avenida Mem de Sá"
+    ],
+    "numero": [
+        "2057"
+    ],
+    "complemento": [
+        "BLOCO 4 APT 101"
+    ],
+    "bairro": [
+        "Santa Efigênia"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99411-6916"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Nova Lima"
+    ],
+    "data_nasc": [
+        "1976-11-18"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06484090661"
+    ],
+    "cursos_realizados": [
+        "CURSO DE TST- PRESENCIAL SEG, QUARTA E SEXTA DE 18H AS 21H."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARAUJO"
+    ],
+    "funcao1": [
+        "OP DE CAIXA-04/2025-06/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSSAO POIS NAO SE ADAPTOU AO ATENDIMENTO AO PUBLICO."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "ATENDIMENTO NO CAIXA"
+    ],
+    "empresa2": [
+        "EDIFICIO JULIA PEREIRA"
+    ],
+    "funcao2": [
+        "ASG-08/2023-10/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "CONVERSOU PARA SER DEMITIDA POIS O HORARIO DE TRABALHO ERA DE 9H AS 18H E ELA COMECOU O CURSO DE TST."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA MANUAL APENAS, NAO BATIA MAQUINA;\r\nLIMPEZA DE HALL, PORTARIA."
+    ],
+    "empresa3": [
+        "DANIELA- CASA DE FAMILIA"
+    ],
+    "funcao3": [
+        "DOMESTICA-2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A FAMILIA DECIDIU DESLIGA-LA POIS FICAVAM ENTRE BETIM E BH SEMPRE ENTAO NAO ESTAVAM PRECISANDO DOS SERVICOS."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\n3 FILHOS (21,16,14);\r\nMORA COM OS FILHOS E O NOIVO;\r\nTRATA CEROTOCONE HÁ ALGUNS ANOS POIS FEZ TRANSPLANTE E FAZ UMA CONSULTA NO MEDICO A CADA 3 MESES- MAS NAO TOMA NENHUMA MEDICACAO E NAO TEM NENHUMA COMPLICACAO;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nENTREVISTADA PARA HIGH LINE COM JEFFE\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

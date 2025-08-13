@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18582"
+    ],
+    "curriculo": [
+        "MARIO LUCIO GARCIA.pdf"
+    ],
+    "nome_completo": [
+        "MARIO LUCIO GARCIA "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "33145360"
+    ],
+    "endereco": [
+        "Rua José Cândido Murta"
+    ],
+    "numero": [
+        "370"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Maria Antonieta Mello Azevedo (São Benedito)"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 92000-2651"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Iapu"
+    ],
+    "data_nasc": [
+        "1965-01-21"
+    ],
+    "idade": [
+        "60"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "61404365672"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SERPA- TRABALHOU NO D'GRANEL"
+    ],
+    "funcao1": [
+        "VIGIA- 06/2022-02/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE CONTRATO"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ENTRADA E SAIDA DE FUNCIONARIOS E VEICULOS;\r\nREGISTRO MANUAL;\r\n"
+    ],
+    "empresa2": [
+        "TBI- TRABALHOU EM VARIOS SETORES: SHOPPING, ESCOLA E BANCO"
+    ],
+    "funcao2": [
+        "VIGILANTE- 08/2015-08/2018"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITACAO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "VIGILANCIA E RONDAS;\r\nERA NOTURNO"
+    ],
+    "empresa3": [
+        "LOGIGUARDA"
+    ],
+    "funcao3": [
+        "PORTEIRO-10/2012-12/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A QUEBRA DE CONTRATO COM O DETRAN."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "CONTROLE DE ENTRADA E SAIDA DE VEICULOS NO PATIO DO DETRAN."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nMORA COM A COMPANHEIRA- NAO É CASADO;\r\n2 FILHOS (35,36);\r\nDESDE 2023 ESTA TRABALHANDO SEM REGISTRO NA CLT;\r\nPREFERENCIA 12X36 NOTURNO;\r\nDISPONIVEL PARA DOBRAS;\r\nDARIA PARA PORTARIA OSTENSIVA- PERFIL MAIS SIMPLES, SEM INFORMÁTICA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12448"
+    ],
+    "nome_completo": [
+        " SANDRA RAMALHO DE JESUS DA SILVA FELIPE"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31560200"
+    ],
+    "endereco": [
+        "1212"
+    ],
+    "numero": [
+        "Avenida Deputado Anuar Menhen"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "SANTA AMÉLIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98777-0922"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1981-07-22"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05081442640"
+    ],
+    "cursos_realizados": [
+        "INFO:  INTERMEDIARIO - FAZER IDENTIFICAÇÃO.   WORD, EXCEL, EMAIL.  AGENDAMENTO. "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "ESTA PRESTANDO SERVIÇO PRO GRUPO TAREFA. "
+    ],
+    "empresa1": [
+        "ONCOMED"
+    ],
+    "funcao1": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PROBLEMA FAMILIAR. "
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO - FAZIA CADASTRO NA PORTARIA E IMPRIMIA ETIQUETA\r\nPRIMEIRO ATENDIMENTO  - ORIENTAÇÕES"
+    ],
+    "empresa2": [
+        "GRUPO MV"
+    ],
+    "funcao2": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU O DESLIGAMENTO POIS PASSOU A SER INVIÁVEL O DESLOCAMENTO. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ACESSO DE VISITANTE FUNCIONÁRIO ENTREGA DE CAMIÃO \r\nRESPONDIA E-MAIL\r\nRECEBIMENTO DE ENCOMENDAS "
+    ],
+    "empresa3": [
+        "ROCHE"
+    ],
+    "funcao3": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DEMITIDA A PEDIDO DO CLIENTE - ACREDITA QUE FOI REFERENTE A MUDANÇA DO PERFIL DE ATENDIMENTO QUE O CLIENTE QUERIA. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "CONTROLE DE ACESSO\r\nRECEBIMENTO DE CORRESPONDÊNCIAS\r\nRECEBER VISITANTE\r\n"
+    ],
+    "observacoes": [
+        "MORA COM O MARIDO E DUAS FILHAS ( 20 E 22 ANOS)\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS ATE O SETOR. \r\nPARECE NÃO SER ADAPTA A MUDANÇAS \r\nPONTO POSITIVO: COMPROMETIDA\r\nPONTO NEGATIVO: ANSIEDADE.\r\nHOBBY:  GOSTA DE LER - A SÍNDROME DA BOAZINHA.\r\nTEM INTERESSE EM VAGA DE MENSAGEIRO. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

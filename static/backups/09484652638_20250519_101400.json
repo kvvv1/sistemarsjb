@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO,PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "14018"
+    ],
+    "nome_completo": [
+        "SAMUEL MORENO DE FREITAS LIMA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "119"
+    ],
+    "numero": [
+        "RUA DONA MARIA DAS DORES"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "CONJUNTO CRISTINA "
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98455-4146"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1989-09-22"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09484652638"
+    ],
+    "cursos_realizados": [
+        "SERVIÇOS SOCIAL\r\nINFO: AVANÇADO  - FORMATAÇÃO. \r\nCNH : A\r\nHIDRAULICA E ELETRICA: PEQUENOS REPAROS. "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GRUPO DELTA"
+    ],
+    "funcao1": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU PRA SER MANDADO EMBORA PELA FALTA DE MATERIAL PRA TRABALHAR"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPAVA PISCINA\r\nGESTÃO DE EQUIPE ( 6 PESSOAS)\r\nRONDAS\r\nTIRAVA HORÁRIO DE ALMOÇO DA PORTARIA "
+    ],
+    "empresa2": [
+        "GRUPO APEA"
+    ],
+    "funcao2": [
+        "VIGIA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "REDUÇAÕ DE CUSTO"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "RONDAS DE HORA EM HORA\r\n"
+    ],
+    "empresa3": [
+        "PIL"
+    ],
+    "funcao3": [
+        "VIGIA"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A MÃE E TEM DOIS FILHOS ( 13 E 9 ANOS)\r\nPONTO POSITIVO: ORGANIZAÇÃO\r\nPONTO NEGATIVO: SISTEMÁTICO.\r\nHOBBY: JOGAR"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "Ja está trabalhand"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

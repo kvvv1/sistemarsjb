@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "661"
+    ],
+    "nome_completo": [
+        "JAIR DOS SANTOS JUNIOR "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31330000"
+    ],
+    "endereco": [
+        "AVENIDA ALTAMIRO AVELINO SOARES"
+    ],
+    "numero": [
+        "210"
+    ],
+    "complemento": [
+        "203"
+    ],
+    "bairro": [
+        "CASTELO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98894-4336"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Vespasiano"
+    ],
+    "data_nasc": [
+        "1978-07-30"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        " "
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04194722663"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "C&A"
+    ],
+    "funcao1": [
+        "Fiscal"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "5"
+    ],
+    "motivo_saida1": [
+        "foi contratado para trabalhar até as 22, mas estava prestando serviço até 00:00 01:00 por se tratar de shop"
+    ],
+    "salario1": [
+        "None"
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        "Skacth"
+    ],
+    "funcao2": [
+        "Vendendor"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "foi dispensado"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "Ima"
+    ],
+    "funcao3": [
+        "Aux administrativo"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "pediu demissão"
+    ],
+    "salario3": [
+        "R$ 1.999,00"
+    ],
+    "atividades_empresa3": [
+        "Emitia nota, entrada de nota de mercadoria, nota de serviços. "
+    ],
+    "observacoes": [
+        "TEM UNIÃO ESTÁVEL. \r\n\r\n\r\n\r\nPonto positivo: pontualidade\r\n\r\nPonto negativo: ansiedade\r\n\r\n\r\n\r\nde acordo com salário.\r\n\r\n\r\n\r\naté o inovatto (5033 + 4113)\r\n\r\n\r\n\r\ntem boa aparência, boa comunicação."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

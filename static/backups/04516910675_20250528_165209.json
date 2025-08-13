@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8940"
+    ],
+    "nome_completo": [
+        "ALEXANDER DE SOUZA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        " 31545170"
+    ],
+    "endereco": [
+        "152"
+    ],
+    "numero": [
+        "Rua Carlos Lacerda"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "TREVO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99633-6134"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1970-11-25"
+    ],
+    "idade": [
+        "54"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04516910675"
+    ],
+    "cursos_realizados": [
+        "CURSO ZELADOR E PORTARIA - PRIME\r\nINFO: BASICO "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SANTA CLARA - 2023"
+    ],
+    "funcao1": [
+        "PEDREIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ENTROU SABENDO QUE FICARIA SÓ 6 MESES"
+    ],
+    "salario1": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa1": [
+        "MANUTENÇÃO PREDIAL\r\nALVENARIA\r\nPINTURA\r\nHIDRÁULICA"
+    ],
+    "empresa2": [
+        "MINAS GUARDA"
+    ],
+    "funcao2": [
+        "MONITORAMENTO"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FOI DEMITIDO POR QUE A EMPRESA ESTAVA FALINDO"
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "ABERTURA DE DE LOJA\r\nCONTROLE DE ENTRADA E SAÍDA DE FUNCIONÁRIOS\r\nMONITORAMENTO "
+    ],
+    "empresa3": [
+        "JK"
+    ],
+    "funcao3": [
+        "ACESSORISTA"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "RECEBEU UMA PROPOSTA DO MINAS GUARDA"
+    ],
+    "salario3": [
+        "R$ 1.400,00"
+    ],
+    "atividades_empresa3": [
+        "OPERAVA O ELEVADOR"
+    ],
+    "observacoes": [
+        "MORA COM UMA COMPANHEIRA , TEM FILHOS (24, 36 E 38 ANOS)\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ONIBUS\r\nESTA A 1 ANO DESEMPREGO.\r\nPONTO POSITIVO: HONESTIDADE\r\nPONTO NEGATIVO: DAR MAIS ATENÇÃO A ESPOSA. \r\nHOBBY: MEXER COM ELETRONICOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

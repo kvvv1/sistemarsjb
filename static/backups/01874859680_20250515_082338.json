@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "ESTER FIRMINO FERREIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30230000"
+    ],
+    "endereco": [
+        "Rua Nossa Senhora de Fátima"
+    ],
+    "numero": [
+        "1991"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 9222-8944"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1996-07-09"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "AGUA SANITARIA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01874859680"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "NATASHA MENDES ROCHA DE FARIA 03/05/2024 -07/01/2025"
+    ],
+    "funcao1": [
+        "BABA/ DOMESTICA "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, ACORDO PROBLEMAS PESSOAIS/ ALEGA QUE JA FOI RESOLVIDO "
+    ],
+    "salario1": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa1": [
+        "Cuidar de uma criança de 7 anos\r\nOrganizar atividades recreativas\r\nPlanejar refeições, preparar comida e/ ou alimentar as crianças\r\nDar banho em bebês e supervisionar o banho de crianças\r\nARRUMAVA A CASA NA PARTE DA TARDE "
+    ],
+    "empresa2": [
+        "Rodrigo Rocha 16/05/2022-15/12/2023 "
+    ],
+    "funcao2": [
+        "BABA "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDA, A FAMILIA MUDOU PARA IPATINGA "
+    ],
+    "salario2": [
+        "R$ 1.416,44"
+    ],
+    "atividades_empresa2": [
+        "Organizar atividades recreativas\r\nPlanejar refeições, preparar comida e/ ou alimentar as crianças\r\nDar banho em bebês e supervisionar o banho de crianças"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES PELA AMIGA QUE A CUNHADA TRABALHA NA JB \r\nDESEMPREGADA- 3 MESES\r\n1 VEZ QUE TERIA EXPERIENCIA NA AREA \r\nVAI FAZER ENCEJA PARA COMPLETAR O ENSINO MEDIO \r\nDISPONIBILIDADE PARA INICIO IMEDIATO,\r\nSEM LIMITAÇÃO NO JOELHO OU COLUNA QUE IMPOSSIBILITA FAZER LIMPEZAS PESADAS \r\nSUBIR ESCADAS, PEGAR ELEVADOR E TRANQUILO "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CONVIDADA PARA ETAPA COM GESTOR DIA 14/05 MAS NAO TEM INTERESSE POIS JA ESTA TRABALHANDO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

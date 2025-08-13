@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19382"
+    ],
+    "nome_completo": [
+        "JOSE NIVALDO BATISTA SANTOS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32180-290"
+    ],
+    "endereco": [
+        "Rua Laudelina Castorina"
+    ],
+    "numero": [
+        "407"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Tijuca"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 99861-2485"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        ""
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1956-05-13"
+    ],
+    "idade": [
+        "69"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "30052874672"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "SACOLEIRO- VENDE ROUPA JUNTO COM A ESPOSA "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- CONFIARE "
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, PERDA DE SETOR E MANDOU TODO MUNDO EMBORA A NOVA EMPRESA NÃO QUIS CONTRATAR NINGUEM "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CONDOMINIO  13 BLOCOS - 4 ANDAR CADA BLOCO\r\nCONTROLE DE ACESSO - MANUAL\r\nABRIR PORTÃO PARA PEDESTRE E VEICULOS.\r\nENTREGA DE IFOOD- LIGAVA PARA O RAMAL\r\nENCOMENDAS- PROTOCOLAVA E INFORMAVA O MORADOR "
+    ],
+    "empresa2": [
+        "SR E SOLUÇÕES "
+    ],
+    "funcao2": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "EMPRESA ABRIU FALENCIA"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES-  A FILHA E SINDICA ALIRIA EMANUELLA DO CONDOMINIO SAN MARINO. \r\nDESEMPREGADO- \r\nAPOSENTADO- 2017- TRABALHOU 40 ANOS DE VIGILANTE ARMADO \r\nJA TRABALHOU COMO PORTEIRO 2 ANOS. \r\n2 FILHOS-  TODOS MAIORES "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

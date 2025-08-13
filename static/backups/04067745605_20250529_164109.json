@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7587"
+    ],
+    "nome_completo": [
+        "ANDREZA APARECIDA MAGALHAES SENHORINI "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30270420"
+    ],
+    "endereco": [
+        "163"
+    ],
+    "numero": [
+        "RUA JOAQUIM ZENIR LEITE"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "PARAISO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98447-5635"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1980-07-30"
+    ],
+    "idade": [
+        "44"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04067745605"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARTEBRILHO MULTSERVICOS- TRABALHA NO HOSPITAL CELIO DE CASTRO"
+    ],
+    "funcao1": [
+        "RECEPCIONISTA- 03/06/2020- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "TEM INTERESSE DE CONCILIAR, MAS AO EXPLICAR QUE NÃO SERIA POSSÍVEL CONCILIAR ELE DISSE QUE TEM INTERESSE EM SE DESLIGAR DA ARTE BRILHO POIS NAO ESTA SE ADAPTANDO A NOVA GESTÃO DO HOSPITAL."
+    ],
+    "salario1": [
+        "R$ 2.830,97"
+    ],
+    "atividades_empresa1": [
+        "INTERNAMENTO DE PACIENTES;\r\nACOLHIMENTO A FAMILIA;\r\nAMBULATÓRIO E ACOMPANHAMENTO DE ALTA;\r\nCADASTRO E RELATÓRIOS SÃO LANÇADOS PELO COMPUTADOR."
+    ],
+    "empresa2": [
+        "UNIMED BELO HORIZONTE"
+    ],
+    "funcao2": [
+        "AUX DE ATENDIMENTO AO CLIENTE-05/2024-11/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO DEVIDO A GESTAO DO HOSPITAL NAO DAR AUTONOMIA AOS COLABORADORES."
+    ],
+    "salario2": [
+        "R$ 1.441,41"
+    ],
+    "atividades_empresa2": [
+        "LANÇAMENTO DE PACIENTE E PASSAR CONSULTA PARA O PRONTO ATENDIMENTO;\r\nRECEPÇÃO DOS PACIENTES."
+    ],
+    "empresa3": [
+        "ATUAL SERVICE"
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS-11/2018-06/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONÁRIA; NUNCA FEZ ENTREVISTA NA JB;\r\n1 FILHO (26 ANOS)\r\nMORA SOZINHA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nFOI QUESTIONADA DEVIDO A DIFERENÇA SALARIAL DE PORTARIA PARA A VAGA QUE ELA ESTA ATUALMENTE E ELA DISSE QUE NAO TEM PROBLEMA COM ISSO, POSSUI INTERESSE TANTO PARA PORTARIA QUANTO PARA RECEPÇÃO.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1532"
+    ],
+    "nome_completo": [
+        "REINALDO DE JESUS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30285320"
+    ],
+    "endereco": [
+        "RUA GENERAL OSÓRIO"
+    ],
+    "numero": [
+        "1470"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "VERA CRUZ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99172-7374"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1977-08-15"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00764057618"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "EDIFICIO JULIANA "
+    ],
+    "funcao1": [
+        "PORTEIRO NOTURNO / 02/2016-11/2019"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE FOI TRANSFERIDO PARA O DIA E COM ISSO PEDIU DESLIGAMENTO, POIS SÓ PODE TRABALHAR A NOITE. "
+    ],
+    "salario1": [
+        "R$ 1.399,47"
+    ],
+    "atividades_empresa1": [
+        "12x36 Noturno - Cond Residencial - Bairro: Floresta / Controle de entrada e saída, ronda, liberação de motoboy para fazer entregas nos apartamentos, notificações. / Portaria Manual / "
+    ],
+    "empresa2": [
+        "MUNICIPIO DE BELO HORIZONTE"
+    ],
+    "funcao2": [
+        "AGENTE DE COMBATE A ENDEMIAS"
+    ],
+    "tempo_permanencia2_anos": [
+        "15"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "None"
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "12x36 - Noturno / Entrou em 2008. Fiscalização de produtos, cadastrar usuários usuários.  "
+    ],
+    "empresa3": [
+        "PLANTÃO SERVIÇOS "
+    ],
+    "funcao3": [
+        "VIGILANTE / 09/2008-08/2009"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "ALEGA PERDA DE SETOR. "
+    ],
+    "salario3": [
+        "R$ 987,34"
+    ],
+    "atividades_empresa3": [
+        "SEASA / Ronda de moto, inibição de furtos, notificações. "
+    ],
+    "observacoes": [
+        "/ PESQUISA OK\r\n/ SOMENTE NOTURNO\r\n/FILHOS 2 (7, 16) \r\n/MORA COM ESPOSA E 2 FILHOS \r\n/ATUALMENTE TRABALHA? SIM, INTENÇÃO DE SAIR \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VEICULO PRÓPRIO \r\n/ INFORMATICA BASICA: NÃO TEM O HABITO DE UTILIZAR. \r\nTRABALHA COM CONTRATO-  ASSOCIAÇÃO, ESTA COMO VIGIA NO LOCAL TERMINA AGORA DIA 09/07- TEVE A DURAÇÃO DE 6 MESES. \r\nMORA COM 2 FILHOS (1"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

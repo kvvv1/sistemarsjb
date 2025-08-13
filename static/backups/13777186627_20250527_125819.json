@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13095"
+    ],
+    "nome_completo": [
+        "ARTHUR RODRIGUES DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31985150"
+    ],
+    "endereco": [
+        "190"
+    ],
+    "numero": [
+        "Rua Pedra Negra"
+    ],
+    "complemento": [
+        "CASA 2"
+    ],
+    "bairro": [
+        "DOM SILVÉRIO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97147-5573"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "2005-11-04"
+    ],
+    "idade": [
+        "19"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13777186627"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "TORA RECINTOS ALFANGEDADOS"
+    ],
+    "funcao1": [
+        "AJUANTE ADUANEIRO- 09/2024-11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA SER DESLIGADO POIS O DESLOCAMENTO ESTAVA MUITO DISTANTE DA SUA CASA."
+    ],
+    "salario1": [
+        "R$ 1.723,51"
+    ],
+    "atividades_empresa1": [
+        "CARGA E DESCARGA DE CAMINHÃO;\r\n"
+    ],
+    "empresa2": [
+        "LENARDE TRANSPORTE"
+    ],
+    "funcao2": [
+        "AJUDANTE DE ELETRICISTA- 07/2024-08/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO, NAO SOUBE O MOTIVO"
+    ],
+    "salario2": [
+        "R$ 1.534,95"
+    ],
+    "atividades_empresa2": [
+        "MANUTENÇÃO DE CAMINHÃO- PARTE ELETRICA."
+    ],
+    "empresa3": [
+        "S&M TRANSPORTES S.A"
+    ],
+    "funcao3": [
+        "AUX ELETRICA- 12/2023-13/03/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO PARA CONSEGUIR TERMINAR SEUS ESTUDOS."
+    ],
+    "salario3": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa3": [
+        "MANUTENÇÃO DA PARTE ELÉTRICA DE ONIBUS."
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIO; NUNCA FEZ ENTREVISTA NA JB;\r\nMORA COM A MÃE, PAI E IRMÃO;\r\nSEM PERFIL PARA VAGAS DE PORTARIA;\r\nSEM ESTABILIDADE NAS ULTIMAS EXPERIENICAS;\r\nATUALMENTE ESTA TIRANDO CNH, MAS NAO ESTA ESTUDANDO, JA SE FORMOU NO ENSINO MÉDIO;\r\nNAO TEM INTERESSE EM VAGAS DE JOVEM APRENDIZ;"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO SEM ESTABILIDADE, COMUNICAÇÃO RUIM."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

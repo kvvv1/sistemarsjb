@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1247"
+    ],
+    "nome_completo": [
+        "FERNANDO SANTOS FERREIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30512430"
+    ],
+    "endereco": [
+        "RUA JOAO PIRES"
+    ],
+    "numero": [
+        "379"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "NOVA GAMELEIRA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99199-3729"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1984-08-08"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07161466652"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "NÃO SE APLICA. "
+    ],
+    "empresa1": [
+        "MINAS GERAIS "
+    ],
+    "funcao1": [
+        "ZELADOR- 08/2024-10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE FOI DISPENSADO, NAO SOUBE O MOTIVO."
+    ],
+    "salario1": [
+        "None"
+    ],
+    "atividades_empresa1": [
+        "Varria, pequenos reparos, batia maquina. "
+    ],
+    "empresa2": [
+        "ANJOS DA GUARDA"
+    ],
+    "funcao2": [
+        "PORTEIRO - 10/2023-08/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITACAO."
+    ],
+    "salario2": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa2": [
+        "TRABALHOU EM HOSPITAL;\r\nFAZIA O CONTROLE DE ENTRADA E SAIDA DE PACIENTES;\r\nDAVA BAIXA NO SISTEMA DE SAIDA DE PACIENTES;\r\nGERAVA SENHAS.\r\n"
+    ],
+    "empresa3": [
+        "INOVA SERVIÇO- TRABALHOU EM CONDOMINIO"
+    ],
+    "funcao3": [
+        "PORTEIRO -03/2018-05/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO, DEVIDO A PERCA DE LICITACAO."
+    ],
+    "salario3": [
+        "R$ 1.352,34"
+    ],
+    "atividades_empresa3": [
+        "CONTROLE DE ACESSO;\r\nREGISTRO PELO SISTEMA;\r\nZELAVA PELO PATRIMONIO;\r\nENTRADA E SAIDA DE MORADORES;\r\nPROTOCOLAVA MERCADORIAS."
+    ],
+    "observacoes": [
+        "VEIO POR RECOMENDACAO DE UM CONHECIDO; JA REALIZOU ENTREVISTA NA JB MAS NAO FOI CHAMADO PARA VAGA;\r\nMORA SOZINHO;\r\nNAO TEM FILHOS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS \r\n\r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n\r\n/TEM VEÍCULO PRÓPRIO? MOTO  \r\n\r\n\r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

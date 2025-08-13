@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "cpf": [
+        "37335128803"
+    ],
+    "recrutador": [
+        "Wilson Monteiro"
+    ],
+    "registro_id": [
+        "17462"
+    ],
+    "name": [
+        "JEFFERSON CONCEICAO RODRIGUES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34580320"
+    ],
+    "endereco": [
+        "RUA MONTES CLAROS"
+    ],
+    "numero": [
+        "268"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "SÃO JOSÉ"
+    ],
+    "cidade": [
+        "SABARÁ"
+    ],
+    "telefone": [
+        "(31) 99206-2284"
+    ],
+    "email": [
+        "jeffersoncrodrgus2303@gmail.com"
+    ],
+    "estado_nasc": [
+        "SP"
+    ],
+    "cidade_nasc": [
+        "DIADEMA"
+    ],
+    "data_nasc": [
+        "1987-05-23"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        "INF: WORD, DIGITAÇÃO E EXCEL."
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COND JARDIM DO LUXEMBURGO - CONSERVADORA CASA"
+    ],
+    "funcao1": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ENTROU PARA COBRIR FERIAS"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ACESSO DE PESSOAS (ENTRADA E SAÍDA)\r\nRECEBER ENCOMENDAS E PEDIDOS\r\nZELAR PELO PATRIMÔNIO"
+    ],
+    "empresa2": [
+        "SANTA CASA DE MISERICORDIA"
+    ],
+    "funcao2": [
+        "RECPICIONISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FEZ UM ACORDO, POR QUE FOI TRANSFERIDO PARA A NOITE, E DEPOIS QUERIAM VOLTAR ELE PARA O DIA, COM ISSO HAVERIA REDUÇÃO DE SALARIO E AUMENTO NAS ATIVIDADES"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "CADASTRO DE PACIENTE E ACOMPANHANTE \r\nVISITA E CONTROLE DE FUNCIONARIOS"
+    ],
+    "empresa3": [
+        "SAGRADA FAMILIA PANIFICADORA"
+    ],
+    "funcao3": [
+        "ATENTENDE"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "10"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A PADARIA DEIXOU TE ABRIR NO TURNO NOTURNO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "ATENDIA CLIENTE E ZELAVA PELO PATRIMONIO"
+    ],
+    "observacoes": [
+        "MORA SOZINHO E TEM UMA FILHA DE 15 ANOS.\r\nTEM INTERESSE EM VAGA DE FERISTE E APOIO\r\nPONTO POSITIVO: APRENDE RÁPIDO\r\nPONTO NEGATIVO: É FECHADO.\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

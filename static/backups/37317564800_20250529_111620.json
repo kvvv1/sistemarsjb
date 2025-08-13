@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18742"
+    ],
+    "nome_completo": [
+        "JAILSON ALVES DE ARAUJO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32807330"
+    ],
+    "endereco": [
+        "Rua Xexênia"
+    ],
+    "numero": [
+        "39"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Recanto Verde"
+    ],
+    "cidade": [
+        "Esmeraldas"
+    ],
+    "telefone": [
+        "(31) 98200-0154"
+    ],
+    "email": [
+        "jsnlgxpower@gmail.com"
+    ],
+    "estado_nasc": [
+        "CE"
+    ],
+    "cidade_nasc": [
+        "Acopiara"
+    ],
+    "data_nasc": [
+        "1986-07-08"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "37317564800"
+    ],
+    "cursos_realizados": [
+        "Info: intermediário - email, excel, word.\r\nCurso de porteiro\r\n "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Resolve"
+    ],
+    "funcao1": [
+        "Vigia"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Foi desligado por que o supervisor queria que ele mudasse de plantão e ele não quis. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "vistoria em veiculo\r\ncontrole de crachá\r\nronda senior\r\natendimento ao público.\r\n"
+    ],
+    "empresa2": [
+        "Liderança"
+    ],
+    "funcao2": [
+        "Vigia"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "perdeu o setor para a resolve"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "vistoria em veiculo\r\ncontrole de crachá\r\nronda senior\r\natendimento ao público.\r\n"
+    ],
+    "empresa3": [
+        "GRS"
+    ],
+    "funcao3": [
+        "Vigia"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "perdeu o setor para a liderança "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        ""
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

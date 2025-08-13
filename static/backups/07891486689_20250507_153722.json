@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "nome_completo": [
+        "DEIZE PEREIRA DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31995150"
+    ],
+    "endereco": [
+        "Rua João Lemos"
+    ],
+    "numero": [
+        "370"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "Acaiaca"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98213-2261"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1987-02-25"
+    ],
+    "idade": [
+        "38"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07891486689"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GPS- TRABALHOU EM UMA CONCESSIONÁRIA"
+    ],
+    "funcao1": [
+        "ASG-02/01/2025-01/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU PARA ENCERRAR NO PERIODO DE EXPERIENCIA POIS O SETOR ERA EM NOVA LIMA E FICAVA MUITO DISTANTE PARA ELA."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE PAREDE, PISOS, BANHEIROS."
+    ],
+    "empresa2": [
+        "CARLOS ROCHA"
+    ],
+    "funcao2": [
+        "EMPREGADA DOMÉSTICA- 06/2024-07/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS A MÃE ADOECEU E ELA PRECISOU CUIDAR DA MÃE."
+    ],
+    "salario2": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa2": [
+        "LAVAR, PASSAR E COZINHAR."
+    ],
+    "empresa3": [
+        "REGIS CHAGAS"
+    ],
+    "funcao3": [
+        "DOMESTICA-12/2023-01/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO DEVIDO A DISTANCIA POIS TRABALHAVA EM NOVA LIMA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "LAVAR, PASSAR E COZINHAR."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (19,14);\r\nMORA COM OS 2 FILHOS E SEU TIO;\r\nFUMA 2 A 3 CIGARROS POR DIA;\r\nOUTRAS EXPERIENCIAS: CARLOS ROCHA: 10/2018-02/2023- 4 ANOS E 04 MESES- DOMESTICA- FOI DESLIGADA POIS A FAMILIA NAO PRECISARIA MAIS DELA;\r\nTANIA BARBOSA- DOMESTICA-08/2012-01/2017- 4 ANOS E 5 MESES;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nTEM INTERESSE DE TER UMA ESTABILIDADE NA EMPRESA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDESLOCAMENTO DE ONIBUS, ATÉ 1 HORA E 30 É OK PARA ELA.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

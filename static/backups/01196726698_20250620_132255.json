@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO PAMPULHA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "760"
+    ],
+    "nome_completo": [
+        "MOISES DA ROCHA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30285120"
+    ],
+    "endereco": [
+        "RUA CARAVELAS"
+    ],
+    "numero": [
+        "1175"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "VERA CRUZ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98956-6353"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1981-06-26"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01196726698"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "SANTA CASA - RECEPCIONISTA \r\n\r\n09/2016-04/2018\r\n\r\nSaída: Oportunidade no anjos da guarda. "
+    ],
+    "empresa1": [
+        "IMPACTO "
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "07/2021-atualmente / Alega que deseja sair devido a falta de oportunidade, está sem setor "
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        "Setor: Condomínio Residencial e Comercial (Julio Cruz, Montreal) / Portaria informatizada / Porteiro Diurno "
+    ],
+    "empresa2": [
+        "SEMPER "
+    ],
+    "funcao2": [
+        "RECEPCIONISTA / PORTARIA "
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "03/2021-06/2021 / Alega que saiu devido ao salário baixo "
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "Recepcionava, ficha de paciente. "
+    ],
+    "empresa3": [
+        "ANJOS DA GUARDA SERVIÇOS "
+    ],
+    "funcao3": [
+        "VIGIA "
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "03/2018-04/2020 - Alega que ficou sem setor, inicio de pandemia, foi desligado. "
+    ],
+    "salario3": [
+        "R$ 1.520,90"
+    ],
+    "atividades_empresa3": [
+        "Serviço de portaria em uma obra. "
+    ],
+    "observacoes": [
+        "/FILHOS 1: 18 \r\n\r\n/MORA COM ESPOSA E FILHO \r\n\r\n/ATUALMENTE TRABALHA? SIM, INTENÇÃO DE SAIR\r\n\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n\r\n/JÁ FOI FUNCIONÁRIO NA JB? SIM, 2009 (MUDOU DE CIDADE) \r\n\r\n/TEM VEÍCULO PRÓPRIO? VALE TRANSPORTE \r\n\r\n/ INFORMÁTICA BÁSICA: SISTEMA BYDOOR, NEXTIN\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

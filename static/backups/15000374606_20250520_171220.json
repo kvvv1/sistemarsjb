@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17907"
+    ],
+    "nome_completo": [
+        "ISMAEL ROMULO FONSECA SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30510830"
+    ],
+    "endereco": [
+        "Rua dos Eucalíptos"
+    ],
+    "numero": [
+        "37"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Nova Gameleira"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 9282-1733"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2002-04-20"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15000374606"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "EMPRESA DE CONSTRUCAO CIVIL-POLISERVICE- TRABALHA COMO MEIO OFICIAL- CONTRATO INTERMITENTE- NAO ASSINARAM A CARTEIRA DE TRABALHO DELE- APENAS ESTABELECERAM CONTRATO DE 6 MESES"
+    ],
+    "empresa1": [
+        "TS INFRAESTRUTURA"
+    ],
+    "funcao1": [
+        "AJUDANTE-07/2022-07/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A EMPRESA DECRETOU FALÊNCIA."
+    ],
+    "salario1": [
+        "R$ 1.400,00"
+    ],
+    "atividades_empresa1": [
+        "ERA AJUDANTE DE ELETRICISTA."
+    ],
+    "empresa2": [
+        "OECI S/A- TRABALHOU PARA A ODEBRETCH"
+    ],
+    "funcao2": [
+        "AJUDANTE- 09/2020-11/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A TÉRMINO DE CONTRATO NO SETOR QUE ELE ESTAVA."
+    ],
+    "salario2": [
+        "R$ 1.320,00"
+    ],
+    "atividades_empresa2": [
+        "OPERAVA BETONEIRA."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\nTEM EXPERIENCIA COM MANUTENCAO ELETRICA, HIDRAULICA E ALVENARIA, JA FEZ INSTALAÇÕES ELÉTRICAS, MANUTENÇÕES E REPAROS HIDRAULICOS DE BANHEIROS, JA FEZ PINTURAS E MANUTENÇÃO EM PORTÕES;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nTEM DISPONIBILIDADE PARA DOBRAS E HORAS EXTRAS;\r\nDE 2023 A 2024 TRABALHOU AUTONOMO COM SERVIÇOS DE MANUTENÇÃO, SEGUNDO ELE;\r\nINFORMÁTICA BÁSICA, SEGUNDO ELE TEM EXPERIENCIA COM EXCEL E WORD;\r\nNAO TEM EXPERIENCIA COMO ZELADOR, DEVE-SE AVALIAR JUNTO COM O GESTOR.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Mauro Raidan"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        "MUITO NOVO, POUCA EXPERIENCIA "
+    ]
+}

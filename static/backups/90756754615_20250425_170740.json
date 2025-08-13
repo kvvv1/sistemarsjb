@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "CLAUDIO DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31730640"
+    ],
+    "endereco": [
+        "RUA LOURIVAL CARNEIRO DE VASCONCELOS"
+    ],
+    "numero": [
+        "233"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "PLANALTO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99715-2551"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONGONHAS"
+    ],
+    "data_nasc": [
+        "1972-02-06"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "90756754615"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SOUZA LIMA"
+    ],
+    "funcao1": [
+        "VIGIA- 29/08/2024-12/03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A VAGA ERA APENAS PARA COBRIR FÉRIAS, ELE ALEGA QUE JA ENTROU SABENDO QUE FICARIA APENAS 7 MESES."
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        "TRABALHOU EM INDUSTRIA OU HOSPITAL- TRABALHOU NA UNIMED E NA TAMBASA ATACADISTA;\r\nANOTAVA PLACAS DE CAMINHOES PARA REGISTRAR ENTRADA E SAIDA."
+    ],
+    "empresa2": [
+        "SOCIEDADE MINEIRA DE CULTURA- PUC MINAS"
+    ],
+    "funcao2": [
+        "VIGIA- 03/06/2024-22/08/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS SURGIU A VAGA NA SOUZA LIMA."
+    ],
+    "salario2": [
+        "R$ 1.899,18"
+    ],
+    "atividades_empresa2": [
+        "FICAVA NA PORTARIA RECEBENDO ESTUDANTES E VISITANTES;\r\nRONDAS NOTURNAS;\r\nVIGILANCIA DO PREDIO."
+    ],
+    "empresa3": [
+        "IZABELA HENDRIX"
+    ],
+    "funcao3": [
+        "AGENTE DE SEGURANCA PATRIMONIAL- 06/2018-02/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS O IZABELA HENDRIX FOI COMPRADO PELA PUC."
+    ],
+    "salario3": [
+        "R$ 1.587,19"
+    ],
+    "atividades_empresa3": [
+        "FICAVA NA PORTARIA RECEBENDO ESTUDANTES E VISITANTES;\r\nRONDAS NOTURNAS;\r\nVIGILANCIA DO PREDIO."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\nTEM UNIAO ESTAVEL;\r\n1 FILHO (21 ANOS)\r\nMORA COM A ESPOSA E O FILHO;\r\nINFORMATICA BASICA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

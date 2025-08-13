@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "6544"
+    ],
+    "nome_completo": [
+        "ANDERSON LUIZ DE ALMEIDA TEODORO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31615460"
+    ],
+    "endereco": [
+        "45"
+    ],
+    "numero": [
+        "Rua Geralda Rodrigues da Costa"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "CENÁCULO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99159-4256"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1973-08-27"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PARA PRESSÃO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "98890085649"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SOUZA LIMA TERCEIRIZACOES LTDA- TRABALHA NA ARAUJO"
+    ],
+    "funcao1": [
+        "FISCAL DE LOJA- 17/06/2024 - ABERTO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTA COM INTERESSE DE SAIR, POIS TRABALHA 6X1 E DIURNO E TEM PREFERENCIA PELO NOTURNO."
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        "VIGILANCIA DA LOJA;\r\nFISCALIZAÇÃO E ABORDAGEM EM POSSIVEIS FURTOS E ROUBOS."
+    ],
+    "empresa2": [
+        "ESPARTA SEGURANCA LTDA-TRABALHAVA NO BANCO DO BRASIL/ SANTANDER/ CAIXA"
+    ],
+    "funcao2": [
+        "VIGILANTE- 24/08/2007 - 10/09/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "16"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO, SEM JUSTA CAUSA, MAS NAO SOUBE O MOTIVO."
+    ],
+    "salario2": [
+        "R$ 2.062,39"
+    ],
+    "atividades_empresa2": [
+        "VIGILANCIA DA LOJA;\r\nVIGILANCIA ARMADA;\r\nFISCALIZAÇÃO E ABORDAGEM EM POSSIVEIS FURTOS E ROUBOS;\r\nMONITORAMENTO CFTV."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NUNCA HAVIA FEITO ENTREVISTA NA JB;\r\nNAO É EX FUNCIONÁRIO;\r\nINDICADO POR WELLINGTON DA EQUIPE DO GILSON;\r\n1 FILHO (16 ANOS);\r\nMORA SOMENTE ELE E O FILHO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATO TEM PERFIL MAIS SIMPLES, INFORMÁTICA BÁSICA, SOUBE PREENCHER O EXEMPLO MAS TROCA O : POR ;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

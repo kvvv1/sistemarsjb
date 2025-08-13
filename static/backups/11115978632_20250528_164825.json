@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "6392"
+    ],
+    "nome_completo": [
+        "GUSTAVO RODRIGUES AUGUSTO DE BRITO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30720390"
+    ],
+    "endereco": [
+        "278"
+    ],
+    "numero": [
+        "Rua José do Patrocínio"
+    ],
+    "complemento": [
+        "201 - ALUGADO"
+    ],
+    "bairro": [
+        "PADRE EUSTÁQUIO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99064-3247"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1995-10-26"
+    ],
+    "idade": [
+        "29"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "BUPROPRIONA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11115978632"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE\r\nCURSO DE SEGURANÇA PESSOAL\r\nCURSO DE GRANDES EVENTOS\r\nINFORMATICA BASICA: WORD, EXEL. - 2 ANOS QUE NÃO MEXE NO COMPUTADOR. "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PRIME - 2024"
+    ],
+    "funcao1": [
+        "FISICAL DE LOJA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "45"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE FOI COBRIR FERIAS"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "TBI - 2020"
+    ],
+    "funcao2": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DEMITIDO POR QUE A EMPRESA IA MUDAR PRA SÃO PAULO"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PREFERE NOTURNO - POR QUESTÕES FINANCEIRAS - CONSEGUE FICAR A NOITE TODA ACORDADA. \r\nMORA COM OS PAIS E TEM UM FILHO. (4 ANOS)\r\nTEM UM MES QUE PAROU DE FUMAR. \r\nPONTO POSITIVO: COMUNICATIVO\r\nPONTO NEGATIVO: EXTRAPOLA NA PARTE DA CONVERSAR. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PRA VAGA. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

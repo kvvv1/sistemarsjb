@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "curriculo": [
+        "GISELE DA SILVA OLIVEIRA.pdf"
+    ],
+    "nome_completo": [
+        "GISELE DA SILVA OLIVEIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34585110"
+    ],
+    "endereco": [
+        "Rua Abaeté"
+    ],
+    "numero": [
+        "190"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Vila Rica"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 98860-9802"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1990-05-12"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11582719640"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "IMPACTO CONSERVADORA- TRABALHAVA EM CONDOMINIOS"
+    ],
+    "funcao1": [
+        "VIGIA- 23/10/2023-29/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS TIRARAM ELA DO CONDOMINIO COMO FIXA E COLOCARAM COMO APOIO."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "FAZIA RONDAS;\r\nCOBRIA ALMOCO E CAFÉ DO PORTEIRO;\r\nRECEBIA ENCOMENDAS E MERCADORIAS;\r\n"
+    ],
+    "empresa2": [
+        "VERDEMAR"
+    ],
+    "funcao2": [
+        "FISCAL- 11/2017-03/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POR MOTIVOS PESSOAIS, POIS ESTAVA DE LUTO NA FAMILIA."
+    ],
+    "salario2": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa2": [
+        "FISCAL DE PREVENCAO E PERDAS;\r\nCONTAGEM DE PRODUTOS DE RISCO;\r\nPERDAS DE PERECIVEIS;\r\nRONDAS."
+    ],
+    "empresa3": [
+        "ORGANIZACAO H.Z- LOJA DE ROUPA"
+    ],
+    "funcao3": [
+        "ATENDENTE- 03/2017-05/2017"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA, SEGUNDO ELA NAO SOUBE O MOTIVO MAS A LOJA DESLIGOU MUITAS ATENDENTES."
+    ],
+    "salario3": [
+        "R$ 1.094,14"
+    ],
+    "atividades_empresa3": [
+        "ATENDENTE DE CAIXA;\r\nATENDIA OS CLIENTES."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\nMORA COM A MÃE;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nOTIMO PERFIL DE ESTABILIDADE, ÓTIMA APRESENTACAO PESSOAL, BOA COMUNICACAO;\r\nPOSSUI INFORMÁTICA INTERMEDIÁRIA, ALEGA QUE ESTA HABITUADA A UTILIZAR O COMPUTADOR EM CASA E JA UTILIZOU EM CONDOMINIOS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

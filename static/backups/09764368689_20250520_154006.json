@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17723"
+    ],
+    "nome_completo": [
+        "TATIANA RODRIGUES DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31990460"
+    ],
+    "endereco": [
+        " rua vinte e quatro"
+    ],
+    "numero": [
+        "16"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Vista do Sol"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98598-5400"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1986-05-06"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09764368689"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SAMI CONSERVADORA"
+    ],
+    "funcao1": [
+        "ASG- 01/2025-04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS A EMPRESA NAO FAZIA OS PAGAMENTOS EM DIA."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE AREA EXTERNA HOSPITALAR."
+    ],
+    "empresa2": [
+        "LAVANDERIA"
+    ],
+    "funcao2": [
+        "AUXILIAR DE LAVANDERIA- 19/07/2022-12/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS ESTAVA DESGATADA DE TRABALHAR DE DOMINGO A DOMINGO."
+    ],
+    "salario2": [
+        "R$ 1.550,00"
+    ],
+    "atividades_empresa2": [
+        "DOBRAVA ROUPA;\r\nLAVAVA ROUPAS;\r\nMANUSEIO DOS EQUIPAMENTOS NA LAVANDERIA"
+    ],
+    "empresa3": [
+        "TUPI ANDAIMES"
+    ],
+    "funcao3": [
+        "FAXINEIRA- 27/09/2021-03/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS A EMPRESA ERA EM SABARÁ E ELA SE MUDOU PARA UM BAIRRO DE BH ENTAO O DESLOCAMENTO FICARIA MUITO LONGO."
+    ],
+    "salario3": [
+        "R$ 1.190,00"
+    ],
+    "atividades_empresa3": [
+        "LAVAVA BANHEIROS, COZINHA,  LIMPAVA CORREDORES E ESCRITORIOS."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n3 FILHOS (20,17,07);\r\nMORA COM O COMPANHEIRO E AS FILHAS;\r\nJA BATEU MAQUINA LAVA E SECA;\r\nDISPONIVEL PARA HORAS EXTRAS;\r\nOK PARA ELA ATÉ 2 ONIBUS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

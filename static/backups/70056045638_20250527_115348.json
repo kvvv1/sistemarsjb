@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12896"
+    ],
+    "nome_completo": [
+        "JAMILLY DE JESUS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30555270"
+    ],
+    "endereco": [
+        "105"
+    ],
+    "numero": [
+        "Rua do Grotão"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "HAVAÍ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98954-4372"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "2004-05-23"
+    ],
+    "idade": [
+        "21"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70056045638"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADO BH  (NÃO FOI CONFERIDO NA CTPS) "
+    ],
+    "funcao1": [
+        "OPERADORA DE CAIXA / 11/2023-04/2024 "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE O RELACIONAMENTO COM AS COLEGAS DE TRABALHO NÃO ERA BOM. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "ESTOQUISTA, FAZER DEVOLUÇÃO. / ESCALA:  06X1 - 12H AS 21H  "
+    ],
+    "empresa2": [
+        "CINEMARK BH SHOPPING "
+    ],
+    "funcao2": [
+        "ATENDENTE / 2023-2024 (NÃO FOI CONFERIDO NA CTPS) "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FEZ ACORDO, PARA IR PARA OUTRA EMPRESA. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LAVAR SALA, BILHETERIA, AREA DE PIPOCA, ATENDIMENTO AO CLIENTE / ESCALA: 6X1 "
+    ],
+    "empresa3": [
+        "MLFC COMERCIO DE ALIMENTOS - BOB'S (CONFIRMADO NA CTPS) "
+    ],
+    "funcao3": [
+        "ATENDENTE LANCHONETE / 08/2022-09/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE A UNIDADE DO BH SHOPPING FECHOU. "
+    ],
+    "salario3": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa3": [
+        "ATENDIMENTO AO CLIENTE, FAZIA SORVETE, SUPORTE AS DEMAIS AREAS, FECHAMENTO DA LOJO / LOCAL: BH SHOPPING "
+    ],
+    "observacoes": [
+        "/OUTRO NÚMERO PARA CONTATO: \r\n/FILHOS: 0 \r\n/MORA COM MÃE E IRMÃOS - CASA PRÓPRIA \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

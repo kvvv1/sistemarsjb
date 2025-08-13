@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1782"
+    ],
+    "nome_completo": [
+        "CLAUDINEY SOARES SARDIM "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "32050837"
+    ],
+    "endereco": [
+        "RUA J"
+    ],
+    "numero": [
+        "760"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "VILA NOVA ESPERANÇA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 97216-4831"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1974-04-21"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "89227948600"
+    ],
+    "cursos_realizados": [
+        "CURSANDO SUPERIOR EM CIÊNCIAS CONTÁBEIS"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "FL BRASIL"
+    ],
+    "funcao1": [
+        "AJUDANTE DE TRANSPORTE-03-11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A FALTA DE CARGAS, ESTAVA COM POUCA DEMANDA PARA ELE."
+    ],
+    "salario1": [
+        "R$ 1.610,00"
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        "LANCHES EMPRESARIAIS DONANA- PADARIA"
+    ],
+    "funcao2": [
+        "AUXILIAR DE PRODUÇÃO- 06/2021-05/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A PADARIA FECHOU"
+    ],
+    "salario2": [
+        "R$ 1.435,00"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "SUPERMERCADOS BH"
+    ],
+    "funcao3": [
+        "AUXILIAR DE AÇOUGUE"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "SAIU DEVIDO A ÉPOCA DA PANDEMIA NA ÉPOCA, FOI DESLIGADO."
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "VIU VAGAS NO FACEBOOK;\r\n\r\nNAO CONHECIA A JB; NUNCA FEZ ENTREVISTA ANTERIORMENTE;\r\n\r\n2 FILHOS (27, 25 ANOS);\r\n\r\nMORA SOZINHO;\r\n\r\nATÉ 2 ONIBUS DE DESLOCAMENTO PARA ELE É TRANQUILO;\r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PARA PORTARIA;\r\n\r\nCOMUNICAÇÃO RUIM, NAO DA PARA OUVIR BEM O QUE ELE FALA, A LINGUA PARECE SER PRESA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

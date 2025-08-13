@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17396"
+    ],
+    "nome_completo": [
+        "MARCO AURELIO CARDOSO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33925050"
+    ],
+    "endereco": [
+        "AVENIDA MARIA AZEVEDO COSTA"
+    ],
+    "numero": [
+        "1162"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "PEDRA BRANCA (JUSTINÓPOLIS)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 99156-1501"
+    ],
+    "email": [
+        "aureliomarco2807@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "data_nasc": [
+        "1987-07-23"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09953274673"
+    ],
+    "cursos_realizados": [
+        "INFO: NÃO TEM CONHECIMENTO\r\nHIDRÁULICA: TROCAR CANO E TORNEIRA\r\nELÉTRICA: TROCAR TOMADA E CHUVEIRO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EDIFICIO MAIAMI"
+    ],
+    "funcao1": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "6"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO - NÃO SABE O POR QUE"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPAVA A PORTARIA\r\nMOLHAVA AS PLANTA\r\nFAZIA PEQUENOS REPARO\r\nRECOLHIA LIXO"
+    ],
+    "empresa2": [
+        "ORGANIZAÇÕES GUALBERTO"
+    ],
+    "funcao2": [
+        "VENDEDOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO DEVIDO A CARGA HORARIA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ALLFRESH"
+    ],
+    "funcao3": [
+        "COMERCIAL"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "FICAVA PARADO NA PORTA SEM FAZER NADA."
+    ],
+    "observacoes": [
+        "MORA COM UMA COMPANHEIRA E TEM FILHOS (11, 8 E A COMPANHEIRA TA GRAVIDA)\r\nFUMA 3 CIGARROS POR DIA. \r\nPONTO POSITIVO: LIDA BEM COM AS PESSOAS\r\nPONTO NEGATIVO: NÃO SOUBE RESPONDER. \r\nINDICADO APENAS PARA VAGA DE MANUNTENÇÃO"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

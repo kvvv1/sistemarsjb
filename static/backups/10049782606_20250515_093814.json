@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "curriculo": [
+        "VIVIANE JOCASTA RODRIGUES MARTINS.pdf"
+    ],
+    "nome_completo": [
+        "VIVIANE JOCASTA RODRIGUES MARTINS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30550600"
+    ],
+    "endereco": [
+        "Rua Professor Rodrigo Agnelo Antunes"
+    ],
+    "numero": [
+        "200"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Salgado Filho"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99640-6228"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1990-06-08"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "TÉCNICO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10049782606"
+    ],
+    "cursos_realizados": [
+        "CURSO DE SEGUNDA DO TRABALHO- ESTUDA DE 18:40 AS 22H- FORMA EM 2025."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "2 ELETRO"
+    ],
+    "funcao1": [
+        "RECEPCIONISTA- 01/2024- 23/04/2025 (PERIODO CLT)"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA DEVIDO A REDUCAO DO QUADRO DE FUNCIONARIOS"
+    ],
+    "salario1": [
+        "R$ 2.500,00"
+    ],
+    "atividades_empresa1": [
+        "RECEPCAO NA PORTARIA;\r\nPREENCHIMENTO DE PLANILHA;\r\nRECEBIMENTO DE MERCADORIA;\r\nANEXAVA PEDIDOS NO SISTEMA."
+    ],
+    "empresa2": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao2": [
+        "OP DE CAIXA- 05/2023-08/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIR SURGIU A VAGA NA 2 ELETRO QUE RECEBERIA."
+    ],
+    "salario2": [
+        "R$ 1.550,00"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO NO CAIXA;"
+    ],
+    "empresa3": [
+        "SUPERNOSSO"
+    ],
+    "funcao3": [
+        "OP DE CAIXA- 12/2020-04/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS ESTAVA MUITO LONGE PARA ELA SE DESLOCAR."
+    ],
+    "salario3": [
+        "R$ 1.110,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\n1 FILHO (12 ANOS);\r\nMORA SOMENTE COM O FILHO;\r\nSEM QUESTOES DE SAUDE; SEM RESTRICAO COM TRABALHO PESADO;\r\nDISPONIBILIDADE APENAS PARA TRABALHAR EM HORARIO COMERCIAL, FIXO DE SEGUNDA A SEXTA;\r\nOUTRAS EXPERIENICAS: PADARIA DOCURA- 3 ANOS- COMO \r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

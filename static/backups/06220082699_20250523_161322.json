@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17537"
+    ],
+    "nome_completo": [
+        "DENIS GALDINO MOREIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32673476"
+    ],
+    "endereco": [
+        "RUA DE LONDRES"
+    ],
+    "numero": [
+        "82"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "DUQUE DE CAXIAS"
+    ],
+    "cidade": [
+        "BETIM"
+    ],
+    "telefone": [
+        "(31) 97176-4340"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1983-05-20"
+    ],
+    "idade": [
+        "42"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06220082699"
+    ],
+    "cursos_realizados": [
+        "CURSANDO TECNICO EM ELETROTECNICA."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ENGESCOM REFRIGERACAO E AR CONDICIONADO LTDA"
+    ],
+    "funcao1": [
+        "ELETRICISTA DE MANUTENCAO-06/01/2025 - 05/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, POIS O CONTRATO ERA PARA REFORMA TEMPORÁRIA, HAVIA CHANCE DE RENOVACAO, MAS NAO HAVIA MAIS SERVIÇO."
+    ],
+    "salario1": [
+        "R$ 2.013,00"
+    ],
+    "atividades_empresa1": [
+        "TROCA DE LAMPADAS, TOMASAS, DISJUNTOR."
+    ],
+    "empresa2": [
+        "SOUZA LIMA TERCEIRIZACOES LTDA- TRABALHAVA NA COCA COLA"
+    ],
+    "funcao2": [
+        "OFICIAL DE MANUTENÇÃO - 29/08/2022 - 02/01/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO,DEVIDO A PERCA DE CONTRATO COM A COCA COLA."
+    ],
+    "salario2": [
+        "R$ 2.205,77"
+    ],
+    "atividades_empresa2": [
+        "MANUTENÇÃO NO JARDIM;\r\nMANUTENCAO ELÉTRICA;\r\nMANUTENCAO DE PINTURA, HIDRAULICA, MARCENARIA;\r\nTROCA DE VASOS, PIAS."
+    ],
+    "empresa3": [
+        "CONSERVADORA MINEIRA II LTDA"
+    ],
+    "funcao3": [
+        "ZELADOR-01/10/2021 - 25/02/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO, NAO SOUBE O MOTIVO."
+    ],
+    "salario3": [
+        "R$ 2.020,21"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\n3 FILHOS (17,16 E 13);\r\nMORA COM A ESPOSA E OS FILHOS;\r\nMANSERV- OFICIAL DE MANUTENCAO-03/09/2019 - 21/06/2020- FOI DESLIGADO DEVIDO A PANDEMIA DA COVID;\r\nPOSSUI EXPERIENCIA COM MANUTENÇÃO NO GERAL: ELETRICA, HIDRAULICA, ALVENARIA, PINTURA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS SE NECESSÁRIO;\r\nDISPONIBILIDADE TOTAL DE HORARIO, APENAS NAO QUER VAGA FERISTA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "973"
+    ],
+    "nome_completo": [
+        "VAGNER BISPO DOS SANTOS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31550340"
+    ],
+    "endereco": [
+        "João de melo"
+    ],
+    "numero": [
+        "142"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "Santa AMÉLIA "
+    ],
+    "cidade": [
+        "Belo Horizonte "
+    ],
+    "telefone": [
+        "(31) 99852-0455"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "BA"
+    ],
+    "cidade_nasc": [
+        "Itanhém"
+    ],
+    "data_nasc": [
+        "1977-03-10"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "92203299568"
+    ],
+    "cursos_realizados": [
+        "NO GERAL 6 MESES DE DURAÇÃO CADA UM:\r\n\r\nCURSO DE VIGILANTE A E B\r\n\r\nEXTENSÃO DE ARMAS NÃO LETAIS\r\n\r\nINTRODUÇÃO PSICANÁLISE\r\n\r\nINFORMÁTICA BÁSICA\r\n\r\nTEÓLOGO (2 ANOS) "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "não teve\r\n\r\n"
+    ],
+    "empresa1": [
+        " DENTRO DA CEMIG HÁ 22 ANOS NA ARÉA DE VIGIA"
+    ],
+    "funcao1": [
+        "VIGIA "
+    ],
+    "tempo_permanencia1_anos": [
+        "22"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "None"
+    ],
+    "salario1": [
+        "R$ 2.600,00"
+    ],
+    "atividades_empresa1": [
+        "COBRIMENTO DE PERÍMETRO, VIGIAR ACESSO DE CARROS E PESSOAS"
+    ],
+    "empresa2": [
+        "CEMIG"
+    ],
+    "funcao2": [
+        "VIGIA "
+    ],
+    "tempo_permanencia2_anos": [
+        "22"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "None"
+    ],
+    "salario2": [
+        "R$ 2.600,00"
+    ],
+    "atividades_empresa2": [
+        "COBRIMENTO DE PERÍMETRO, VIGIAR ACESSO DE CARROS E PESSOAS"
+    ],
+    "empresa3": [
+        "None"
+    ],
+    "funcao3": [
+        "None"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "Trabalhou 22 anos na cemig, porém com outras prestadoras \r\n\r\ndisponibilidade para região de Santa Amelia Pampulha \r\nestá empregado, na Colabore (cemig), vigilante 12x36 (quer conciliar) \r\nNO TEMPO LIVRE GOSTA DE PRATICAR EXERCÍCIOS\r\nQUALIDADES QUE ACHA MAIS IMPORTANTES COMO PORTEIRO : PONTUALIDADE , PROFISSIONALISMO, NOVOS DESAFIOS\r\nTEM UM BOM PERFIL MAS QUER CONCILIAR\r\nJÁ TEVE QUE AGIR CONTRA INVASÕES NO SETOR DA CEMIG\r\nNUNCA TEVE PROBLEMA TRABALHANDO COM ALGUÉM\r\nSALÁRIO DE PORTEIRO O ATENDE."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

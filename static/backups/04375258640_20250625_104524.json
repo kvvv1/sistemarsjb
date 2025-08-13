@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19293"
+    ],
+    "nome_completo": [
+        "WAGNER ALEXANDRE GOULART DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "N/S"
+    ],
+    "endereco": [
+        "RUA JOÃO NEIVA "
+    ],
+    "numero": [
+        "350"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "BOA VISTA "
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98644-7819"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1979-09-18"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "MEDICAMENTO PARA PARAR DE FUMAR HÁ 1 ANO NAO FUMA SEGUNDO ELE."
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04375258640"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COND ED NISIO BATISTA"
+    ],
+    "funcao1": [
+        "PORTEIRO- 11/1998-06/2022"
+    ],
+    "tempo_permanencia1_anos": [
+        "24"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS ESTAVA CANSADO DA ROTINA E QUERIA SAIR UM PERIODO DO MERCADO DE TRABALHO."
+    ],
+    "salario1": [
+        "R$ 1.700,00"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ENTRADA E SAIDA;\r\nCONTROLE DE CFTV;\r\nABRIA PORTAO."
+    ],
+    "empresa2": [
+        "BAR E MERCEARIA LIDER"
+    ],
+    "funcao2": [
+        "ASG- 09/1997-03/1998"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; VIU VAGAS NA INTERNET; NAO É EX FUNCIONARIO;\r\nALEGA TER PARADO DE FUMAS HÁ 1 ANO;\r\nMORA SOZINHO;\r\nDESDE 2022 TRABALHA DE BICO NA ÁREA DE SERRALHEIRO, PEDREITO, PINTOR;\r\nFOI QUESTIONADO SOBRE TER SAIDO DO EMPREGO POIS ESTAVA CANSADO DA ROTINA DE PORTEIRO, ALEGA QUERER VOLTAR PARA O MERCADO DE TRABALHO POIS BUSCA UM TRABALHO FIXO NOVAMENTE;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nCOMUNICACAO RUIM-  AO SER QUESTIONADO SOBRE O MOTIVO DE SAIDA DO EDIFICO ELE FALA QUE ESTAVA CANSADO, AO PERGUNTAR \"CANSADO POR QUAL MOTIVO?\" ELE APENAS RESPONDE \"AH CANSADO DE SER PORTEIRO, MAIS OU MENOS ISSO AI\";\r\nINFORMATICA NAO POSSUI- ALEGA NUNCA TER UTILIZADO;\r\nALÉM DISSO ALEGA QUE BEBIA E FUMAVA ATÉ 1 ANO ATRAS MAS QUE PAROU- CONTUDO ESTAVA COM MAL CHEIRO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

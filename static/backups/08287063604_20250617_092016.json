@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19129"
+    ],
+    "nome_completo": [
+        "DARLEM MARIA DE ASSIS COSTA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31744490"
+    ],
+    "endereco": [
+        "Rua Acácio Costa Júnior"
+    ],
+    "numero": [
+        "1061"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Juliana"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "31998757788"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1988-03-19"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08287063604"
+    ],
+    "cursos_realizados": [
+        "SEGURANÇA A E F \r\nINFORMATICA BASICO- "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- MGS ( ESCOLA FUNDAMENTAL -  PROFESSOR INES GERALDO DE OLIVEIRA) 10/03/2025- aberto "
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        "R$ 439,97"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "MGS ( ESCOLA) 12/06/2024-30/06/2024"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "COBRINDO FERIAS "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "MGS ( ESCOLA) 11/05/2022- 09/05/2024 "
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "CONTRATO ENCERROU E TIROU FERIAS, TEVE CORTE DE FUNCIONARIOS "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES EM GRUPO DE EMPREGOS - 1° VEZ QUE PARTICIPA DE PROCESSO SELETIVO NA JB \r\nDESEMPREGADA- \r\nTRABALHOU UMA VEZ DE CARTEIRA ASSINADA\r\n1 FILHA 15 ANOS \r\nCURSO DE VIGILANTE VENCEU, ESTA CORRENDO ATRAS PARA RENOVAR \r\nDISPONIBILIDADE PARA INICIO IMEDIATO "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

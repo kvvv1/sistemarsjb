@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18973"
+    ],
+    "nome_completo": [
+        "VINICIUS TEIXEIRA BIANA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30421617"
+    ],
+    "endereco": [
+        "Beco Alaíde"
+    ],
+    "numero": [
+        "67"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Ventosa"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98301-5066"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1993-12-17"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11609504666"
+    ],
+    "cursos_realizados": [
+        "CURSO DE INFORMATICA- FEZ EM 2015"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PET SHOP NOVA SUISSA"
+    ],
+    "funcao1": [
+        "FAXINEIRO- 06/2018-04/11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "6"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO COM O PATRÃO POIS SEGUNDO ELE O PATRAO JA QUERIA DESLIGA-LO POR MOTIVOS FINANCEIRO DA EMPRESA."
+    ],
+    "salario1": [
+        "R$ 1.570,00"
+    ],
+    "atividades_empresa1": [
+        "ERA 12X36 NOTURNO;\r\nLIMPEZA TERÇA E QUINTA DO PET SHOP;\r\nFAZIA LIMPEZA DO ESTACIONAMENTO;\r\nVARRER E PASSAR PANO;\r\n"
+    ],
+    "empresa2": [
+        "DMA DISTRIBUIDORA"
+    ],
+    "funcao2": [
+        "ACOUGUEIRO- 09/2017-04/2018"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU PARA SER DEMITIDO POIS CONSEGUIU A OPORTUNIDADE NO PET SHOP."
+    ],
+    "salario2": [
+        "R$ 1.132,55"
+    ],
+    "atividades_empresa2": [
+        "SEPARACAO DE CARNES."
+    ],
+    "empresa3": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao3": [
+        "REPOSITOR- 07/2012-25/11/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS QUERIAM MANDA-LO PARA OUTRA LOJA, QUE FICAVA DISTANTE DE CASA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; VEIO RECOMENDADO PELA ESPOSA QUE CONHECE A JB;\r\nATUALMENTE MORA COM A ESPOSA SOMENTE;\r\nSEM QUESTOES DE SAUDE;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nEXPERIENCIAS CONFERIDAS NA CTPS DIGITAL;\r\nCIENTE DO SALARIO E BENEFÍCIOS\r\nDESLOCAMENTO SERIA DE ONIBUS- ATÉ 2 ONIBUS DE DISTANCIA É TRANQUILO PARA ELE;\r\nPOUCO DE SOBREPESO, MAS ACREDITO QUE É OK;\r\nINFORMATICA: TESTE OK, PREENCHEU TUDO APENAS TROCA O : POR ;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

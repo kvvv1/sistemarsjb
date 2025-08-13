@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17335"
+    ],
+    "nome_completo": [
+        "DONIZETE FRANCISCO DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30624220"
+    ],
+    "endereco": [
+        "RUA GRAÚNAS"
+    ],
+    "numero": [
+        "365"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "FLÁVIO MARQUES LISBOA (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99332-7813"
+    ],
+    "email": [
+        "donizetefrancisco0014@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CONTAGEM"
+    ],
+    "data_nasc": [
+        "1971-11-24"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "INALAPRIL PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "82921296691"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "APOIO FACILITIES"
+    ],
+    "funcao1": [
+        "ASG- 30/01/2024-05/07/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "CONVERSOU PARA SER DESLIGADO POIS QUERIA FAZER CURSO DE PORTARIA PARA TENTAR VAGAS NA ÁREA."
+    ],
+    "salario1": [
+        "R$ 154,23"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "ASSOCIACAO MARIO PENNA"
+    ],
+    "funcao2": [
+        "AUX DE HOSPITALIDADE- 01/2023-01/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "7"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO, POIS ENTROU COM UM HORARIO E PEDIAM SEMPRE QUE ELE FOSSE EM OUTRO HORÁRIO."
+    ],
+    "salario2": [
+        "R$ 1.327,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "FUNDACAO DE APOIO E DESENVOLVIMENTO DA EDUCACAO"
+    ],
+    "funcao3": [
+        "LIDER DE ASG- 04/2016-01/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "6"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA FALIU."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "LIDER DA EQUIPE DE SERVICOS GERAIS."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n1 FILHA (23 ANOS);\r\nMORA COM A COMPANHEIRA E A FILHA;\r\nDESLOCAMENTO DE ONIBUS;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM CONHECIMENTO NENHUM DE INFORMÁTICA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

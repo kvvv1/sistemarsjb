@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "DENIS VIEIRA DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30720220"
+    ],
+    "endereco": [
+        "Rua Curral del Rei"
+    ],
+    "numero": [
+        "295"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "Padre Eustáquio"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98523-6933"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1984-08-24"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIOS PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09520107630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RIOMINAS- TRABALHOU EM UM SUPERMERCADO"
+    ],
+    "funcao1": [
+        "VIGILANTE- 03/01/2024-29/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A RIOMINAS PERDEU A LICITACAO."
+    ],
+    "salario1": [
+        "R$ 2.100,00"
+    ],
+    "atividades_empresa1": [
+        "VIGILANCIA DE PREVENCAO E PERDAS;\r\nABORDAGEM DE POSSIVEIS ROUBOS."
+    ],
+    "empresa2": [
+        "BELSHOP"
+    ],
+    "funcao2": [
+        "OP DE CAIXA- 05/2023-07/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO, SEGUNDO ELE FOI POIS A EMPRESA OPTOU POR FICAR COM O RAPAZ QUE TRABALHAVA NO CAIXA E LIMPEZA."
+    ],
+    "salario2": [
+        "R$ 1.455,00"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO NO CAIXA."
+    ],
+    "empresa3": [
+        "EMBALAGENS LOURENCO"
+    ],
+    "funcao3": [
+        "ESTOQUISTA- 11/2022-02/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A VAGA ERA TEMPORÁRIA APENAS PARA ALTA DE TEMPORADA, SEGUNDO ELE."
+    ],
+    "salario3": [
+        "R$ 1.378,72"
+    ],
+    "atividades_empresa3": [
+        "MANUTENCAO E REPOSICAO DO ESTOQUE."
+    ],
+    "observacoes": [
+        "VIU VAGAS NA INTERNET; NAO É EX FUNCIONARIO;\r\nSEM FILHOS;\r\nMORA COM A MÃE E O IRMÃO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA INICIO IMEDIATO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO TEM UM PERFIL DE APRESENTA"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

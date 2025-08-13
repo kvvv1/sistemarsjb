@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MAURICIO DOS SANTOS SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34590360"
+    ],
+    "endereco": [
+        "625"
+    ],
+    "numero": [
+        "portugal"
+    ],
+    "complemento": [
+        "APTO"
+    ],
+    "bairro": [
+        "NACOES UNIDAS"
+    ],
+    "cidade": [
+        "SABARA"
+    ],
+    "telefone": [
+        "(31) 97319-7141"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1970-02-25"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "78605725672"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONDOMINIO JK- COMERCIAL"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS-09/12/2024-17/01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A MOTIVOS FINANCEIROS DA EMPRESA, SEGUNDO ELE."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "LIMPA PASSEIO, HALL E ELEVADORES;\r\nUTILIZA MÁQUINA JATEADORA;"
+    ],
+    "empresa2": [
+        "SANESERVIS ADMINISTRAÇÃO SERVIÇOS LTDA- CONDOMINIO COMERCIAL"
+    ],
+    "funcao2": [
+        "SERVENTE DE LIMPEZA-05/2024-10/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A EMPRESA PERDEU O SETOR QUE ELE ESTAVA E NAO HAVIA OUTRO SETOR PARA REMANEJA-LO."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "LIMPA PASSEIO, HALL E ELEVADORES;\r\nUTILIZA MÁQUINA JATEADORA;"
+    ],
+    "empresa3": [
+        "PAINERA ENGENHARIA LTDA"
+    ],
+    "funcao3": [
+        "VIGIA"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS TRABALHAVA PARA A PREFEITURA E A EMPRESA TEVE CONTRATO ENCERRADO."
+    ],
+    "salario3": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa3": [
+        "VIGILANCIA NOTURNA DA EMPRESA APENAS."
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIO; VEIO ATRAVES DA CUNHADA QUE CONHECE A JB E PEDIU INDICAÇÃO DO JEFFERSON, O MESMO ENCAMINHOU MAURICIO PARA ENTREVISTA DE CAPTAÇÃO HOJE 17/01;\r\n4 FILHOS (23,24,26,27);\r\nMORA COM A COMPANHEIRA;\r\n2 ONIBUS É TRANQUILO PARA ELE, NO ULTIMO EMPREGO TRABALHOU EM VÁRIOS SETORES, ENTÃO NAO TEM PROBLEMA COM DESLOCAMENTO;\r\nCONSÓRCIO SABARÁ SES- VIGIA- 02 ANOS;\r\nCIENTE DO SALARIO E BENEFÍCIOS;\r\nAGUARDAR ENVIO DA CARTEIRA DE TRABALHO, POIS ELE NAO SOUBE DIZER EXATAMENTE QUANTO TEMPO TRABALHOU NAS EMPRESAS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17611"
+    ],
+    "nome_completo": [
+        "MARIA ARLEIDE GOMES DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31870410"
+    ],
+    "endereco": [
+        "RUA SANTA MARIA MADALENA"
+    ],
+    "numero": [
+        "CASA B"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "OURO MINAS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98651-6692"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "AL"
+    ],
+    "cidade_nasc": [
+        "DELMIRO GOUVEIA"
+    ],
+    "data_nasc": [
+        "1970-08-03"
+    ],
+    "idade": [
+        "54"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03704304689"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VISTORIA"
+    ],
+    "funcao1": [
+        "ASG-21/01/2025-28/03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS SURGIU UMA OPORTUNIDADE 12X36 MAS ACABOU PERDENDO A VAGA."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA 5X1 NOTURNO."
+    ],
+    "empresa2": [
+        "PRUDENTE REFEICOES"
+    ],
+    "funcao2": [
+        "ASG- 04/2014-02/2015"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA, MAS NAO LEMBRA O MOTIVO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n2 FILHOS (33,36);\r\nMORA COM O FILHO SOMENTE;\r\nFUMA 6 CIGARROS POR DIA- ALEGA QUE NAO FUMA EM HORARIO DE TRABALHO;\r\nSEM QUESTÕES DE SAUDE OU CIRURGIA AGENDADA;\r\nDISPONIVEL PARA HORAS EXTRAS;\r\nFICOU DE 2015 A 2025 SEM TRABALHAR, POIS TRABALHAVA AUTONOMA COMO DIARISTA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "ALEGA QUE FUMA 6 CIGARROS POR DIA, E TEM MUITO ODOR DE CIGARRO;\r\nESTAVA FORA DO MERCADO HÁ 10 ANOS E QUANDO VOLTOU FICOU APENAS 2 MESES NO EMPREGO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

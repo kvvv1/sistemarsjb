@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17623"
+    ],
+    "nome_completo": [
+        "MARCELO BRAGA TOME"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30620480"
+    ],
+    "endereco": [
+        "RUA CAIO VIANA MARTINS"
+    ],
+    "numero": [
+        "780"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "ARAGUAIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99314-1636"
+    ],
+    "email": [
+        "jornada910@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1989-05-19"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09721794619"
+    ],
+    "cursos_realizados": [
+        "INFO:  BASICO - EXCEL , WORD. IMPRESSÃO, CADASTRO DE PESSOAL."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "TRABALHOU EM PORTUGAL EM UMA FABRICA DE PANO"
+    ],
+    "empresa1": [
+        "ORIGINAL LOCADORA"
+    ],
+    "funcao1": [
+        "AUX DE MEC DE MAQUINA PESADA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DELIGADO DEVIDO A DISTANCIA, ALEGA QUE PEGAVA 3 ONIBUS"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "VIA GAS"
+    ],
+    "funcao2": [
+        "ENTREGADOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "EMPRESA DECRETOU FALENCIA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "ENTREGAVA GAS"
+    ],
+    "empresa3": [
+        "JB CONSERVADORA"
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO PARA MUDAR PARA PORTUGAL"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "EX-FUNCIONÁRIO- FERISTA - GILSON. \r\nMORA SOZINHO E TEM UMA FILHA ( 3 ANOS)\r\nESTA CURSANDO O ENSINO MÉDIO DE 8 AS 10\r\nPONTO POSITIVO: PONTUALIDADE\r\nPONTO NEGATIVO: DISTRAÍDO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "MA APRESENTAÇÃO PESSOAL, DISTRAÍDO E SEM PERFIL."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

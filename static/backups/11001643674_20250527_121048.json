@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17621"
+    ],
+    "nome_completo": [
+        "CLEITON FERREIRA DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33115360"
+    ],
+    "endereco": [
+        "RUA LÍBIA"
+    ],
+    "numero": [
+        "377"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "BARONESA (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 99540-9868"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "NANUQUE"
+    ],
+    "data_nasc": [
+        "1990-08-20"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11001643674"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONSERVO SERVICOS GERAIS- CAMPUS UFMG"
+    ],
+    "funcao1": [
+        "OFICIAL PINTOR PREDIAL- 02/08/2021-17/03/2022"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS SUA AVÓ ESTAVA COM CANCER E ELE PRECISARIA CUIDAR DA AVÓ NOVAMENTE."
+    ],
+    "salario1": [
+        "R$ 2.037,20"
+    ],
+    "atividades_empresa1": [
+        "MANUTENCAO DE PINTURAS NO GERAL"
+    ],
+    "empresa2": [
+        "MATER DEI"
+    ],
+    "funcao2": [
+        "PINTOR-09/2020-04/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS SUA AVÓ ESTAVA COM CANCER E ELE PRECISARIA CUIDAR DA AVÓ."
+    ],
+    "salario2": [
+        "R$ 1.990,00"
+    ],
+    "atividades_empresa2": [
+        "MANUTENCAO DE PINTURAS NO GERAL"
+    ],
+    "empresa3": [
+        "ARTEPINTURAS"
+    ],
+    "funcao3": [
+        "OPERADOR DE EQUIPAMENTOS DE SECAGEM- 10/2013-2017"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO AO FECHAMENTO DA EMPRESA"
+    ],
+    "salario3": [
+        "R$ 1.580,00"
+    ],
+    "atividades_empresa3": [
+        "FAZIA PINTURAS NO GERAL."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (07 ANOS E 11 MESES- OS FILHOS FICARIAM COM A PRIMA CASO ELE SEJA APROVADO);\r\nMORA COM A ESPOSA E OS FILHOS;\r\nDESDE 2022 ELE ESTA RODANDO DE UBER COMO AUTONOMO, E TAMBEM COMO PINTOR;\r\nQUER TRABALHAR DE PORTEIRO PARA TRABALHAR 12X36 E CONCILIAR COM SEUS OUTROS COMPROMISSOS PESSOAIS;\r\nINFORMÁTICA BÁSICA: HABITUADO A UTILIZAR O COMPUTADOR;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17613"
+    ],
+    "nome_completo": [
+        "TIAGO RENAN PEREIRA ALVES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33110240"
+    ],
+    "endereco": [
+        "RUA RUBENS SOARES VIANA"
+    ],
+    "numero": [
+        "76"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "CONJUNTO CRISTINA (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98763-7680"
+    ],
+    "email": [
+        "tiagorenanpereria@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1988-01-17"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09656547616"
+    ],
+    "cursos_realizados": [
+        "INFO: BASICO - DIGITAÇÃO, LANÇAR NOTA NO SISTEMA, CRIAR PASTAS, WORD E EXCEL"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "LIDERANÇA"
+    ],
+    "funcao1": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "45"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA NO ODILON, FICOU PARA TREINAR OS NOVATOS"
+    ],
+    "empresa2": [
+        "TOP GESTÃO"
+    ],
+    "funcao2": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PERDEU O SETOR"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "PORTARIA DO ODILON BERINS"
+    ],
+    "empresa3": [
+        "VAREJÃO PARANAIBA"
+    ],
+    "funcao3": [
+        "AÇOGUEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FEZ UM ACORDO POR QUE RECEBEU UMA OPORTUNIDADE NA TOP"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA E TEM DOIS FILHOS ( 9 E 1 ANO E 3 MESES)\r\nPONTO POSITIVO: COMPROMETIDO E DINÂMICO\r\nPONTO NEGATIVO: A FALTA DE CONHECIMENTO\r\nP"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

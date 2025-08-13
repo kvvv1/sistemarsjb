@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "18706"
+    ],
+    "nome_completo": [
+        "DIEGO HENRIQUE DOS SANTOS MARTINS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33822705"
+    ],
+    "endereco": [
+        "Rua Um"
+    ],
+    "numero": [
+        "121"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Liberdade"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 98717-9946"
+    ],
+    "email": [
+        "diego2henriquemartins@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1989-05-14"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "pressão"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09989436657"
+    ],
+    "cursos_realizados": [
+        "Forma em gestão de segurança publica e recursos humanos \r\nInfo: intermediário - planilha, ligar e desligar, word, email. "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GPA"
+    ],
+    "funcao1": [
+        "Agente penitenciario"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Pediu para ser demitido por que recebeu uma proposta autonomo onde iria receber mais"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "acompanhava para atendimento medico e jurico\r\nrevista \r\nbody scan"
+    ],
+    "empresa2": [
+        "malta conservação"
+    ],
+    "funcao2": [
+        "porteiro"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "saiu para tarbalhar como vigia devido ao salario (sem carteira assinada)"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "Controle de entrada e saida de veiculos\r\ncadastro no computador\r\n"
+    ],
+    "empresa3": [
+        "editora alterosa"
+    ],
+    "funcao3": [
+        "vigia"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "pediu demissão por que saiu por ser missionario"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "monitoramento de CFTV\r\ncadastro de pessoas no livro e no computaodr"
+    ],
+    "observacoes": [
+        "Preferencia por noturno por ter costume. \r\nmora com a esposa e tem 3 filhos ( 16, 14 e 13 anos)\r\nnão tem problema em pegar dois onibus. \r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

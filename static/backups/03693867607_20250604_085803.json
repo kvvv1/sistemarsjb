@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18919"
+    ],
+    "nome_completo": [
+        "SANDRA PAIVA DA FONSECA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30260220"
+    ],
+    "endereco": [
+        "Rua Euclásio"
+    ],
+    "numero": [
+        "750"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Santa Efigênia"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98734-1371"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1976-12-19"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03693867607"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARCOLIMP"
+    ],
+    "funcao1": [
+        "COPEIRA- 25/10/2021-17/02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DESLIGADA COM SEUS DIREITOS POIS ESTAVA INSATISFEITA, POIS A EMPRESA ATRASAVA PAGAMENTOS DE SALARIO E VALE REFEICAO.."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "LEVAVA COMIDA NOS ANDARES;\r\nPRODUZIA OS ALIMENTOS;"
+    ],
+    "empresa2": [
+        "MATER DEI S.A"
+    ],
+    "funcao2": [
+        "COPEIRA-11/2020-10/2021"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO PARA IR PARA A ARCOLIMP POIS NO MATERDEI ELA ERA NOTURNA."
+    ],
+    "salario2": [
+        "R$ 1.150,00"
+    ],
+    "atividades_empresa2": [
+        "LEVAVA COMIDA NOS ANDARES;\r\nPRODUZIA OS ALIMENTOS;"
+    ],
+    "empresa3": [
+        "MAQUINE EMPREENDIMENTOS"
+    ],
+    "funcao3": [
+        "COPEIRA- 12/2016-05/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A PANDEMIA."
+    ],
+    "salario3": [
+        "R$ 10,98"
+    ],
+    "atividades_empresa3": [
+        "MONTAVA BANDEJA;\r\nPREPARAVA LANCHES."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\nCASADA COM REGISTRO CIVIL; 2 FILHOS (30,17);\r\nMORA COM O MARIDO E UM FILHO;\r\nTEM INTERESSE EM VAGAS DE SERVICOS GERAIS;\r\nTEM EXPERIENCIA DE FAXINEIRA\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

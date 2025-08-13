@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17648"
+    ],
+    "nome_completo": [
+        "RAFAEL MINERVINO DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33823650"
+    ],
+    "endereco": [
+        "RUA DOLORES COSTA ALVES"
+    ],
+    "numero": [
+        "142"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "FLORENÇA"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 99106-1863"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "data_nasc": [
+        "1987-08-26"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "TÉCNICO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "INSULINA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07811093618"
+    ],
+    "cursos_realizados": [
+        "CURSO TECNICO DE ELETRICISTA PREDIAL."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "NOTRE DAME"
+    ],
+    "funcao1": [
+        "ELETRICISTA- 06/2024-10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, NAO SOUBE O MOTIVO."
+    ],
+    "salario1": [
+        "R$ 2.762,22"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "RUSSEL SERVICOS- TRABALHOU EM UM GALPÃO DE DISTRIBUICAO DE MEDICAMENTOS"
+    ],
+    "funcao2": [
+        "OFICIAL DE MANUTENCAO- 01/2024-02/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A VAGA ERA FERISTA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "CHAIN SERVICOS CONTACT CENTER"
+    ],
+    "funcao3": [
+        "REPRESENTANTE DE ATENDIMENTO- 10/2022-12/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA  PERDEU MUITOS CONTRATOS."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (1 ANO, 11 ANOS);\r\nMORA COM A COMPANHEIRA E OS FILHOS;\r\nTEM DIABETES, CONTROLADA, SEGUNDO ELE;\r\nFUMA 10 CIGARROS POR DIA, SEGUNDO ELE NAO FUMA EM HORARIO DE TRABALHO;\r\nDESLOCAMENTO DE ONIBUS;\r\nPREFERE ESCALA DE 44H, MAS PODERIA 12X36 TAMBEM;\r\nDISPONIVEL PARA HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FUMANTE; SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

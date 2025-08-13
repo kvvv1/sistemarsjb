@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17503"
+    ],
+    "nome_completo": [
+        "MATHEUS GULLITE DE SOUZA SARAIVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34002143"
+    ],
+    "endereco": [
+        "RUA EXPEDICIONÁRIO ARMANDO JERÔNIMO"
+    ],
+    "numero": [
+        "10"
+    ],
+    "complemento": [
+        "APT 402 - PROPRIO"
+    ],
+    "bairro": [
+        "OSWALDO BARBOSA PENA II"
+    ],
+    "cidade": [
+        "NOVA LIMA"
+    ],
+    "telefone": [
+        "(31) 97103-2550"
+    ],
+    "email": [
+        "matheusgullilitti@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "NOVA LIMA"
+    ],
+    "data_nasc": [
+        "1993-04-18"
+    ],
+    "idade": [
+        "32"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11303308690"
+    ],
+    "cursos_realizados": [
+        "INFO: BASICO - EXCEL WORD. \r\nHIDRÁULICA: ENCAMENTO, ESGOSTO, VALA, BANHEIRO, \r\nELETRICA: TOMADA, FIO, LIGAR LÂMPADA."
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "POSTO CHEFÃO"
+    ],
+    "funcao1": [
+        "COPEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "30"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO POR SOBRECARRGA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "LAVAVA VASIHA\r\nASSAVA PÃO\r\nPREPARAVA LANCHE"
+    ],
+    "empresa2": [
+        "SERGIO DRUMOND"
+    ],
+    "funcao2": [
+        "ALMOXARIFE"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU PRA SER MANDADO EMBORA, POR QUE SERIA TRANSFERIDO DE OBRA  PARA BELO HORIZONTE, E TERIA QUE PEGAR DOIS ONIBUS"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "ARRUMAVA FERREAMENTA\r\nGUARDAVA \r\nESTOQUE\r\nFORNECIA MATERIAL PRA OBRA"
+    ],
+    "empresa3": [
+        "CONSTRUTORA ISRAEL LTDA"
+    ],
+    "funcao3": [
+        "Coletor de lixo"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "foi desligado"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "coleta de lixo urbano no caminhão de lixo."
+    ],
+    "observacoes": [
+        "MORA COM A NAMORADA E TEM 3 FILHOS ( 7 , 7 E 4 ANOS)\r\nPONTO POSITIVO: AGILIDADE\r\nPONTO NEGATIVO: INQUIETO. \r\nALEGA QUE NÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS\r\nALEGA QUE É TRANQUILO FAZER A LIMPEZA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

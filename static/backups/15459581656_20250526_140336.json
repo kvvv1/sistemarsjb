@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "9207"
+    ],
+    "nome_completo": [
+        "CARLOS EDUARDO DUTRA RIOS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32280540"
+    ],
+    "endereco": [
+        "58"
+    ],
+    "numero": [
+        "Rua Rio Reno"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "PARQUE RIACHO DAS PEDRAS 2ª SEÇÃO"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 98802-0405"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "2002-01-04"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15459581656"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GOL SEGURANCA E VIGILANCIA LTDA- TRABALHAVA NA RHI MAGNESITA"
+    ],
+    "funcao1": [
+        "VIGILANTE- 20/06/2024 - 03/09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS NAO HAVIA OUTRO SETOR PARA REMANEJA-LO APÓS A EMPRESA PERDER O SETOR."
+    ],
+    "salario1": [
+        "R$ 2.286,48"
+    ],
+    "atividades_empresa1": [
+        "VISTORIA DE VEICULOS;\r\nRONDAS;\r\nCONFERENCIA DE VEICULOS;\r\nREGISTRO DE VISITANTES PELO COMPUTADOR, POR PLANILHA."
+    ],
+    "empresa2": [
+        "LIDERANCA LIMPEZA E CONSERVACAO- TRABALHAVA NA RHI MAGNESITA"
+    ],
+    "funcao2": [
+        "PORTEIRO- 06/03/2023 - 12/06/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A EMPRESA PERDEU O CONTRATO PARA A GOL."
+    ],
+    "salario2": [
+        "R$ 2.286,48"
+    ],
+    "atividades_empresa2": [
+        "VISTORIA DE VEICULOS;\r\nRONDAS;\r\nCONFERENCIA DE VEICULOS;\r\nREGISTRO DE VISITANTES PELO COMPUTADOR, POR PLANILHA."
+    ],
+    "empresa3": [
+        "R 3 S SERVICOS DE LIMPEZA E TERCEIRIZACAO- TRABALHOU NA MAGNESITA"
+    ],
+    "funcao3": [
+        "VIGILANTE- 21/12/2020 - 16/03/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A R3S PERDEU CONTRATO PARA A LIDERANÇA"
+    ],
+    "salario3": [
+        "R$ 1.864,63"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIO; NUNCA HAVIA FEITO ENTREVISTA ANTERIORMENTE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nMORA COM OS PAIS ATUALMENTE;\r\nPOSSUI DISPONIBILIDADE PARA DOBRAS E HORAS EXTRAS;\r\nTEM DISPONIBILIDADE PARA INÍCIO IMEDIATO;\r\nEXPERIENCIA INTERMEDIÁRIA COM INFORMÁTICA;\r\nCASO A VAGA SEJA PROXIMO DE CASA O CANDIDATO SE LOCOMOVERIA DE VEICULO PRÓPRIO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

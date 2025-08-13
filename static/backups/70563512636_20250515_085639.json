@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO OESTE,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "ADRIANA VITORIA NUNES DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30240324"
+    ],
+    "endereco": [
+        "Beco Catarino"
+    ],
+    "numero": [
+        "45"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "Nossa Senhora Aparecida (Aglomerado da Serra)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99127-1462"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "2004-05-27"
+    ],
+    "idade": [
+        "20"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70563512636"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COMERCIAL DAHANA"
+    ],
+    "funcao1": [
+        "OP DE LOJA-12/2024-16/05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA 6X1 E BUSCA VAGA QUE SEJA FIXA DE SEGUNDA A SABADO."
+    ],
+    "salario1": [
+        "R$ 1.605,00"
+    ],
+    "atividades_empresa1": [
+        "FAZIA LIMPEZA, ATENDIMENTO NO CAIXA E NA PADARIA."
+    ],
+    "empresa2": [
+        "VERDEMAR"
+    ],
+    "funcao2": [
+        "FAXINEIRA- 09/2024-10/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA 6X1 E BUSCA VAGA QUE SEJA FIXA DE SEGUNDA A SABADO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DA LOJA;\r\nPASSAVA PANO, VARRIA;\r\nLAVAVA BANHEIRO."
+    ],
+    "empresa3": [
+        "COND NOVITTA"
+    ],
+    "funcao3": [
+        "FAXINEIRA"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS ENTROU UMA TERCEIRIZADA QUE NAO FICOU COM TODAS AS FUNCIONARIAS DO CONDOMINIO."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "SEGUNDA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\nSEM RESTRICAO COM LIMPEZA PESADA; MORA COM A MÃE E O IRMÃO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIBILIDADE TOTAL DE HORARIO;"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE;\r\nRECLAMOU DAS EMPRESAS QUE "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

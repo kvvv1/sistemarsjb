@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7538"
+    ],
+    "nome_completo": [
+        " FELIPE AGUSTO ARAUJO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32370490"
+    ],
+    "endereco": [
+        "201"
+    ],
+    "numero": [
+        "Rua L"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "CONJUNTO ÁGUA BRANCA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 97523-4461"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1978-03-29"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        "Sim"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09697784655"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARTE BRILHO "
+    ],
+    "funcao1": [
+        "VIGIA "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, ACORD. TRANSFERIRAM PARA A RESERVA E ESTAVA MANDANDO PARA LOCAL MUITO LONGE "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "PORTEIRO DE CLUBE - COPASA \r\nTRABALHAVA EM HORÁRIO NOTURNO \r\nRONDA DO LOCAL, FECHAMENTO DO CLUBE  "
+    ],
+    "empresa2": [
+        "RIO MINAS CONVERSAÇÃO "
+    ],
+    "funcao2": [
+        "VIGIA "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, PRESTAVA SERVIÇO PARA A FUTURA INGLESA E PERDERAM O CONTRATO "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "ORIENTAÇÃO DE ENTRADA E SAIDA DE ALUNOS E PAIS. "
+    ],
+    "empresa3": [
+        "PRESTAR SERVICE (ESCOLA MUNICIPAL) "
+    ],
+    "funcao3": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "DEMITIDO, PERDA DE CONTRATO. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DA VAGA ATRAVES DO INDEDD\r\nDESEMPREGADO- 5 DIAS \r\n1 FILHO 10 ANOS, CASADO \r\nPCD- DOENÇA CONGENITA - FISICA - HEMIPLEGIA E PARALISIA CEREBRAL \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, DISPONIBILIDADE PARA HORAS EXTRAS. \r\nCONHECIMENTO EM INFORMÁTICA INTERMEDIARIO. \r\nDICÇÃO RUIM, FALA EMBOLADO. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "REPROVADO COM A KATIA E RH- DEVIDO A DICAÇÃO SER RUIM, FALA EMBOLADO. "
+    ],
+    "motivo_reprovacao_gerente": [
+        "REPROVADO COM A KATIA E RH- DEVIDO A DICAÇÃO SER RUIM, FALA EMBOLADO. "
+    ]
+}

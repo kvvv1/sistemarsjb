@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17725"
+    ],
+    "nome_completo": [
+        "ANTONIO JOSE ANACLETO FILHO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31995440"
+    ],
+    "endereco": [
+        "Rua São João"
+    ],
+    "numero": [
+        "77"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Paulo VI"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98200-4760"
+    ],
+    "email": [
+        "anacletoantonio26@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1971-07-08"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "Metal"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "82073945600"
+    ],
+    "cursos_realizados": [
+        "Info: não tem conhecimento em informatica. \r\nHidráulica: instalação, reparo\r\nElétrica: instalação e manutenção. \r\n"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "mr1 (atual)"
+    ],
+    "funcao1": [
+        "zelador"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "quer sair devido ao horari"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "Faz pequenos reparos\r\nlimpeza de pscina\r\nfaz relatorio\r\n"
+    ],
+    "empresa2": [
+        "sociedade educaional barreiro"
+    ],
+    "funcao2": [
+        "aux de manutenção"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "cobriu ferias - recebeu uma proposta mas recusou devido a distanica"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ed vecchio"
+    ],
+    "funcao3": [
+        "zelador"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Alega que o serviço foi tercerizado"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "jardinagem, limpeza, pintura, pscina"
+    ],
+    "observacoes": [
+        "mora com a esposa e tem 4 filhos (35,28,33 e 7 anos)\r\nponto positivo: facil de lidar\r\nponto negativo: falta de conhecimento em informatica.  "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "Parou de dar retorno 19/05/2025."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

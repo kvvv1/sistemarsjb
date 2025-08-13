@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19109"
+    ],
+    "nome_completo": [
+        "MARCO PAULO SANTOS FAGUNDES "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30710040"
+    ],
+    "endereco": [
+        "Rua Peçanha"
+    ],
+    "numero": [
+        "201"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Carlos Prates"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99400-5549"
+    ],
+    "email": [
+        "mpaulosantosfagundes@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1997-04-22"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10263637646"
+    ],
+    "cursos_realizados": [
+        "Cursa superior em ed fisica - 5º período  - Estuda na Universo. 100% EAD\r\nInfo: avançado - planilha do excel, digitar no word, formatação. \r\nCurso de vigilante - na escola mineira - esta em dia.  "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "Atualmente esta trabalhando como Uber e faz instalação de CFTV"
+    ],
+    "empresa1": [
+        "ação contact"
+    ],
+    "funcao1": [
+        "cobrador"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "foi desligado por que o produto no qual ele trabalhava encerrou"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "almaviva experienice"
+    ],
+    "funcao2": [
+        "op de telemarketing"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "pediu demissão por que trabalhava longe"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "empresa brasileria de correios e telegrafos"
+    ],
+    "funcao3": [
+        "aux de escritor"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "termino de contrato"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "Mora com mãe mas tem família no interior que pretende trazer aqui pra bh, tem um filho ( 2 anos e 8 meses)\r\ntem 8 meses que esta em bh.\r\ntem boa aparência, bom porte físico, boa comunicação, demonstra esta disposto para trabalhar.\r\naparenta ter um perfil estável.\r\nnão tem problema em pegar dois ônibus.\r\nesta ciente que não temos auxilio combustível\r\ntem disponibilidade para hora extra e dobras. "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

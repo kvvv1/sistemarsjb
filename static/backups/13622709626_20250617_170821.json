@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        ""
+    ],
+    "bebida": [
+        ""
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "39"
+    ],
+    "nome_completo": [
+        "BARBARA LUIZA ARAUJO DA SILVA LOPES "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33110580"
+    ],
+    "endereco": [
+        "AVENIDA BRASíLIA"
+    ],
+    "numero": [
+        "4655"
+    ],
+    "complemento": [
+        "None"
+    ],
+    "bairro": [
+        "SãO BENEDITO"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98985-6986"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1996-08-27"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        ""
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "None"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "SOCIAL"
+    ],
+    "cpf": [
+        "13622709626"
+    ],
+    "cursos_realizados": [
+        "INFORMáTICA INTERMEDIáRIO. "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "LIFECENTER-EMPREGO ATUAL "
+    ],
+    "funcao1": [
+        "PORTEIRA "
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "ESTá QUERENDO SAIR PORQUE O SALáRIO ESTá BAIXO 1.200,00 E PRETENDE FAZER FACULDADE ANO QUE VEM.  "
+    ],
+    "salario1": [
+        "R$ 1.440,00"
+    ],
+    "atividades_empresa1": [
+        "None"
+    ],
+    "empresa2": [
+        "SANSERVICES"
+    ],
+    "funcao2": [
+        "PORTEIRA "
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU O DESLIGAMENTO PARA ENTRAR NO LIFECENTER PORQUE NO PROCESSO SELETIVO ALEGARAM QUE A PROPOSTA SALARIAL SERIA MELHOR."
+    ],
+    "salario2": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "DMA DISTRIBUIDORA- EPA "
+    ],
+    "funcao3": [
+        "OPERADORA DE CAIXA"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO PARA CUIDAR DO FILHO QUE ESTAVA PEQUENO"
+    ],
+    "salario3": [
+        "R$ 1.000,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "TEM UMA BOA ESTABILIDADE NOS EMPREGOS, SE MOSTRA ESFORçADA QUER FAZER FACULDADE NA AREA DE DIREITO. \r\n\r\nDISPONIBILIDADE PARA TRABALHAR 12X36 OU 44H SEMANAIS.\r\n\r\nDISPONIBILIDADE PARA TRABALHAR AOS SABADOS. \r\n\r\nDISPONIBILIDADE PARA SER FEIRISTA/ REMAJENAR PARA OUTROS SETORES E TROCA DE HORÁRIO.\r\n\r\nVaga de Porteira."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "VAGA OFERTA 13/11/2024- SEM INTERESSE"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

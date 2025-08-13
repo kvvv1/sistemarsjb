@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6391"
+    ],
+    "nome_completo": [
+        "PEDRO HENRIQUE F PEREIRA TREVEZANI"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30295170"
+    ],
+    "endereco": [
+        "R. Ramiro Siqueira"
+    ],
+    "numero": [
+        "755"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Taquaril"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99852-5246"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "2003-02-27"
+    ],
+    "idade": [
+        "22"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não se aplica "
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13918954609"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ROL COMERCIO DE DERIVADOS DE PETROLEO "
+    ],
+    "funcao1": [
+        "FRENTISTA / 10/2024-10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE NÃO SE ADAPTOU A FUNÇÃO. "
+    ],
+    "salario1": [
+        "R$ 1.506,77"
+    ],
+    "atividades_empresa1": [
+        "ABASTECIMENTO, TROCA DE OLEO, CONFERENCIA DE MOTOR. "
+    ],
+    "empresa2": [
+        "ARC AR CONDICIONADO "
+    ],
+    "funcao2": [
+        "AJUDANTE DE MECANICO / 12/2023-04/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE RECEBEU UMA PROPOSTA DE EMPREGO "
+    ],
+    "salario2": [
+        "R$ 1.574,88"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "ACF MINAS CENTRO DE SERVIÇOS - CORREIOS "
+    ],
+    "funcao3": [
+        "AUXILIAR DE EXPEDIÇÃO / 11/2021-05/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE RECEBEU PROPOSTA DE EMPREGO MELHOR"
+    ],
+    "salario3": [
+        "R$ 1.216,08"
+    ],
+    "atividades_empresa3": [
+        "COLETOR, IA DE VAN PARA PASSAR AOS LOCAIS PARA RECOLHER ENCOMENDAS E LEVAR PARA A TRIAGEM. / ESCALA: 44 HORAS SEMANAIS "
+    ],
+    "observacoes": [
+        "/Outro número para contato: 319 9841-2612\r\n/OBS: NO DIA DA ENTREVISTA ESTAVA COM UM ROCHO NO OLHO \r\n/Filhos: 0 \r\n/Mora com MÃE E IRMÃ \r\n/Atualmente trabalha? NÃO \r\n/Ciente do salário e benefícios - OK  \r\n/Já foi funcionário na JB? NÃO \r\n/Tem veículo próprio? MOTO \r\n/INFORMATICA INTERMEDIARIA: EXCEL, POWER POINT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE NA CTPS DIGITAL "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

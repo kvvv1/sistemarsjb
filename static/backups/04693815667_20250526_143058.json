@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7050"
+    ],
+    "nome_completo": [
+        "LEONARDO DE JESUS CORREIA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30230390"
+    ],
+    "endereco": [
+        "105"
+    ],
+    "numero": [
+        "Beco Xisto"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "NOSSA SENHORA DE FÁTIMA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99731-7947"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1979-04-05"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04693815667"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DEALER CAR WASH"
+    ],
+    "funcao1": [
+        "LAVADOR- 04/2022-09/2022"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS SAIU DA DEALER PARA TRABALHAR COMO GERENTE DE UM LAVA JATO, AUTONOMO."
+    ],
+    "salario1": [
+        "R$ 1.238,37"
+    ],
+    "atividades_empresa1": [
+        "LAVAÇÃO DE CARROS."
+    ],
+    "empresa2": [
+        "ROL COMERCIO DE DERIVADOS"
+    ],
+    "funcao2": [
+        "FRENTISTA- 12/2021-01/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A VAGA ERA TEMPORÁRIA APENAS PARA PERÍODO DE EXPERIENCIA."
+    ],
+    "salario2": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ALLIS CHALMERS SCARPELLI VILLACA"
+    ],
+    "funcao3": [
+        "LAVADOR- 04/2018-12/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO NA EPOCA DEVIDO A PANDEMIA"
+    ],
+    "salario3": [
+        "R$ 1.240,58"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIO; FEZ ENTREVISTA NA JB EM 2022;\r\n2 FILHOS (21,18)\r\nMORA COM A COMPANHEIRA E OS FILHOS;\r\nCANDIDATO QUER VAGAS DE PORTEIRO OU ZELADOR, DE PREFERÊNCIA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nALEGA TER CONHECIMENTO BASICO DE INFORMÁTICA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PARA PORTARIA OU ZELADORIA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

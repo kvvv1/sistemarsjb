@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7044"
+    ],
+    "nome_completo": [
+        " THIAGO FLAVIANO COTA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32041010"
+    ],
+    "endereco": [
+        "355"
+    ],
+    "numero": [
+        "Rua Padre Francisco Juarez"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "TRÊS BARRAS"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 97144-9581"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "RIO PIRACICABA"
+    ],
+    "data_nasc": [
+        "1993-10-05"
+    ],
+    "idade": [
+        "31"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11873842678"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR EM LOGÍSTICA\r\nINFO: BASICO - WORD, EXCEL \r\n"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CJUSP"
+    ],
+    "funcao1": [
+        "AGENTE PENETENCIARIO"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "TERMINO DE CONTRATO DETERMINADO "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "RETIRADA DO BANHO DE SOL DOS INTERNOS \r\nLIVRO DE OCORRÊNCIA\r\nENTRADA DE POLICIAL PENA\r\n"
+    ],
+    "empresa2": [
+        "CECOIA"
+    ],
+    "funcao2": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU PARA ENTRAR NO CONTRATO DA AGENCIA PENITENCIARIA "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CONTROLAVA ACESSO DE PESSOAS \r\nE RONDAS INTERNAS"
+    ],
+    "empresa3": [
+        "NALOG"
+    ],
+    "funcao3": [
+        "CONTROLADOR DE ACESSO"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI VENDIDA PARA A CECOIA"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "CONTROLAVA ACESSO DE PESSOAS \r\nE RONDAS INTERNAS"
+    ],
+    "observacoes": [
+        "MORA COM A NOIVA E NÃO TEM FILHOS. \r\nPONTO POSITIVO: DISCIPLINA \r\nPONTO NEGATIVO: NÃO IDENTIFICA ALGO QUE PRECISA MELHORAR. \r\nHOBBY: ACADEMIA. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

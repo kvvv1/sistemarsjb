@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17601"
+    ],
+    "nome_completo": [
+        "MARCOS MATILDE MOREIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31870410"
+    ],
+    "endereco": [
+        "RUA SANTA MARIA MADALENA"
+    ],
+    "numero": [
+        "87"
+    ],
+    "complemento": [
+        "CASA B"
+    ],
+    "bairro": [
+        "OURO MINAS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99185-8715"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CATAS ALTAS"
+    ],
+    "data_nasc": [
+        "1982-10-14"
+    ],
+    "idade": [
+        "42"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "DIABETES"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07626958624"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "SEM RENDA EXTRA NO MOMENTO"
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- VISTORIA SERVIÇOS TERCEIRIZADOS 21/01/2025-21/03/2025"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO PELA EMPRESA, PORQUE QUERIA ENTRAR EM OUTRO POREM NÃO DEU CERTO"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DA VIZINHA - \r\nDESEMPREGADO- 15 DIAS -SAIU DO EMPREGO RECENTEMENTE \r\nTRABALHAVA DE LIMPEZA A NOITE \r\n3 FILHOS ( 14,12,7 ANOS) MORA SOZINHO, CASA PROPRIA. \r\nNÃO LEMBRA DAS EXPERIENCIAS ANTERIORES, VEIO SEM CURRICULO, SEM CARTEIRA DE TRABALHO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE NO ULTIMO EMPREGO E NÃO LEMBRA DAS EXPERIENCIAS ANTERIORES, VEIO SEM CURRICULO E SEM CARTEIRA DE TRABALHO. \r\nDESPREPARADO PARA A ENTREVISTA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

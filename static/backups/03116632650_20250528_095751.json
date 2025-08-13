@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "10016"
+    ],
+    "nome_completo": [
+        "CENIRA DOS SANTOS PINTO SALDANHA "
+    ],
+    "estado_civil": [
+        "VIÚVO"
+    ],
+    "cep": [
+        " 33938401 "
+    ],
+    "endereco": [
+        "888"
+    ],
+    "numero": [
+        "Rua Vitória"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "VILA BISPO DE MAURA"
+    ],
+    "cidade": [
+        " RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98543-4374"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1967-08-05"
+    ],
+    "idade": [
+        "57"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03116632650"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "GOSTA DE TRABALHAR NA AREA DE AUXILIAR DE SERVIÇOS GERAIS \r\nTEM FEITO BICOS DE LIMPEZA- FAXINAS \r\n1.000 P MÊS "
+    ],
+    "empresa1": [
+        "PADARIA PAULA LTDA "
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "EDIU DEMISSÃO PORQUE ESTAVA SENTINDO UMA DOR NO OMBRO "
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DA PADARIA "
+    ],
+    "empresa2": [
+        "PLENITUDE CASA DIA HOSPEDAGEM PARA IDOSOS "
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDA, O LOCAL MUDOU DE ENDEREÇO E NÃO FICAVA VIAVEL IR TRABALHAR PORQUE A EMPRESA NÃO QUIS PAGAR 2 PASSAGENS "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "K&S EMPRENDIMENTOS "
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia3_anos": [
+        "8"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "DEMITIDA, EMPRESA FALIU "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "GOSTA DE TRABALHAR EM EQUIPE. \r\nALEGA SER PONTUAL, RESPEITAR TODO MUNDO E TRANQUILA. \r\nDISPONIBILIDADE PARA INICIO IMEDIATO , HORAS EXTRAS. \r\nNÃO TEM LIMITAÇÃO NO JOELHO OU COLUNA \r\nDISPONIBILIDADE PARA TRABALHAR QUALQUER HORÁRIO \r\nPREFERENCIA 44 H- SEG A SAB "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

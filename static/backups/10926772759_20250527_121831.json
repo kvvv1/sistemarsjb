@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17627"
+    ],
+    "nome_completo": [
+        "MARCIO LUIZ DE SOUZA ALCANTO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31170490"
+    ],
+    "endereco": [
+        "RUA CAMILO PRATES"
+    ],
+    "numero": [
+        "248"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "UNIÃO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99580-4762"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "RJ"
+    ],
+    "cidade_nasc": [
+        "ANGRA DOS REIS"
+    ],
+    "data_nasc": [
+        "1985-02-22"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10926772759"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR EM TEOLOGIA."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VERZANI & SANDRINI-"
+    ],
+    "funcao1": [
+        "VIGILANTE- 07/2024-10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE SETOR."
+    ],
+    "salario1": [
+        "R$ 2.286,00"
+    ],
+    "atividades_empresa1": [
+        "FAZIA RONDAS E MONITORAMENTO DE CFTV."
+    ],
+    "empresa2": [
+        "SECURITY E VIGILANCIA- TRABALHOU NO BANCO E NA DEFENSORIA PUBLICA"
+    ],
+    "funcao2": [
+        "VIGILANTE PATRIMONIAL- 08/2023-03/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A ENCERRAMENTO DE CONTRATO."
+    ],
+    "salario2": [
+        "R$ 1.995,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "TUTORI- TRABALHOU EM ESCOLA"
+    ],
+    "funcao3": [
+        "PORTEIRO- 06/2023-01/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A TUTORI PERDEU CONTRATO COM A ESCOLA."
+    ],
+    "salario3": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "JA FEZ ENTREVISTA NA JB HÁ 01 ANO; VEIO INTERESSADO EM VAGAS DE PORTARIA;\r\nINDICACAO DE WADERLEY QUE TRABALHA NA JB;\r\nMORA COM A ESPOSA SOMENTE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO JA PARTICIPOU DE ETAPA COM GESTOR E JA FOI REPROVADO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

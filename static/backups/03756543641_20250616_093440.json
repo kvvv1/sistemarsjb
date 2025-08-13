@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1323"
+    ],
+    "nome_completo": [
+        "JOAO PAULO LUIZ "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33120180"
+    ],
+    "endereco": [
+        "ALAMEDA IBIRAPUERA"
+    ],
+    "numero": [
+        "214"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "ASTECA (SÃO BENEDITO)"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 97363-9734"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1978-09-02"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "5"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03756543641"
+    ],
+    "cursos_realizados": [
+        "INFO: BÁSICO\r\n\r\nALEGA QUE SABE MEXER E ENTRAR NO E-MAIL.  BAYDOR E CONDOR"
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "Atualmente trabalha como pedreiro, eletricista, jardinagem, limpeza de piscina, instalação de cameras;\r\n\r\nNão possui curso de eletricista"
+    ],
+    "empresa1": [
+        "RJ - CONTRATO INTERMITENTE "
+    ],
+    "funcao1": [
+        "ENCARREGADOR DE MANUNTENÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU DEMISSÃO POR QUE ERA UM CONTRATO INTERMITENTE E NOS ÚLTIMOS MESES ELE NÃO ESTAVA SENDO CHAMADO. "
+    ],
+    "salario1": [
+        "R$ 2.302,00"
+    ],
+    "atividades_empresa1": [
+        "Eletrica, Hidraulica, Alvenaria, Soldador, Limpeza de Pscina, Jardinagem e limpeza\r\n\r\nLiderou uma equipe de 2 asg e 2 porteiros"
+    ],
+    "empresa2": [
+        "MGS"
+    ],
+    "funcao2": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PERDEU O SETOR E NÃO TINHA OUTRO SETOR"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "Fazia pequenos reparos"
+    ],
+    "empresa3": [
+        "RESIDENCIAL CONQUISTA"
+    ],
+    "funcao3": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "A CONDOMINIO COLOCOU PORTARIA VIRTURAL E FICOU SÓ COM UMA ASG"
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "Fazia pequenos reparos e substituía a portaria "
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA E TEM 5 FILHOS ( 5, 9 , 15, 18 E 25)\r\n\r\nPONTO POSITIVO:  O QUE TIVER QUE FALAR FALA NA HORA\r\n\r\nPONTO NEGATIVO:  ERRAR E NÃO ASSUMI QUE ESTA ERRADO.\r\n\r\nPOSSUI HABILITAÇÃO A E B\r\n\r\n\r\nHOBBY: SAIR COM A FAMÍLIA.\r\n\r\nTEVE DIFICULDADE NO TESTE DE INFORMATICA, CONSEGUIU PREENCHER DE FORMA LENTA, MAS NÃO SOUBE COLOCAR :null POR EXEMPLO."
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18471"
+    ],
+    "nome_completo": [
+        "VANUZIA ANTONIA MARTINS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31530330"
+    ],
+    "endereco": [
+        "Rua dos Javaês"
+    ],
+    "numero": [
+        "390"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Santa Mônica"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99680-5986"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Manhuaçu"
+    ],
+    "data_nasc": [
+        "1981-06-13"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "TÉCNICO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07603071640"
+    ],
+    "cursos_realizados": [
+        "CURSANDO TÉCNICO EM ENFERMAGE- HORARIO DE 18:30 AS 22:15H"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "TATIANA ALEXANDRINA"
+    ],
+    "funcao1": [
+        "DOMESTICA-03/2024-12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POR MOTIVOS PESSOAIS POIS SUA MÃE ESTAVA DOENTE."
+    ],
+    "salario1": [
+        "R$ 1.980,00"
+    ],
+    "atividades_empresa1": [
+        "LAVAVA, PASSAVA, COZINHAVA."
+    ],
+    "empresa2": [
+        "COLEGIO AGAPE"
+    ],
+    "funcao2": [
+        "ASG- 02/2022-09/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS NA ESCOLA ELA NAO ERA SOMENTE ASG, ERA COZINHEIRA, AUXILIAVA AS PROFESSORA EM SALA. ENTAO OPTOU POR SAIR POIS SE SENTIA SOBRECARREGADA."
+    ],
+    "salario2": [
+        "R$ 1.437,16"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DOS PÁTIOS;\r\nVARREAÇÃO DAS SALAS;\r\nLIMPEZA DE MESAS E CARTEIRAS;\r\nFAZIA CAFÉ E LANCHE DAS PROFESSORA;\r\nARRUMAVA A COZINHA DA COPA NO ALMOÇO."
+    ],
+    "empresa3": [
+        "RODRIGO LEMOS"
+    ],
+    "funcao3": [
+        "DOMESTICA- 03/2020-04/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ENCERRARAM DEVIDO A PANDEMIA, ENTAO ELA FOI DESLIGADA."
+    ],
+    "salario3": [
+        "R$ 1.150,00"
+    ],
+    "atividades_empresa3": [
+        "LAVAVA, PASSAVA E COZINHAVA."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n1 FILHA (12 ANOS);\r\nMORA COM O ESPOSO E A FILHA;\r\nQUER VAGAS PROXIMO DO CENTRO- POIS SEU CURSO É NA ANDRADAS- NA FACULDADE SANTA CASA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

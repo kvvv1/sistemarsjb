@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO VENDA NOVA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19159"
+    ],
+    "nome_completo": [
+        "ERMELINDO FRAGA "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "33141122"
+    ],
+    "endereco": [
+        "Beco Santíssima Trindade"
+    ],
+    "numero": [
+        "28"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Nova Esperança (São Benedito)"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 98534-8698"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "São Domingos do Prata"
+    ],
+    "data_nasc": [
+        "1972-04-23"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "99333759620"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "AGILE EMPREENDIMENTOS- TRABALHOU NA SEDE DA AGILE"
+    ],
+    "funcao1": [
+        "FAXINEIRO-13/02/2023 a 06/01/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS O SALARIO ERA BAIXO."
+    ],
+    "salario1": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE VIDROS;\r\nLIMPEZA DE CHÃO, MESAS, CADEIRAS;\r\nBATIA MAQUINA;\r\nLIMPEZA PESADA DE CHAO."
+    ],
+    "empresa2": [
+        "CONSERVO- TRABALHOU NA SEDE"
+    ],
+    "funcao2": [
+        "AUX DE COZINHA- 02/10/2006 a 26/05/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "14"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "A EMPRESA FECHOU E ELE FOI DESLIGADO."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "PREPARACAO DE ALIMENTOS, CAFÉ, LANCHES."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n1 FILHO (16 ANOS);\r\nMORA SOZINHO ATUALMENTE;\r\nSEM QUESTOES DE SAUDE OU RESTRICAO PARA TRABALHO PESADO;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nDESDE JAN DE 2024 ESTA SEM TRABALHAR, SOMENTE AUTONOMO FAZENDO FAXINA E FREELANCE EM EVENTOS;\r\nTEM A LINGUA PRESA PARECE, MAS BOM PERFIL DE ESTABILIDADE.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

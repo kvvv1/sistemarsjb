@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1458"
+    ],
+    "nome_completo": [
+        "GEOVANE LUIZ WANDEKOKE"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31210310"
+    ],
+    "endereco": [
+        "RUA MACHADO DE ASSIS"
+    ],
+    "numero": [
+        "197"
+    ],
+    "complemento": [
+        "CASA ALUGADA"
+    ],
+    "bairro": [
+        "SENHOR DOS PASSOS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98277-2061"
+    ],
+    "email": [
+        "wanderkokegiovane83@gmail.com"
+    ],
+    "estado_nasc": [
+        "ES"
+    ],
+    "cidade_nasc": [
+        "VILA VELHA"
+    ],
+    "data_nasc": [
+        "1983-06-05"
+    ],
+    "idade": [
+        "42"
+    ],
+    "escolaridade": [
+        "TÉCNICO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "ALERGIA A IODO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09221272710"
+    ],
+    "cursos_realizados": [
+        "TÉCNICO INCOMPLETO EM ENFERMAGEM.\r\nInfo: basico - "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "DE 2018 A 2024 FICOU APENAS COMO FREELANCER, FAZIA MUITOS BICOS NA ÁREA DE EVENTOS, JOGOS, ESTÁDIO DE FUTEBOL, A RENDA ERA BOA, CONTUDO ATUALMENTE TEM CHAMADO POUCO"
+    ],
+    "empresa1": [
+        "PICO RESTAURANTE"
+    ],
+    "funcao1": [
+        "GARÇOM-10/2024-ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS QUER VOLTAR PARA A ÁREA DELE, FOI TRABALHAR COMO GARÇOM APENAS POIS NAO PODE FICAR SEM TRABALHAR"
+    ],
+    "salario1": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa1": [
+        "SERVIR O PÚBLICO;\r\n\r\nATENDIMENTO AO CLIENTE;\r\n\r\nAJUDA QUANDO PRECISA NA COZINHA;"
+    ],
+    "empresa2": [
+        "ESQUADRA TRANSPORTE DE VALORES- TRABALHAVA NO MINEIRÃO"
+    ],
+    "funcao2": [
+        "VIGILANTE- 05/2017- 03/2018"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A ESQUADRA PERDEU O CONTRATO PARA OUTRA TERCEIRIZADA."
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "FAZIA REVISTAS;\r\n\r\nFICAVA NA PORTARIA;\r\n\r\nVIGIA DA TORCIDA;\r\n\r\nVIGIA DENTRO DO CAMPO;\r\n\r\nINTERMEDIAÇÃO DE CONFLITOS."
+    ],
+    "empresa3": [
+        "JB CONSERVADORA- TRABALHOU EM CONDOMÍNIO RESIDENCIAL"
+    ],
+    "funcao3": [
+        "PORTEIRO- 2014-2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "A JB PERDEU CONTRATO NO CONDOMÍNIO QUE ELE ESTAVA NA ÉPOCA"
+    ],
+    "salario3": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa3": [
+        "JA COBRIU TANTO EM CONDOMINIO RESIDENCIAL QUANTO COMERCIAL;\r\n\r\nCONTROLE DE ENTRADA E SAÍDA DE PESSOAS E VEÍCULOS;\r\n\r\nUTILIZAVA COMPUTADOR PARA FAZER O CONTROLE, SEGUNDO ELE."
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS VAGAS ATRAVÉS DE UM GRUPO DE VAGAS;\r\n\r\nJA TRABALHOU NA JB EM 2015 - ; \r\n\r\nMORA SOZINHO;\r\n\r\nATÉ 2 ONIBUS DE DESLOCAMENTO É OK;\r\n\r\nPREFERENCIA EM TRABALHAR NOTURNO, MAS TAMBEM PODE DIURNO (DEMONSTROU TOTAL DISPONIBILIDADE CASO NAO TENHA NOTURNO);\r\n\r\nDE 2018 A 2024 FICOU APENAS COMO FREELANCER, FAZIA MUITOS BICOS NA ÁREA DE EVENTOS, JOGOS, ESTÁDIO DE FUTEBOL, A RENDA ERA BOA, CONTUDO ATUALMENTE TEM CHAMADO POUCO;\r\n\r\nAGUARDANDO O ENVIO DA CTPS DIGITAL DELE, NAO TROUXE CARTEIRA FISICA NEM DIGITAL;\r\n\r\nINFORMÁTICA: APROVADO, PREENCHEU TUDO CORRETAMENTE E COM AGILIDADE."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

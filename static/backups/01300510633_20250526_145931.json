@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7340"
+    ],
+    "nome_completo": [
+        "CRISTIANO PAULA DE SOUZA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31155650"
+    ],
+    "endereco": [
+        "30"
+    ],
+    "numero": [
+        "Rua Itajaí"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "PALMARES"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99396-7402"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1979-04-20"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01300510633"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO - SANTA DORATEIA "
+    ],
+    "funcao1": [
+        "OPERADOR DE GRAFICO "
+    ],
+    "tempo_permanencia1_anos": [
+        "12"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, NÃO INFORMARAM O MOTIVO. "
+    ],
+    "salario1": [
+        "R$ 3.000,00"
+    ],
+    "atividades_empresa1": [
+        "OPERAÇÃO DE IMPRESSORAS OFFSET E DIGITAIS.\r\n? AJUSTE E CONTROLE DE GUILHOTINAS PARA CORTE PRECISO DE MATERIAIS.\r\n? SUPERVISÃO DA QUALIDADE DE IMPRESSÃO, GARANTINDO FIDELIDADE ÀS ESPECIFICAÇÕES.\r\n? COLABORAÇÃO COM A EQUIPE DE DESIGN PARA AJUSTES EM ARQUIVOS E\r\nOTIMIZAÇÃO DE PROCESSOS.\r\n? MANUSEIO DE DOBRADEIRAS.\r\n? SEPARAÇÃO E MONTAGEM DE MATERIAIS.\r\n? CONTROLE DE ESTOQUE DE MATERIAIS GRÁFICOS E INSUMOS DE IMPRESSÃO"
+    ],
+    "empresa2": [
+        "AZUL SERVIÇOS "
+    ],
+    "funcao2": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, NÃO INFORMARAM O MOTIVO "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CONTROLAR ACESSO DE PESSOAS \r\nPREVENÇÃO DE DADOS "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DA VAGA ATRAVES DO AMIGO \r\nDESEMPREGADO - 2 MESES\r\nCASADO COM REGISTRO CIVIL- 1 FILHA 15 ANOS \r\nCONHECIMENTO EM INFORMÁTICA BASICO: \r\nRECEBENDO SEGURO- FALTA 2 PARCELAS. \r\nDISPONIBILIDADE PARA INICIO IMEDIATO- \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FALA UM POUCO EMBOLADO, PARECIA QUE ESTAVA MEIO BEBADO "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

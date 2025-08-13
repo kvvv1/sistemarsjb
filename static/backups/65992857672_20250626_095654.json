@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19310"
+    ],
+    "nome_completo": [
+        "WILSON DE SOUSA ALMEIDA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32404706"
+    ],
+    "endereco": [
+        "Beco Dionísio"
+    ],
+    "numero": [
+        "121"
+    ],
+    "complemento": [
+        "CS A"
+    ],
+    "bairro": [
+        "Marilândia"
+    ],
+    "cidade": [
+        "Ibirité"
+    ],
+    "telefone": [
+        "(31) 99181-1040"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1964-09-15"
+    ],
+    "idade": [
+        "60"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "65992857672"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "MUDANÇAS - CARREGANDO MOVEIS, TRABALHA COM O AMIGO QUE TEM UM CAMINHÃO 1.800,00"
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- SINTRAM ( SINDICATO DOS TRABALHADORES) 08/02/2022-05/07/2024"
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, REDUÇÃO DE QUADRO "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CONTROLAVA ACESSO DE FUNCIONARIOS E CANDIDATOS, CAMINHÕES E CARROS \r\nFUNCIONARIOS: ATRAVES DE CRACHA E MATRICULA \r\nCANDIDATOS: ANOTAVA O NOME NA PLANILHA E MANDAVA PARA O RH \r\nCAMINHÕES: ANOTAVA AS PLACAS, PESAVA NA BALANÇA E LIBERAVA A ENTRADA\r\nCARROS: ANOTAÇÃO DAS PLACAS . \r\nPORTARIA INFORMATIZADA \r\nTRABALHOU DIURNO E NOTURNO "
+    ],
+    "empresa2": [
+        "JB  CONSERVADORA "
+    ],
+    "funcao2": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        "7"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, DEVIDO A PANDEMIA, PEDIU PARA REDUZIR O QUADRO "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "GESTOR JEFFERSON \r\nTRABALHAVA EM CONDOMINIO  "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "INDICAÇÃO SUPERVISOR ANDRE\r\nDESEMPREGADO- 1 ANO \r\nCASADO COM REGISTRO CIVIL, 3 FILHOS ( 26,28, 8 ANOS) \r\nCONHECIMENTO EM INFORMATICA BASICO - \r\nINDICADO PARA O COLEGIO SANTO ANTONIO\r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS. \r\nFALTA 4 ANOS PARA APOSENTAR \r\nSEM LIMITAÇÃO A MOBILIDADE E SAUDE \r\nAPESAR DA IDADE, MOSTRA UMA BOA DESENVOLTURA, BOA ESTABILIDADE NOS EMPREGOS \r\nINDICAÇÃO CLIENTE E ANDRE "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "André Buzin"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

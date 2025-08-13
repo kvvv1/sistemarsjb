@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "JOSE FABIO DE ASSUNCAO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30451660"
+    ],
+    "endereco": [
+        "Rua Doze de Maio"
+    ],
+    "numero": [
+        "40"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "Alpes"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99612-5134"
+    ],
+    "email": [
+        "fabio.assuncao.7000@gmail.com"
+    ],
+    "estado_nasc": [
+        "SE"
+    ],
+    "cidade_nasc": [
+        "Aracaju"
+    ],
+    "data_nasc": [
+        "1980-06-17"
+    ],
+    "idade": [
+        "44"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "81254237534"
+    ],
+    "cursos_realizados": [
+        "Empilhadeira e agente de limpeza\r\nInfo:  básico - Não tem familiaridade. "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COnsorcio GRCN"
+    ],
+    "funcao1": [
+        "Bombeiro"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "Pediu demissão devido a distancia"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "br comercio "
+    ],
+    "funcao2": [
+        "aux de produção"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "saiu para trabalhar no consorcio grcn"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "completa"
+    ],
+    "funcao3": [
+        "agente de esgoto"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        "10"
+    ],
+    "motivo_saida3": [
+        "saiu devido a distancia"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "prefere noturno devido ao valor do salário \r\nmora com a companheira na qual vai se casar dia 14 e tem 4 filhos ( 21,19, 13 e 10 anos)\r\nponto positivo: sincero. \r\nprocura a vaga de porteiro devido a renda. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "sem perfil para a vaga, má comunicação, sem estabilida"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

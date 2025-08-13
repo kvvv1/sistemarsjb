@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "RECEPCIONISTA,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18525"
+    ],
+    "curriculo": [
+        "ISABELA BARRETO.pdf"
+    ],
+    "nome_completo": [
+        "ISABELA CRISTINA SOUZA BARRETO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31998020"
+    ],
+    "endereco": [
+        "Rua das Almas"
+    ],
+    "numero": [
+        "62"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Conjunto Paulo VI"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98389-4451"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1998-08-29"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14072158682"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "VENDE BIJOUTERIAS, FAZ SOMBRANCELHA EM CASA "
+    ],
+    "empresa1": [
+        "ONCOCLINICAS "
+    ],
+    "funcao1": [
+        "ATENDENTE/ RECEPTIVO "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, ENCERRAMENTO DE CONTRATO "
+    ],
+    "salario1": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa1": [
+        "Atendimento telefônico, agendamento e cancelamento de consulta,\r\nconfirmação de planos de saúde."
+    ],
+    "empresa2": [
+        "FUNDAÇÃO DOM CABRAL "
+    ],
+    "funcao2": [
+        "AUXILIAR ADMINISTRATIVO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, CONTRATO PARA COBRIR FERIAS E DEPOIS AS FERIAS FINALIZARAM "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "Atendimento telefônico,entrega e recebimento de documentos internos e\r\nexternos, lançamento de dados em planilhas e apoio a outros setores quando\r\nnecessários."
+    ],
+    "empresa3": [
+        "POSTO DE SAUDE PARAISO "
+    ],
+    "funcao3": [
+        "RECEPCIONISTA"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI UM CONTRATO DE ESTAGIO QUANDO ESTAVA ESTUDANDO, CONTRATO ENCERROU TINHA QUE FAZER CURSO E NÃO FEZ "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "Atendimento ao paciente, marcação e remarcação de consultas no sistema,\r\natendimento telefônico, acompanhamento do paciente até o consultório."
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DO COLEGA QUE TRABALHA NA JB \r\nDESEMPREGADA- 2 ANOS \r\nENGRAVIOU, DEU PRIORIDADE PARA O FILHO E QUER VOLTAR PARA O MERCADO DE TRABALHO \r\nCASADO, FILHOS ( 6,2 ANOS)   - MORA DE ALUGUEL. \r\nALEGA SER ATENCIOSA, PRESTATIVA, GOSTA DE AJUDAR AS PESSOAS, SABE TRABALHAR EM EQUPE \r\nCONHECIMENTO EM INFORMATICA INTERMEDIARIO \r\nDISPONIBILIDADE PARA 12X36- 44H SEG A SAB \r\nDISPONIBILIDADE PARA INICIO IMEDIATO. \r\nBOA COMUNICAÇÃO, BOM PERFIL PARA RECEPCIONISTA OU PORTARIA "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

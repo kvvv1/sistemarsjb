@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19300"
+    ],
+    "nome_completo": [
+        "HENRIQUE BARBOSA DOS PASSOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34001179"
+    ],
+    "endereco": [
+        "Rua Corinto"
+    ],
+    "numero": [
+        "70"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Cristais"
+    ],
+    "cidade": [
+        "Nova Lima"
+    ],
+    "telefone": [
+        "(31) 99117-9341"
+    ],
+    "email": [
+        "henriquedospasso@yahoo.com.br"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Nova Lima"
+    ],
+    "data_nasc": [
+        "1988-01-25"
+    ],
+    "idade": [
+        "37"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09496258689"
+    ],
+    "cursos_realizados": [
+        "Mope\r\nInfo:Não tem conhecimento. "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHAVA VIAJANDO COMO MOTORISTA DE CAMINHÃO. "
+    ],
+    "empresa1": [
+        "turilessa"
+    ],
+    "funcao1": [
+        "motorista ubarno"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Foi desligado - alega que não sabe o motivo. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "cobrava a passagem e dirigia."
+    ],
+    "empresa2": [
+        "assosiação cuidar bem"
+    ],
+    "funcao2": [
+        "asg"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "6"
+    ],
+    "motivo_saida2": [
+        "pediu desligamento"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "expresso t.s"
+    ],
+    "funcao3": [
+        "motirsta de carreta"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Pediu demissão por que estava gastando muito dinheiro com o deslocamento. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM OS PAIS E NAÕ TEM FILHOS. \r\nnão tem o dedão direito e não possui laudo. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "não desenvolveu uma boa comunicação durante a entrevista, pediu demissão de um trabalho por não se adptar ao servi"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

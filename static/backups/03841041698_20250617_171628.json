@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        ""
+    ],
+    "registro_id": [
+        "539"
+    ],
+    "nome_completo": [
+        "MAYKO LEANDRO MONRROE PEREIRA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31525380"
+    ],
+    "endereco": [
+        "RUA GERALDO JACOB"
+    ],
+    "numero": [
+        "74"
+    ],
+    "complemento": [
+        "CS"
+    ],
+    "bairro": [
+        "SANTA MÔNICA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99175-7874"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MA"
+    ],
+    "cidade_nasc": [
+        "SÃO LUÍS"
+    ],
+    "data_nasc": [
+        "1979-11-15"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "None"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03841041698"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE- ULTIMA RECICLAGEM EM 2020. NÃO ESTA RECICLADO."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "MGS SERVIÇOS "
+    ],
+    "funcao1": [
+        "FISCAL DE VIAS URBANAS "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "NÃO QUER SAIR, QUER CONCILIAR COM O EMPREGO ATUAL. "
+    ],
+    "salario1": [
+        "R$ 1.900,00"
+    ],
+    "atividades_empresa1": [
+        "Faz a abordagem de camelos/ ambulantes \r\n\r\nLojistas colocar a mercadoria onde atrapalha a passagem do pedestre.\r\n\r\nTrabalha de 07:00 as 16:00 "
+    ],
+    "empresa2": [
+        "OTIMO "
+    ],
+    "funcao2": [
+        "FISCAL DE ESTAÇÃO "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PORQUE PASSOU NO CONCURSO DA MGS "
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "CONSERVADORA ELIANE "
+    ],
+    "funcao3": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "DEMITIDO, A EMPRESA FECHOU ERA MUITO PEQUENA. "
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "ENVIOU O CURRÍCULO.\r\nEMPREGADO ATUALMENTE - QUER CONCILIAR COM O EMPREGO ATUAL E SÓ TEM DISPONIBILIDADE 12X36 Á NOITE. (ALEGA QUE SEMPRE TRABALHOU EM HORÁRIO NOTURNO E CONCILIANDO COM OUTRO EMPREGO)\r\nQUER OFERECER A EXPERIÊNCIA QUE TEM VASTA EM PORTARIA E SEGURANÇA. \r\nFAZ USO DE COMPUTADOR EM CASA: INFORMÁTICA INTERMEDIARIO.. \r\nTEM UMA BOA EXPERIENCIA, BOA COMUNICAÇÃO E ESTABILIDADE. PORÉM QUER CONCILIAR E SÓ QUER EM HORÁRIO NOTURNO."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

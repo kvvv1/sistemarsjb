@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18821"
+    ],
+    "nome_completo": [
+        "FELIPE AUGUSTO DE ARAUJO "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "33888050"
+    ],
+    "endereco": [
+        "rua dr ailton de oliveira"
+    ],
+    "numero": [
+        "386"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "neviana"
+    ],
+    "cidade": [
+        "ribeirao das neves"
+    ],
+    "telefone": [
+        "(31) 99497-2540"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1988-06-22"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09914113664"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "IFLA FACILITES- TRABALHOU EM CONDOMINIO E DEPOIS NA UPA"
+    ],
+    "funcao1": [
+        "PORTEIRO- 06/2022-11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS A EMPRESA PERDEU SETOR ONDE ELE ESTAVA, E O SETOR PARA REMANEJAR NAO DARIA PARA ELE."
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO APENAS;\r\nPORTEIRO NOTURNO;\r\nENTRADA E SAIDA DE PESSOAS;\r\nUTILIZAVA SISTEMA BYDOR."
+    ],
+    "empresa2": [
+        "TAMASA ENGENHARIA"
+    ],
+    "funcao2": [
+        "VIGIA- 05/2023-12/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS NAO ESTAVA DANDO CONTA DE CONCILIAR."
+    ],
+    "salario2": [
+        "R$ 1.485,00"
+    ],
+    "atividades_empresa2": [
+        "VIGILANCIA DA EMPRESA;\r\nRONDAS"
+    ],
+    "empresa3": [
+        "CONSERVO"
+    ],
+    "funcao3": [
+        "PORTEIRO- 03/2016-10/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PERCA DE VARIOS SETORES DA EMPRESA, NAO TERIA OUTRO PARA REMANEJAMENTO."
+    ],
+    "salario3": [
+        "R$ 1.400,00"
+    ],
+    "atividades_empresa3": [
+        "PORTEIRO NOTURNO;"
+    ],
+    "observacoes": [
+        "3 ENTREVISTA NA JB, NUNCA FOI CHAMADO PORQUE IRIA CONCILIAR, E AGORA ESTÁ DISPONIVEL; NAO É EX FUNCIONARIO;\r\n1 FILHA (6 ANOS);\r\nMORA SOZINHO;\r\nESTAVA RECEBENDO SEGURO DESEMPREGO ATÉ ENTAO;\r\nPCD- POSSUI LAUDO- ARQUIVADO NA FICHA;\r\nDISPONIBILIDADE TOTAL DE HORARIO;"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO,PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1455"
+    ],
+    "nome_completo": [
+        "JONATHAS RODRIGUES ALVES LIMA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32676235"
+    ],
+    "endereco": [
+        "AVENIDA JUIZ MARCO TÚLIO ISAAC"
+    ],
+    "numero": [
+        "9285"
+    ],
+    "complemento": [
+        "APT"
+    ],
+    "bairro": [
+        "NOVA BADEN"
+    ],
+    "cidade": [
+        "BETIM"
+    ],
+    "telefone": [
+        "(31) 99970-3595"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1989-04-28"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08666567660"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "TERRABEL FLORESTAL LTDA"
+    ],
+    "funcao1": [
+        "PORTEIRO- 05/12/2023- 15/10/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, A EMPRESA CORTOU OS PORTEIROS DIURNOS POIS JA TINHAM RECEPCIONISTAS"
+    ],
+    "salario1": [
+        "R$ 1.977,00"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ENTRADA E SAÍDA DE FUNCIONÁRIOS E VISITANTES;\r\n\r\nMONITORAMENTO CFTV;\r\n\r\nENTRADA E SAIDA DE VEÍCULOS;\r\n\r\nATENDIMENTO AO TELEFONE;\r\n\r\nCONTROLE TANTO INFORMATIZADO QUANTO MANUAL."
+    ],
+    "empresa2": [
+        "POLLYRUBER SERVICE"
+    ],
+    "funcao2": [
+        "VIGIA-19/10/2023-27/11/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        "45"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A VAGA ERA PARA COBRIR FERIAS E ELE JA ENTROU SABENDO"
+    ],
+    "salario2": [
+        "R$ 2.100,00"
+    ],
+    "atividades_empresa2": [
+        "VIGIA NOTURNO;\r\n\r\nCONTROLE DE ENTRADA E SAÍDA DE FUNCIONÁRIOS E VISITANTES;\r\n\r\nMONITORAMENTO CFTV;\r\n\r\nENTRADA E SAIDA DE VEÍCULOS;\r\n\r\nATENDIMENTO AO TELEFONE;\r\n\r\nCONTROLE TANTO INFORMATIZADO QUANTO MANUAL;\r\n\r\nUTILIZAVA RÁDIO PARA COMUNICAR DURANTE A NOITE."
+    ],
+    "empresa3": [
+        "CONDOMINIO EDIFICO PALAZZO TOSCANA- RESIDENCIAL"
+    ],
+    "funcao3": [
+        "PORTEIRO- 12/2016-18/03/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "6"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "CONVERSOU COM O CONDOMÍNIO PARA SER DESLIGADO, FEZ UM ACORDO PARA RECEBER O ACERTO, POIS PRECISAVA PAGAR O APARTAMENTO DELE."
+    ],
+    "salario3": [
+        "R$ 1.800,00"
+    ],
+    "atividades_empresa3": [
+        "DIURNO;\r\n\r\nCONDOMÍNIO DE LUXO;\r\n\r\nCADASTRO DETALHADO DE VISITANTES POIS O CONDOMINIO ERA CRITERIOSO;\r\n\r\nENTREGA E RECEBIMENTO DE MERCADORAS;\r\n\r\nCONTROLE DE ACESSO DE VEÍCULOS;\r\n\r\nFAZIAM MANUTENÇÕES: LIMPEZA DA PISCINA 2X NA SEMANA, PEQUENOS REPAROS (CANO, LAMPADA, FIO) MANUTENÇÃO NO JARDIM, CONFIGURAÇÃO DE CONTROLE DO PORTÃO E TAG DE ENTRADA DE MORADORES, MANUTENÇÕES HIDRÁULICAS.\r\n\r\n"
+    ],
+    "observacoes": [
+        "NUNCA FEZ ENTREVISTA NA JB; NÃO É EX FUNCIONÁRIO;\r\n\r\n2 FILHOS (16,10 ANOS);\r\n\r\nMORA COM A ESPOSA E OS FILHOS;\r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\n\r\nESTAVA BEM VESTIDO, BOA APRESENTAÇÃO PESSOAL, EDUCADO;\r\n\r\nPERFIL SE ENCAIXA TANTO PARA PORTARIA QUANTO PARA ZELADOR;\r\n\r\nINFORMÁTICA: APROVADO, DIGITAÇÃO RÁPIDA, PREENCHEU TUDO CORRETAMENTE, UTILIZANDO AS TECLAS CORRETAS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Wendel Dutra"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

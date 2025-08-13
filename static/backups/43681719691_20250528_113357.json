@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "2710"
+    ],
+    "nome_completo": [
+        "RONALDO DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31230590"
+    ],
+    "endereco": [
+        "RUA JEQUITAÍ"
+    ],
+    "numero": [
+        "438"
+    ],
+    "complemento": [
+        "CX 2  - ALUGADO"
+    ],
+    "bairro": [
+        "SANTO ANDRÉ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98919-2463"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1966-02-21"
+    ],
+    "idade": [
+        "59"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "ABROK - PRESSÃO "
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "43681719691"
+    ],
+    "cursos_realizados": [
+        "CURSO DE INFORMATICA BÁSICA - UTILIZA O COMPUTADOR NO TRABALHO"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "TOP SERVES"
+    ],
+    "funcao1": [
+        "PORTEIRO/BALANCEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR DEVIDO AO SALARIO "
+    ],
+    "salario1": [
+        "R$ 1.200,00"
+    ],
+    "atividades_empresa1": [
+        "Fica na portaria\r\n\r\nfaz pesagem dos caminhões através do computador \r\n\r\n12x36 só sabado domingo e feriado"
+    ],
+    "empresa2": [
+        "CONSERVADORA CAMPOS"
+    ],
+    "funcao2": [
+        "CONTROLADOR DE ACESSO "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PERDEU O SETOR -  NÃO CONSEGUIU OUTRO HRARIO"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "fazia cadastro de pessoas\r\n\r\nlibrava acesso\r\n\r\nrecebia encomenda \r\n\r\nanotava em livros. "
+    ],
+    "empresa3": [
+        "GRUPO IDEAL"
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ENTROU PARA COBRIR LICENÇA"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "MORA COM UMA COMPANHEIRA \r\n\r\nTEM FILHOS ( 15, 29 , 23, 31)\r\n\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ONIBUS ATE O SETOR. \r\n\r\nPONTO POSITIVO: PONTUAL\r\n\r\nPONTO NEGATIVO: PERFECCIONISTA \r\n\r\nTEM INTERESSE EM VAGA DE APOIO OU FERISTE. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

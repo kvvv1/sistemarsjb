@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7006"
+    ],
+    "nome_completo": [
+        "MARIA REJENARA BATISTA DE ARAUJO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30220420"
+    ],
+    "endereco": [
+        "83"
+    ],
+    "numero": [
+        "Rua Sacramento"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "SERRA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(21) 98272-6733"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "RN"
+    ],
+    "cidade_nasc": [
+        "BARCELONA"
+    ],
+    "data_nasc": [
+        "1978-01-10"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07592649705"
+    ],
+    "cursos_realizados": [
+        "SUPERIOR EM ENGENHARIA CIVIL\r\nFAZENDO ENGENHARIA DE SOFTWARE - 4° PERIODO ( EAD) \r\n"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "FAZ FREELANCES COMO CORRETORA- CAPTAÇÃO DE CLIENTES NA DIRECIONAL ENGENHARIA \r\n"
+    ],
+    "empresa1": [
+        ""
+    ],
+    "funcao1": [
+        ""
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "A CANDIDATA FICOU SABENDO DA VAGA ATRAVÉS DA DAIA, DO PRÉDIO ANTÔNIO DE ALBURQUEQUE. ELA ESTÁ DESEMPREGADA HÁ 10 ANOS E POSSUI 3 FILHOS (DE 28, 26 E 19 ANOS). RECENTEMENTE, VEIO PARA BELO HORIZONTE EM BUSCA DE EMPREGO E ESTÁ MORANDO COM DUAS AMIGAS, ENQUANTO OS FILHOS PERMANECEM NO RIO DE JANEIRO.\r\nSUA PRETENSÃO SALARIAL É DE R$ 2.500,00.\r\nELA ESTÁ FORA DO MERCADO DE TRABALHO HÁ ALGUM TEMPO E VEM DE OUTRAS ÁREAS. BUSCA UMA OPORTUNIDADE NA ÁREA DE PORTARIA, APENAS PORQUE ESTA SEM OPORTUNIDADE DE EMPREGO NO MOMENTO, MAS QUALQUER OUTRA OPORTUNIDADE QUE APARECER NA SUA AREA, PEDIRIA DESLIGAMENTO. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL, SEM FOCO, BUSCA QUALQUER OPORTUNIDADE QUE APARECER, VEM DA AREA COMERCIAL/ VENDAS. \r\nQUER A OPORTUNIDADE DE PORTEIRA, APENAS POR NÃO ESTAR CONSEGUINDO OUTRA OPORTUNIDADE \r\n"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

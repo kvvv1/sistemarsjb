@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "SAMUEL DE MATOS ALMEIDA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30882020"
+    ],
+    "endereco": [
+        "Rua Vulcânia"
+    ],
+    "numero": [
+        "11"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "Conjunto Celso Machado"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98316-7055"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Sabará"
+    ],
+    "data_nasc": [
+        "1997-05-17"
+    ],
+    "idade": [
+        "27"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01972447696"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DOMINGOS COSTA"
+    ],
+    "funcao1": [
+        "AUX ARMAZENAGEM- 10/2024-11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS ACHOU A EMPRESA DESORGANIZADA."
+    ],
+    "salario1": [
+        "R$ 1.563,17"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "OTAVIANO NEVES"
+    ],
+    "funcao2": [
+        "AUX DE LAVANDERIA- 05/2022-01/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A LAVANDERIA DO HOSPITAL FOI TERCERIZADA."
+    ],
+    "salario2": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "DMA DISTRIBUIDORA"
+    ],
+    "funcao3": [
+        "AUX DE PERECIVEIS- 11/2020-12/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS NAO SE ADAPTOU, IA TRABALHAR COM PERECIVEIS MAS COLOCARAM ELE PARA SER REPOSITOR, SEGUNDO ELE."
+    ],
+    "salario3": [
+        "R$ 1.136,18"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nDARIA PARA PORTARIA OSTENSIVA POIS NAO TEM INFORMATICA;\r\nMORA COM OS PAIS SOMENTE;\r\nQUER VAGA 12X36- PREFERE NOTURNO MAS PODE DIURNO TAMBEM;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO RECLAMOU DAS"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

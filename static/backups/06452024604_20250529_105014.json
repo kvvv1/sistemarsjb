@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17509"
+    ],
+    "nome_completo": [
+        "MARCELO GOMES FERREIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30660660"
+    ],
+    "endereco": [
+        "RUA WANDER AFONSO"
+    ],
+    "numero": [
+        "48"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "OLARIA (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99204-1149"
+    ],
+    "email": [
+        "marcellogomes861@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BUENÓPOLIS"
+    ],
+    "data_nasc": [
+        "1983-08-26"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06452024604"
+    ],
+    "cursos_realizados": [
+        "INFO: BÁSICO - DIGITAÇÃO\r\nHIDRÁULICA: ALEGA QUE TEM CONHECIMENTO BÁSICO, MAS NÃO SOUBE DESCREVER BEM\r\nELÉTRICA:  ALEGA QUE TEM CONHECIMENTO BÁSICO, MAS NÃO SOUBE DESCREVER BEM"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "JARDIM SERVES"
+    ],
+    "funcao1": [
+        "VIGIA NOTURNO"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POR QUE NÃO QUERIA MUDAR DE SETOR"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ACESSO \r\nRONDA\r\nMONITORAVA CÂMERA\r\nENTRADA E SAÍDA DE VEICULO"
+    ],
+    "empresa2": [
+        "MINAS GUARDA"
+    ],
+    "funcao2": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PARA ENTRAR NA JARDIM SERVES POR SER MAIS PROXIMO DE CASA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "MANUTENÇÃO NA ÁREA PREDIAL"
+    ],
+    "empresa3": [
+        "UNISERVE"
+    ],
+    "funcao3": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POR REDUÇÃO DE CUSTOS."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "FICAVA A PORTA GIRATORIA"
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA E TEM DOIS FILHOS ( 15 E 8 ANOS)\r\nALEGA QUE É TRANQUILO PARTICIPAR DA LIMPEZA - TRABALHOU NA INDÚSTRIA EM 3 MARIAS\r\nPONTO POSITIVO: EDUCADO\r\nPONTO NEGATIVO: ANSIOSO \r\n\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

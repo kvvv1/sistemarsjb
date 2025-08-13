@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8165"
+    ],
+    "nome_completo": [
+        "PAULO HENRIQUE ALVES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30285300"
+    ],
+    "endereco": [
+        "625"
+    ],
+    "numero": [
+        "Rua Tebas"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "VERA CRUZ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98359-2914"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "0994-11-02"
+    ],
+    "idade": [
+        "1030"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13916668609"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "EMPREENDIMENTOS FAENA INFINITY- OBRA DE CONSTRUÇÃO CIVIL"
+    ],
+    "funcao1": [
+        "MEIO OFICIAL- 03/2022-06/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS A OBRA ESTAVA PREJUDICANDO A SAÚDE DELE, DISSE QUE CARREGAVA MUITO PESO."
+    ],
+    "salario1": [
+        "R$ 1.450,00"
+    ],
+    "atividades_empresa1": [
+        "AUXILIAVA O PEDREIRO E OS AJUDANTES;\r\n"
+    ],
+    "empresa2": [
+        "HELIO JOAO BENEDITO"
+    ],
+    "funcao2": [
+        "AJUDANTE DE SERRALHEIRO- 03/2020-12/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "9"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A EMPRESA NAO IA MAIS TER SERRALHERIA."
+    ],
+    "salario2": [
+        "R$ 1.177,00"
+    ],
+    "atividades_empresa2": [
+        "SERRALHERIA DE MATERIAIS"
+    ],
+    "empresa3": [
+        "COND EDIFICIO RIO DOCE"
+    ],
+    "funcao3": [
+        "SERVENTE-03/2019-02/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO PELO CONDOMÍNIO POIS ENTROU UMA CONSERVADORA COM CONTRATO NO CONDOMÍNIO."
+    ],
+    "salario3": [
+        "R$ 1.111,00"
+    ],
+    "atividades_empresa3": [
+        "DESCARREGAVA CAMINHÃO;\r\nFAZIA LIMPEZA;\r\nFAZIA UM POUCO DE TUDO NO CONDOMÍNIO"
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIO; NUNCA HAVIA FEITO ENTREVISTA NA JB;\r\n1 FILHO (1 ANO E 07 MESES);\r\nMORA COM A ESPOSA E O FILHO;\r\nOUTRA EXPERIENCIA: 1 ANO E 01 MES COMO VARREDOR;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATO TEM INTERESSE SOMENTE EM VAGAS DE PORTARIA, NAO QUER OUTRAS VAGAS, CONTUDO NAO TEM COMUNICAÇÃO BOA PARA PORTARIA E NEM EXPERIENCIA COM INFORMÁTICA.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATO SEM INFORMÁTICA;\r\nCOMUNICACAO RUIM."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6634"
+    ],
+    "nome_completo": [
+        "MARINEIDE DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30865100"
+    ],
+    "endereco": [
+        "250"
+    ],
+    "numero": [
+        "Ipacaraí"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "PINDORAMA "
+    ],
+    "cidade": [
+        "BELO HORIZONTE "
+    ],
+    "telefone": [
+        "(31) 98461-2131"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "TEÓFILO OTONI"
+    ],
+    "data_nasc": [
+        "1968-10-06"
+    ],
+    "idade": [
+        "56"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "74799746634"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "BH SHOPPING"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS-10/2025-01/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "SERÁ DESLIGADA POIS A VAGA ERA TEMPORÁRIA, PARA ALTA DEMANDA DE FIM DE ANO."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZAZA DA PRAÇA DE ALIMENTAÇÃO;\r\nLIMPA MESA;\r\nRECOLHE LIXO;\r\nLIMPA CHÃO;\r\nNAO BATE MÁQUINA."
+    ],
+    "empresa2": [
+        "HOSPITAL VERA CRUZ"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS NAO SE ADAPTOU POIS VIA MUITO SANGUE."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "TEATRO SESI MINAS"
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "11"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS TRABALHAVA DE 14 AS 22H E QUERIAM TROCA-LA PARA A PARTE DA MANHÃ, COMO NAO IA PODER PEDIU DESLIGAMENTO."
+    ],
+    "salario3": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA; JA CONHECIA A JB, JA VEIO FAZER FICHA MAS NUNCA FOI CHAMADA;\r\n4 FILHOS (35,27,24,19);\r\nSÓ TEM DISPONIBILIDADE PARA TRABALHAR A PARTIR DE 13:40HRS OU VAGA NOTURNA;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL PARA A JB;\r\nSÓ PODE TRABALHAR EM PERIODO NOTURNO;\r\nSEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

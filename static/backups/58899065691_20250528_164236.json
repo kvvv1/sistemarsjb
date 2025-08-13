@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12409"
+    ],
+    "nome_completo": [
+        "ISABEL CRISTINA FERREIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30240580"
+    ],
+    "endereco": [
+        "85"
+    ],
+    "numero": [
+        "Rua Arauto"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SÃO LUCAS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99227-8153"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1966-03-04"
+    ],
+    "idade": [
+        "59"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "58899065691"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "FRATERNIDADE ESPIRITA CAMINHO A LUZ"
+    ],
+    "funcao1": [
+        "COZINHEIRA- 02/09/2024- 12/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS O CONTRATO ERA TEMPORÁRIO PARA COBRIR UM AFASTAMENTO."
+    ],
+    "salario1": [
+        "R$ 1.946,00"
+    ],
+    "atividades_empresa1": [
+        "PREPARAÇÃO DE ALIMENTOS;\r\nLIMPEZA DA COZINHA."
+    ],
+    "empresa2": [
+        "TOKARSKI & CIA- FÁRMACIA"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS- 03/10/2022-16/04/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA DEVIDO A CORTE DE FUNCIONÁRIOS."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE VIDROS, PAREDES, BANHEIRO, PISO, MÓVEIS;\r\nLIMPEZA MANUAL, NAO PRECISAVA BATER MÁQUINA."
+    ],
+    "empresa3": [
+        "KTM ADMINISTRAÇÃO"
+    ],
+    "funcao3": [
+        "VARREDORA- 11/2018-02/2021"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA DEVIDO A PANDEMIA DA COVID."
+    ],
+    "salario3": [
+        "R$ 1.300,00"
+    ],
+    "atividades_empresa3": [
+        "VARREÇÃO DE RUA E GARI."
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONÁRIA; NUNCA FEZ ENTREVISTA NA JB;\r\n3 FILHOS (17,38,36);\r\nMORA COM A FILHA MAIS NOVA APENAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nEXPERIENCIAS FORAM CONFERIDAS NA CTPS DIGITAL;\r\nQUER UM EMPREGO FIXO PARA TER ESTABILIDADE PARA PODER APOSENTAR;\r\nCANDIDATA TEM BOM PERFIL DE ESTABILIDADE;\r\nÉ UMA PESSOA BEM CALMA, ATÉ MESMO A COMUNICAÇÃO É MAIS CALMA.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "REPROVADA PESQUISA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

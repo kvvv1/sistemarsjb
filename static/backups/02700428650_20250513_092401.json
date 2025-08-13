@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "NEY MARCOS XAVIER "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31050560"
+    ],
+    "endereco": [
+        "Rua Tucuman"
+    ],
+    "numero": [
+        "1008"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "São Geraldo"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99928-7605"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1966-10-21"
+    ],
+    "idade": [
+        "58"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02700428650"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ANJOS DA GUARDA- TRABALHAVA NO MATER DEI NOVA LIMA"
+    ],
+    "funcao1": [
+        "VIGIA- 31/10/2019- 11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE CONTRATO, NAO HAVIA NOVO SETOR PARA ELE."
+    ],
+    "salario1": [
+        "R$ 1.990,00"
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ENTRADA E SAIDA;\r\nAPENAS CONTROLE FISICO, SEM REGISTROS\r\n"
+    ],
+    "empresa2": [
+        "GWR- TRABALHOU NO SESC"
+    ],
+    "funcao2": [
+        "PORTEIRO- 04/2016-01/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS ONDE ELE ESTAVA ENTROU EM REFORMA, ENTAO DESLIGARAM ALGUNS FUNCIONARIOS."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ENTRADA E SAIDA;\r\nATENDIMENTO A VISITANTES."
+    ],
+    "empresa3": [
+        "NOVA EMPREENDIMENTOS- TRABALHOU NO SESC"
+    ],
+    "funcao3": [
+        "PORTEIRO- 09/2012-07/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A NOVA PERDEU CONTRATO PARA A GWR."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "CONTROLE DE ENTRADA E SAIDA;\r\nATENDIMENTO A VISITANTES."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n1 FILHO (26 ANOS);\r\nMORA COM AS IRMÃS;\r\nPOUCO DE SOBREPESO, DEVE-SE AVALIAR, MAS É MAIS A BARRIGA MESMO;\r\nPORTARIA OSTENSIVA SOMENTE POIS SEM CONHECIMENTO NENHUM DE INFORMATICA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

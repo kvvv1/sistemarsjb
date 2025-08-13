@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "3503"
+    ],
+    "nome_completo": [
+        "LUIZ HENRIQUE DA MOTA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33930810"
+    ],
+    "endereco": [
+        "100"
+    ],
+    "numero": [
+        "Rua Venda Nova"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "LIDICI (JUSTINÓPOLIS)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98625-8558"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1985-03-08"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09835409692"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "FAZ EVENTOS COMO VIGILANTE, RECEBE AS DATAS E ENDEREÇOS EM GRUPO DE WHATSAPP.\r\n\r\nCOSTUMA SER TODO FINAL DE SEMANA, MAS A PREFERENCIA SERIA NO TRABALHO REGISTRADO."
+    ],
+    "empresa1": [
+        "GRUPO SOUZALIM"
+    ],
+    "funcao1": [
+        "VIGILANTE INTERMITENTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESLIGADO POR QUE A EMPRESA FOI RETIRADA DO SETOR"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "TRABALHO EM DIAS DE JOGO NO MINEIRÃO."
+    ],
+    "empresa2": [
+        "ESQUADRA TRANSPORTE DE VALOR"
+    ],
+    "funcao2": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU POR QUE A EMPRESA ABRIU FALENCIA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "VIGILANTE NA CAIXA ECONÔMICA DO ALÍPIO DE MELO."
+    ],
+    "empresa3": [
+        "PROSSEGUR"
+    ],
+    "funcao3": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "10"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU POR QUE A EMPRESA PERDEU SETOR PARA ESQUADRA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "AGENCIA DA CAIXA ECONÔMICA."
+    ],
+    "observacoes": [
+        "CANDIDATO COM MUITA EXPERIÊNCIA NA VIGILÂNCIA, ALEGA QUE O MERCADO ESTÁ SATURADO POR ISSO QUER FICAR NA ÁREA DE PORTARIA. ESTÁ DISPONÍVEL PARA TRABALHAR NAS REGIÕES CENTRO SUL, VILA DA SERRA E INDUSTRIAL EM CONTAGEM, MORA PERTO DO METRÔ.\r\n\r\nMORA COM A MÃE.\r\n\r\nESTÁ PROCURANDO EMPRESO DESDE 2023 QUE FINALIZOU OS EMPREGOS INFORMAIS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Mauro Raidan"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

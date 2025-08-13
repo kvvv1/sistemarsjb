@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7139"
+    ],
+    "nome_completo": [
+        "PEDRO ROBERTO DOS SANTOS XAVIER"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31920490"
+    ],
+    "endereco": [
+        "258"
+    ],
+    "numero": [
+        " Rua Calvário"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "SÃO MARCOS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98494-9958"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "2001-04-20"
+    ],
+    "idade": [
+        "24"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Obesidade"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70403909651"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FREELANCER NA AREA DE PORTARIA - EM PREDIOS RESIDENCIAIS E COMERCIAIS / RODANDO DE UBER "
+    ],
+    "empresa1": [
+        "CREDIFAX CONSIGNADO "
+    ],
+    "funcao1": [
+        "VENDAS "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU DESLIGAMENTO PARA TRABALHAR EM OUTRA AREA "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "ESCALA: SEGUNDA A SEXTA / SEXTA: ESTORIL / VENDAS, PROSPECÇÃO DE CLIENTES, ATENDIMENTO AO CLIENTE. UTILIZAVA COMPUTADOR "
+    ],
+    "empresa2": [
+        "ADILIS "
+    ],
+    "funcao2": [
+        "PROMOTOR DE VENDAS"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FORAM DESLIGADOS, EMPRESA FALIU. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "PRESTAVA SERVIÇO PARA AMBEV / MEXIA COM A LOJA, CONTROLE DE ESTOQUE, VENDAS / ESCALA: SEGUNDA A SABADO / LOCAL: CACHOEIRINHA / "
+    ],
+    "empresa3": [
+        "SUPERMERCADO BH "
+    ],
+    "funcao3": [
+        "REPOSITOR - ENCARREGADO DE DEPOSITO "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "10"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DESLIGAMENTO DEVIDO A OPORTUNIDADE NA ADILIS. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "REPOSIÇÃO DE MERCADORIAS, ORGANIZAÇÃO, SUPERVISÃO DA EQUIPE, CONFERENCIA DOS PRODUTOS QUE CHEGAVAM. "
+    ],
+    "observacoes": [
+        "A CTPS DIGITAL NÃO ESTAVA ABRINDO, PEDIR PARA ENVIAR. \r\n/FILHOS: 0 \r\n/MORA COM MÃE \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n/INFORMATICA INTERMEDIARIA: DIGITAÇÃO MAIS RAPIDA, PACOTE OFFICE.\r\n/ SOBREPESO\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

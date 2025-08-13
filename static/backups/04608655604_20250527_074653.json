@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "6771"
+    ],
+    "nome_completo": [
+        "SELDISANVIO FERREIRA AMARAL"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33350000"
+    ],
+    "endereco": [
+        "8"
+    ],
+    "numero": [
+        "EMANUEL SIVESTRE "
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "DÃO PEDRO PRIMEIRO "
+    ],
+    "cidade": [
+        "SÃO JOSÉ DA LAPA"
+    ],
+    "telefone": [
+        "(31) 98251-1328"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1979-08-16"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "MEDIFORMINA "
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "04608655604"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "OTIMIZA "
+    ],
+    "funcao1": [
+        "VIGILANTE / 02/2014-ATUALMENTE "
+    ],
+    "tempo_permanencia1_anos": [
+        "10"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA CONCILIAR "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CONTROLE DE ENTRADA E SAIDA, REVISTAR PORTA MALA, DAR BAIXA NO SISTEMA, RONDAS, APAGAR AS LUZES, ACIONAR O ALARME, GUARITA, MONITORAMENTO PELAS CAMERAS/ 12X26 - NOTURNO / LOCAL: COMAX - LAGOA SANTA "
+    ],
+    "empresa2": [
+        "FUNCIONAL SERVIÇOS "
+    ],
+    "funcao2": [
+        "VIGIA / 09/2012-03/2014 "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FIZERAM ACORDO PARA SER VIGILANTE, RECEBEU PROPOSTA NA EMPRESA QUE ASSUMIU O SETOR. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE VEICULOS E PESSOAS, REVISTAR VEICULOS QUE ENTRAVAM ANOTAR PLACA, ABRIR PORTA MALA, FAZER RONDA A NOITE, ZELAR PELA SEGURANÇA, FECHAR AS PORTAS, ACIONAR O ALARME  / LOCAL: LAGOA SANTA / SETOR: COMAX "
+    ],
+    "empresa3": [
+        "PERFIL ASSESSORIA E SERVIÇOS "
+    ],
+    "funcao3": [
+        "FISCAL DE LOJA / 04/2007-08/2011"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DESLIGAMENTO DEVIDO A OPORTUNIDADE MELHOR"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "FISCALIZA A LOJA, ORIENTAR OS CLIENTES, FICAVA NA DOCA, CONFERIR NOTA FISCAL, CONTROLE DE ACESSO DE PESSOAS E VEICULO / LOCAL: PAMPULHA. "
+    ],
+    "observacoes": [
+        "/ SOMENTE NOTURNO \r\n/FILHOS: MAIORES DE IDADE \r\n/MORA COM ESPOSA E 2 FILHAS \r\n/ATUALMENTE TRABALHA? SIM, INTENÇÃO DE CONCILIAR \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT OU CARRO, DEPENDE DO LOCAL \r\n/INFORMATICA BASICA: NA COMAX FAZ O CADASTRO, TIRA FOTO DA PESSOA (DIGITA O RG, NOME), DAR BAIXA, SISTEMA EDIPRO \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "7404"
+    ],
+    "nome_completo": [
+        "WAGNER DE OLIVEIRA SILVA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32110060"
+    ],
+    "endereco": [
+        "316"
+    ],
+    "numero": [
+        " Rua Iporanga "
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "VILA PÉROLA"
+    ],
+    "cidade": [
+        "CONTAGEM"
+    ],
+    "telefone": [
+        "(31) 98857-6499"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "RAPOSOS"
+    ],
+    "data_nasc": [
+        "1964-06-22"
+    ],
+    "idade": [
+        "60"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "PRESSÃO ALTA- CAPTOPRIL "
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "67960472653"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MGS SERVIÇOS ( MOISES KALIL) "
+    ],
+    "funcao1": [
+        "PORTEIRO ESCOLAR "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DISPOSTO A PEDIR DESLIGAMENTO "
+    ],
+    "salario1": [
+        "R$ 1.829,64"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA DE 14:00 AS 22:00- 6X1 \r\nENTRADA E SAIDA DE ALUNOS, RECEBER PAIS, ORIENTAR PAIS. \r\nRONDA NA ESCOLA PARA PREVENIR ENTRADA DE SUSPEITOS "
+    ],
+    "empresa2": [
+        "OPEN SERVIÇOS "
+    ],
+    "funcao2": [
+        "VIGIA "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO PORQUE PASSOU NO CONCURSO DA MGS. "
+    ],
+    "salario2": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa2": [
+        "CLINICA DE ONCOLOGIA \r\nTRABALHAVA NOTURNO \r\nRONDA NA CLINICA, OBSERVAR ANDARILLHOS, RECEBER PACIENTES QUE REALIZAVA EXAMES. "
+    ],
+    "empresa3": [
+        "R3S SERVIÇOS DE LIMPEZA "
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 1.864,63"
+    ],
+    "atividades_empresa3": [
+        "EMPRESA DE GERADORES INDUSTRIAIS \r\nTRABALHAVA RONDA NOTURNA\r\nRECEBIA CAMINHÕES E LIBERAVA SAIDA\r\nANOTAÇÕES NO CADERNO SOBRE A PLACA DO VEICULO, VELOCIMETRO, IDENTIDADE DO MOTORISTA, HORARIOS DE ENTRADA E SAIDA "
+    ],
+    "observacoes": [
+        "FICOU SABENDO DA VAGA ATRAVES DE PESQUISAS- INTERNET\r\nEMPREGADO ATUALMENTE- ESTÁ QUERENDO SAIR POR CONTA DO HORÁRIO QUE COLOCARAM INVIAVEL, CHEGA TARDE DE CASA E PEGA 3 CONDUÇÕES/ TRABALHA NO MANTIQUEIRA. \r\nCASADO COM REGISTRO CIVIL ( 2 FILHAS TODAS MAIORES) \r\nCONHECIMENTO INFORMÁTICO BÁSICO: PRATICA O USO DE COMPUTADOR EM CASA. \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, DISPONIBILIDADE PARA HORAS EXTRAS, TROCA DE PLANTÕES. \r\nREALIZADO TESTE DE INFORMÁTICA ONDE O MESMO NÃO APRESENTOU NENHUMA DIFICULDADE. \r\n\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

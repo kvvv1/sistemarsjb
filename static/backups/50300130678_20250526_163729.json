@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12547"
+    ],
+    "nome_completo": [
+        "ANA MARIA ANTONIA LUCIANO VELOSO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31748087"
+    ],
+    "endereco": [
+        "Rua José Barbosa Fernandes"
+    ],
+    "numero": [
+        ""
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Jaqueline"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99605-4003"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1956-12-11"
+    ],
+    "idade": [
+        "68"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não se aplica "
+    ],
+    "qual_medicamento": [
+        "Losartana "
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "50300130678"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SANTA CASA"
+    ],
+    "funcao1": [
+        "AUXILIAR DE NUTRIÇÃO "
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "APOSENTOU LÁ"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "MANIPULAÇÃO DE REFEIÇÕES E DISTRIBUIÇÃO PARA OS PACIENTES. / 12X36 - DIURNO "
+    ],
+    "empresa2": [
+        "JANE ARTEFATOS E COUROS "
+    ],
+    "funcao2": [
+        "BORDADEIRA E CONTROLE DE QUALIDADE "
+    ],
+    "tempo_permanencia2_anos": [
+        "7"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE EMPRESA FALIU "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        " PRODUÇÃO, CONTROLE DE QUALIDADE, REVISÃO, ETIQUETAR PARA DISTRIBUIÇÃO NAS LOJAS / ESCALA: SEGUNDA A SEXTA, 08H A 17H / BAIRRO: NOVO FLORESTA"
+    ],
+    "empresa3": [
+        "ASSISTENCIA MEDICA HOSPITALAR "
+    ],
+    "funcao3": [
+        "LAVANDERIA "
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "OPERAVA MAQUINAS, DISTRIBUIA AS ROUPAS. "
+    ],
+    "observacoes": [
+        "INTERESSE EM PORTARIA "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "IDADE AVANÇADA "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

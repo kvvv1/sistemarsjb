@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6484"
+    ],
+    "nome_completo": [
+        "ELMAR EGIDIO BARBOSA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        " 33010-425"
+    ],
+    "endereco": [
+        "385"
+    ],
+    "numero": [
+        "Moreira Maia "
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        " CAMELOS"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 97253-2351"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1969-09-01"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "58253408668"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "DESDE 2022 SEM CARTEIRA ASSINADA  / GARÇOM E SEGURANÇA "
+    ],
+    "empresa1": [
+        "VERDEMAR "
+    ],
+    "funcao1": [
+        "FISCAL DE LOJA / 2022"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS ESTAVA EM LOJA DISTANTE (NOSSA SENHORA DO CARMO). "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "HORÁRIO: 10H AS 22H, 12X36 / FISCALIZAR, RONDAS, CONFERENCIA DE PRODUTOS E MATERIAIS "
+    ],
+    "empresa2": [
+        "EMPRESA DE REPRESENTAÇÃO FBB - INTERMEDIAÇÕES DE SERVIÇO "
+    ],
+    "funcao2": [
+        "DONO / FECHOU A EMPRESA EM 2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "8"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "REPRESENTAVA A FORD E CONSORCIO CHEVROLET  /  EMPRESA DELE E DA MULHER / POR MES CONSEGUIA TIRAR EM TORNO DE 4MIL A 7MIL. / TINHA UMA EQUIPE DE 10 PESSOAS QUE FAZIAM AS VENDAS / TINHA UM ESCRITÓRIO NA AFONSO PENA /  FAZIA VIAGENS, FAZIA CONTATO TELEFONICO, AGENDAVA VISITAS NO INTERIOR. "
+    ],
+    "empresa3": [
+        "CONSORCIO MILLA "
+    ],
+    "funcao3": [
+        "VENDEDOR "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "ROTINA DE TELEMARKETING, AGENDAVA VISITAS. ESCALA: SEGUNDA A SEXTA. "
+    ],
+    "observacoes": [
+        "FUMA 2 CIGARROS AO DIA. \r\n/FILHOS: 0 \r\n/MORA COM MULHER - ALUGUEL \r\n/ATUALMENTE TRABALHA? NÃO\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n/INFORMATICA BASICA: NOTEBOOK, MAS NÃO TEM O HABITO DE UTILIZAR \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM INFORMATICA, SEM PERFIL"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

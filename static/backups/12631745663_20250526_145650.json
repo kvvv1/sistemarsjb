@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7281"
+    ],
+    "nome_completo": [
+        "JOAO PAULO SANTOS PEREIRA GOMES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31810050"
+    ],
+    "endereco": [
+        "42"
+    ],
+    "numero": [
+        " Rua Ampére"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "PRIMEIRO DE MAIO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98600-7518"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "MEDINA"
+    ],
+    "data_nasc": [
+        "1992-05-06"
+    ],
+    "idade": [
+        "33"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12631745663"
+    ],
+    "cursos_realizados": [
+        "INFO: BASICO\r\nELÉTRICA\r\nHIDRÁULICA\r\nTEM CONHECIMENTO EM ALVENARIA"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "VENDE AGUA\r\nVENDE PIPOCA\r\nPEDREIRO\r\nUBER\r\n"
+    ],
+    "empresa1": [
+        "INVENTARIUM"
+    ],
+    "funcao1": [
+        "CONFERENTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO POR CAUSA DA ESPOSA."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "BIPAVA PRODUTOS\r\nPRESTAVA SERVIÇOS PRA ARAÚJO E EPA "
+    ],
+    "empresa2": [
+        "SÃO DIMAS"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "A EMPRESA FECHOU"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "TROCAVA OLEO\r\nPOLIDOR\r\nLANTERNEIRO\r\nLAVAVA ÔNIBUS  "
+    ],
+    "empresa3": [
+        "ED FIRENZE"
+    ],
+    "funcao3": [
+        "SERVENTE"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "10"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO POR QUE O GESTOR ERA ABUSVO."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM ESPOSA, TEM 4 FILHOS ( 16, 15, 2 ANOS E 5 MESES X2)\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS. ( 1502 + 3836)\r\nTEM 11 ANOS QUE VENDE AGUA NO SINAL\r\nPONTO POSITIVO: NÃO GOSTA DE ABANDONAR NINGUÉM\r\nPONTO NEGATIVO: NÃO GOSTA DE DESISTIR\r\nHOBBY: JOGO FUTEBOL \r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

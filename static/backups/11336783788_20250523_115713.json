@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "10466"
+    ],
+    "nome_completo": [
+        "VITORIA RIBEIRO LIMA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34007722"
+    ],
+    "endereco": [
+        "1057"
+    ],
+    "numero": [
+        "Rua Vancouver"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "JARDIM CANADÁ"
+    ],
+    "cidade": [
+        "NOVA LIMA"
+    ],
+    "telefone": [
+        "(31) 99164-5003"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "ES"
+    ],
+    "cidade_nasc": [
+        "GUARAPARI"
+    ],
+    "data_nasc": [
+        "2002-06-25"
+    ],
+    "idade": [
+        "22"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11336783788"
+    ],
+    "cursos_realizados": [
+        "NR 37 \r\nINFO BASICA\r\nTAIFEIRO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COND QUINTAS DO MORRO"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "COBRIR LICENÇA MATERINDADE"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "ATENDIMENTO DO MORADO NA ÁREA DE PISCINA \r\nE LIMPEZA DA AREA DE PSCINA, GOURMET."
+    ],
+    "empresa2": [
+        "MARINA GRECO"
+    ],
+    "funcao2": [
+        "DOMESTICA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "A PESSOA QUE A CONTRATOU MUDOU DE PAIS."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "LAVAVA, PASSAVA, COZINHAVA, LIMPAVA. "
+    ],
+    "empresa3": [
+        "ALVES SOUZA CONSTURTORA"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DEMITIDA, ALEGA QUE ELES NÃO ESTAVAM PAGANDO PASSAGEM E O SALARIO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "TRABALHAVA NA LIMPEZA DE SUPEMERCADO."
+    ],
+    "observacoes": [
+        "MORA COM UMA FILHA DE (7 ANOS) - FILHA ESTA ESTUDANDO DE 8 AS 18\r\nPONTO POSITIVO: ORGANIZADA\r\nPONTO NEGATIVO: PERSISTENTE.\r\nHOBBY: COZINHA.\r\nTEM UMA BABA QUE AUXILIAR ELA. \r\nTEM PREFERENCIA PELO MIRANTE DO SOL, "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        "não compareceu a duas entrevista agendadas "
+    ]
+}

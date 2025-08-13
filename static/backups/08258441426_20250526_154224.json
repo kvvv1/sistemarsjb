@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6789"
+    ],
+    "nome_completo": [
+        "MARIA TACIANA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33809015"
+    ],
+    "endereco": [
+        "17"
+    ],
+    "numero": [
+        "Alameda das Andorinhas"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "JARDIM COLONIAL"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 99272-3137"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "AL"
+    ],
+    "cidade_nasc": [
+        "MACEIÓ"
+    ],
+    "data_nasc": [
+        "1989-03-11"
+    ],
+    "idade": [
+        "36"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08258441426"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CORREIO"
+    ],
+    "funcao1": [
+        "AUX DE LOGISITCA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "A EMPRESA MUDOU O LUGAR DE ATUAÇÃO E DEU A OPÇÃO DE SAIR, ELA QUIS SAIR"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "SEPARAVA MERCADORIA\r\nE CARTA\r\n"
+    ],
+    "empresa2": [
+        "MIL E UMA FESTA"
+    ],
+    "funcao2": [
+        "AUX DE DEPOSITO"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DEMITIDA POR QUE ESTAVA PASSANDO MAL VARIAS VEZES E FOI ORIENTADA A CUIDAR DA SAÚDE"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "RECEBIA A MERCADORIA E SEPARAVA\r\nE ATENDIA NA LOJA"
+    ],
+    "empresa3": [
+        "USINA"
+    ],
+    "funcao3": [
+        "TRABALHADOR RUAL"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "TERMINO DE CONTRATO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "SEPARAVA CANA \r\nARRANCAVA CAPIM "
+    ],
+    "observacoes": [
+        "MORA COM UM COMPANHEIRO E TEM DUAS FILHAS ( 14 E 16 ANOS)\r\nPONTO POSITIVO: NÃO SOUBE DIZER\r\nAPARENTA SER MUITO HUMILDE, TEM UMA COMUNICAÇÃO OK;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

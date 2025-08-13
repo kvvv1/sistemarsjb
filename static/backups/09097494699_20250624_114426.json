@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19263"
+    ],
+    "nome_completo": [
+        "KENNEDY FABRICIO DO CARMO FERREIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30285550"
+    ],
+    "endereco": [
+        "Rua Ita"
+    ],
+    "numero": [
+        "20"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Alto Vera Cruz"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98026-5606"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1989-11-02"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "5"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09097494699"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ECLETICA ADM- CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao1": [
+        "ZELADOR-09/2020-05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITACAO, SEGUNDO ELE NAO TINHA SETOR PARA REMANEJA-LO."
+    ],
+    "salario1": [
+        "R$ 2.463,29"
+    ],
+    "atividades_empresa1": [
+        "JARDINAGEM;\r\nLIMPEZA DE PISCINA;\r\nLISTA DE PRODUTOS;\r\nRECEBIA MERCADORIAS E PRESTADORES DE SERVICOS;\r\nAPOIO NA PORTARIA;\r\nMANUTENCAO ELETRICA, HIDRAULICA E ALVENARIA."
+    ],
+    "empresa2": [
+        "SCLEAN TERCEIRIZACAO"
+    ],
+    "funcao2": [
+        "ASG-12/2017-02/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FEZ ACORDO PARA SER DEMITIDO POIS SURGIU A VAGA NA ECLETIVA."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA MANUAL E BATIA MAQUINA."
+    ],
+    "empresa3": [
+        "DMC CONSTRUCAO"
+    ],
+    "funcao3": [
+        "SERVENTE-04/2015-12/2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "SERVENTE DE CONSTRUCAO."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n4 FILHO (14,9,8,2);\r\nMORA COM A COMPANHEIRA E OS FILHOS;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

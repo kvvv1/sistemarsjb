@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6503"
+    ],
+    "nome_completo": [
+        "ALESSANDRA MARQUES DE SOUZA PAIXAO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "34800000"
+    ],
+    "endereco": [
+        "181"
+    ],
+    "numero": [
+        "RUA CINCO"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "VISTA DA SERRA"
+    ],
+    "cidade": [
+        "CAETÉ"
+    ],
+    "telefone": [
+        "(31) 99969-0190"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "CAETÉ"
+    ],
+    "data_nasc": [
+        "1980-12-25"
+    ],
+    "idade": [
+        "44"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04757677642"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "IMPACTO- CONDOMINIO RESIDENCIAL E COMERCIAL"
+    ],
+    "funcao1": [
+        "PORTEIRA- 18/05/2024-03/02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS O SETOR QUE ELA ESTAVA ENCERROU CONTRATO E O QUE HAVIA PARA REMANEJAR ERA EM NOVA LIMA."
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "PB ADMNISTRADORA- INDIGO"
+    ],
+    "funcao2": [
+        "OPERADORA DE PÁTIO-04/2023-07/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS CONSEGUIU A VAGA NA IMPACTO."
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "A&C"
+    ],
+    "funcao3": [
+        "ATENDENTE DE TELEMARKETNG-02/01/2023-01/05/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS CONSEGUIU A OPORTUNIDADE NA INDIGO"
+    ],
+    "salario3": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONÁRIA; NUNCA HAVIA FEITO ENTREVISTA ANTERIORMENTE;\r\n2 FILHOS (5,7);\r\nMORA COM O MARIDO E OS FILHOS;\r\nLACTALIS- 03 MESES COMO OPERADORA DE PRODUÇÃO- SAIU DEVIDO AO HORÁRIO NOTURNO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nVEIO INDICADA POR DEVANIL QUE JA TRABALHOU PARA O SUPERVISOR JEFFERSON.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDAE (CONFERIR AS ULTIMAS 5 EXPERIENCIAS NA CTPS DIGITAL) EM APENAS UMA FICOU CERCA DE 1 ANO.\r\n"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

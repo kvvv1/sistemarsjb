@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "cpf": [
+        "59938625649"
+    ],
+    "recrutador": [
+        "Grasielle Mapa"
+    ],
+    "registro_id": [
+        "17468"
+    ],
+    "name": [
+        "MARIA ANGELICA DE ABREU"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30570360"
+    ],
+    "endereco": [
+        "RUA ZILAH RODRIGUES"
+    ],
+    "numero": [
+        "14"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "HAVAÍ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98721-7677"
+    ],
+    "email": [
+        "mariaangelica0170@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1970-10-01"
+    ],
+    "idade": [
+        "54"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COPROSERVICE- ESCRITÓRIO DO BANCO DO BRASIL"
+    ],
+    "funcao1": [
+        "SERVENTE DE LIMPEZA- 12/2024-09/03/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS A VAGA ERA APENAS PARA COBRIR UM AFASTAMENTO, SEGUNDO ELA JA ENTROU SABENDO DISSO, QUE SERIA TEMPORÁRIA."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "GOCIL SERVICOS"
+    ],
+    "funcao2": [
+        "ASG- 07/2024-09/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A EMPRESA FALIU."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "INSTITUTO ANDRE LUIZ"
+    ],
+    "funcao3": [
+        "ASG- 04/2024-05/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS NAO SE ADAPTOU"
+    ],
+    "salario3": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FEZ ENTREVISTA HA 07 MESES; NAO É EX FUNCIONARIO;\r\n3 FILHOS (TODOS MAIORES DE 21 ANOS);\r\nMORA SOMENTE ELA E 2 FILHAS;\r\nFUMA 3 CIGARROS POR DIA, SEGUNDO ELA NAO FUMA EM HORARIO DE TRABALHO;\r\nSEM CIRURGIA AGENDADA;\r\nNO SÁBADO TEM PREFERENCIA POR TRABALHAR DE 07 AS 11H;\r\nFOI CONFERIDA AS ULTIMAS 5 EXP NA CTPS DIGITAL, NAO FICOU MAIS DE 3 MESES EM NENHUMA."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

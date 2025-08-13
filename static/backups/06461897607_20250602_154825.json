@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "15934"
+    ],
+    "nome_completo": [
+        "JOHANNES JUNIO DE LIMA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30295230"
+    ],
+    "endereco": [
+        "110"
+    ],
+    "numero": [
+        "Rua Nuno Tristão"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "TAQUARIL"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99438-5491"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "NOVA LIMA"
+    ],
+    "data_nasc": [
+        "2001-04-18"
+    ],
+    "idade": [
+        "24"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06461897607"
+    ],
+    "cursos_realizados": [
+        "ESTAVA CURSANDO TI - TRANCOU NO 2º PERIODO\r\nINFO: INTERMEDIÁRIO - WORD, EXCEL, EMAIL. "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DSI UNDERGROUND"
+    ],
+    "funcao1": [
+        "AUX DE PRODUÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "MORAVA EM NOVA LIMA E PEDIU DEMISSÃO POR QUE SE CASOU E MUDOU PRA BH"
+    ],
+    "salario1": [
+        "R$ 1.900,00"
+    ],
+    "atividades_empresa1": [
+        "PRODUZIA EQUIPAMENTO DE SEGURANÇA PARA MINAS. "
+    ],
+    "empresa2": [
+        "PREFEITURA DE NOVA LIMA"
+    ],
+    "funcao2": [
+        "SUPERVISOR ADMINISTRATIVO"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "TERMINO DE CONTRATO - ALEGA QUE NÃO PODIA PRESTAR OUTRO CONCURSO."
+    ],
+    "salario2": [
+        "R$ 2.800,00"
+    ],
+    "atividades_empresa2": [
+        "ARQUIVA DOCUMENTOS\r\nSUPERVISIONAVA - 1 PESSOA FIXA E 1 ESTAGIÁRIO.  \r\n18 ANOS. "
+    ],
+    "empresa3": [
+        "SARITUR"
+    ],
+    "funcao3": [
+        "AJUDANTE DE TRAFEGO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU POR QUE RECEBEU A PROPOSTA NO DSI."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "CASADO NO CIVIL, MORA COM A ESPOAS ( ATUALMENTE TRABALHA) E NÃO TEM FILHOS. \r\nMORAVA EM NOVA LIMA E PEDIU DEMISSÃO POR QUE SE CASOU E MUDOU PRA BH\r\nACREDITA QUE SEJA TRANQUILO TRABALHAR COMO ASG.\r\nPONTO POSITIVO: PRO ATIVO\r\nPONTO NEGATIVO: TIMIDEZ. \r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS \r\nAPARENTA SER MUITO NOVO, USA ÓCULOS, NÃO TEM EXPERIÊNCIA EM PORTARIA,."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

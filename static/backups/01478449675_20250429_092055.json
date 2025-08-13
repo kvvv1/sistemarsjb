@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "LIZA DA SILVA PAULA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31920-410"
+    ],
+    "endereco": [
+        "Rua Santa Inês"
+    ],
+    "numero": [
+        "50"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "São Marcos"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 97316-2919"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1974-05-02"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "01478449675"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ATHUS RECURSOS HUMANOS- TRABALHOU EM CONDOMINIOS"
+    ],
+    "funcao1": [
+        "ASG- 05/2024-04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA DEVIDO A PERCA DE SETOR."
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "BATIA MÁQUINAS LAVADORA E ENCERADEIRA;\r\nTRABALHAVA SEGUNDA A SÁBADO;\r\nLIMPAVA SALAO DE FESTAS, ÁREAS EXTERNAS ETC"
+    ],
+    "empresa2": [
+        "IMPACTO CONSERVACAO- CONDOMINIOS"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A IMPACTO PERDEU SETOR PARA A ATHUS."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "BATIA MÁQUINAS LAVADORA E ENCERADEIRA;\r\nTRABALHAVA SEGUNDA A SÁBADO;\r\nLIMPAVA SALAO DE FESTAS, ÁREAS EXTERNAS ETC"
+    ],
+    "empresa3": [
+        "FACILITY SERVICE- TRABALHOU EM SHOPPING"
+    ],
+    "funcao3": [
+        "ASG-11/2023-01/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A VAGA ERA TEMPORÁRIA."
+    ],
+    "salario3": [
+        "R$ 1.400,00"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DE PISOS;\r\nLIMPEZA DA PRAÇA DE ALIMENTAÇÃO."
+    ],
+    "observacoes": [
+        "TRABALHOU NA JB DE 2015 A 2018- SUPERVISOR GILSON- PEDIU DESLIGAMENTO POIS A MÃE FALECEU;\r\n3 FILHAS (29,30,33);\r\nMORA COM AS FILHAS MAIS VELHAS E OS NETOS;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nNAO SE IMPORTA EM TRABALHAR EM EQUIPE;\r\nCONFERI AS 3 ULTIMAS EXPERIENCIAS NA CTPS.\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA HORA EXTRA.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Gilson Coelho"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "EX FUNCIONARI"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

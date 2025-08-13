@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "7275"
+    ],
+    "nome_completo": [
+        "SERGIO LUIZ DA SILVA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33940090"
+    ],
+    "endereco": [
+        "485"
+    ],
+    "numero": [
+        "Rua Filadélfia"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "GRANJAS PRIMAVERA (JUSTINÓPOLIS)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98113-1778"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1967-03-09"
+    ],
+    "idade": [
+        "58"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        "JÁ TEVE INFARTO "
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "63245221649"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CIM LOGISTICA E ESTRUTURA "
+    ],
+    "funcao1": [
+        "VIGIA DIURNO / 06/2019-09/2019"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "NÃO SOUBE DESENVOLVER UMA RESPOSTA. "
+    ],
+    "salario1": [
+        "R$ 1.205,00"
+    ],
+    "atividades_empresa1": [
+        "NÃO SOUBE DESENVOLVER UMA RESPOSTA. "
+    ],
+    "empresa2": [
+        "FLAVIA ANTONIA DA SILVA "
+    ],
+    "funcao2": [
+        "SERVIÇOS GERAIS E VENDAS / 05/2018-08/2018"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FOI DISPENSADO MAS TAMBÉM NÃO SOUBE DESENVOLVER UMA RESPOSTA. "
+    ],
+    "salario2": [
+        "R$ 1.165,00"
+    ],
+    "atividades_empresa2": [
+        "COMERCIO DE FERRAMENTAS RECICLAVEIS. NÃO SOUBE EXPLICAR QUAIS ERAM SUAS RESPONSABILIDADES E ATIVIDADES "
+    ],
+    "empresa3": [
+        "SOLANGE DE OLIVEIRA SANTOS "
+    ],
+    "funcao3": [
+        "VENDEDOR / 01/2012-10/2017"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FIZERAM ACORDO. NÃO SOUBE EXPLICAR O MOTIVO "
+    ],
+    "salario3": [
+        "R$ 709,00"
+    ],
+    "atividades_empresa3": [
+        "VENDIA PEÇAS DE USINAGEM, LIMPEZA DO SETOR, ATENDIMENTO AO CLIENTE / LOCAL: CONTAGEM / ESCALA: SEGUNDA A SEXTA, 08H AS 18H."
+    ],
+    "observacoes": [
+        "/OUTRO NÚMERO PARA CONTATO: \r\n/FILHOS 1 (16 ANOS) \r\n/MORA COM ESPOSA E 2 FILHOS - CASA PRÓPRIA\r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO\r\n/TEM VEÍCULO PRÓPRIO? VT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL, FALA EXTREMAMENTE LENTA, AO FAZER PERGUNTAS FICAVA EM SILENCIO E DEMORAVA A DESENVOLVER UMA RESPOSTA. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

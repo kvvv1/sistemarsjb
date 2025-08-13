@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "1744"
+    ],
+    "nome_completo": [
+        "HELENA DE JESUS TEIXEIRA LIMA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32412436"
+    ],
+    "endereco": [
+        "RUA SOARES"
+    ],
+    "numero": [
+        "25"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "RECANTO DAS ÁRVORES"
+    ],
+    "cidade": [
+        "IBIRITÉ"
+    ],
+    "telefone": [
+        "(31) 99528-0317"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1978-11-19"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "FLUOXETINA PARA ANSIEDADE."
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "09393918643"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "NR SERVICOS TECNICOS- TRABALHAVA EM CONDOMÍNIOS"
+    ],
+    "funcao1": [
+        "LIMPEZA E CONSERVAÇÃO- 01/11/2024 - ABERTO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, SEGUNDO ELA A EMPRESA ALEGOU QUE O DESLOCAMENTO ESTAVA MUITO PARA ELA, GASTANDO MUITAS PASSAGENS"
+    ],
+    "salario1": [
+        "None"
+    ],
+    "atividades_empresa1": [
+        "7,01 POR HORA TRABALHADA.\r\n\r\nLIMPAVA O HALL;\r\n\r\nLIMPEZA DAS ESCADAS E CORRIMÕES;\r\n\r\nLIMPEZA DOS VIDROS."
+    ],
+    "empresa2": [
+        "JUNIOR FESTAS LTDA"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS- 06/09/2024 - 20/10/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "11"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS HAVIA MUITA FOFOCA ENTRE AS COLEGAS DE TRABALHO E ELA NAO ESTAVA GOSTANDO"
+    ],
+    "salario2": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "AGUAS CLARAS COMERCIO DE ALIMENTOS"
+    ],
+    "funcao3": [
+        "AUXILIAR DE SERVIÇOS GERAIS- 23/05/2024 - 11/08/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS ESTAVA SENDO AMEAÇADA PELO COZINHEIRO"
+    ],
+    "salario3": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "NÃO CONHECIA A JB;\r\n\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\n\r\n4 FILHOS (29,27,18,16);\r\n\r\nMORA COM O MARIDO E O 2 FILHOS;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

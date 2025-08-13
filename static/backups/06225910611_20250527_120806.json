@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6723"
+    ],
+    "nome_completo": [
+        "JAQUELINE MOURA SANTOS "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "30692455"
+    ],
+    "endereco": [
+        "290"
+    ],
+    "numero": [
+        "Rua Júlio Mesquita"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "JATOBÁ (BARREIRO)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99765-6634"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "ARAXÁ"
+    ],
+    "data_nasc": [
+        "1981-03-20"
+    ],
+    "idade": [
+        "44"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06225910611"
+    ],
+    "cursos_realizados": [
+        "VIGILANTE- RECICLADO "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "TRABALHANDO DE MANICURE-  EM CASA 1.500,00 "
+    ],
+    "empresa1": [
+        "OTIMIZA VIGILÂNCIA (ASSAI ATACADISTA) "
+    ],
+    "funcao1": [
+        "VIGILANTE "
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, PERDEU O CONTRATO E DESCEU PARA A BASE E DISPENSARAM TODAS AS MULHERES PORQUE NÃO TINHA VAGA PARA MULHERES "
+    ],
+    "salario1": [
+        "R$ 2.100,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "GRUPO GPS "
+    ],
+    "funcao2": [
+        "VIGILANTE "
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDA, ENGRAVIDOU E NÃO TINHA COM QUEM DEIXAR O FILHO, FICOU CUIDANDO DO FILHO "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "PROSEGUR BRASIL ( VALE) "
+    ],
+    "funcao3": [
+        "VIGILANTE "
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "DEMITIDA, DEVIDO PERDA DE CONTRATO COM A  VALE E TEVE QUE TRABALHAR RODANDO, COLOCARAM UM SETOR LONGE QUE NÃO DAVA MAIS PARA TRABALHAR "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "COMO FICOU SABENDO DA VAGA/ \r\nDESEMPREGADA- 7 MESES \r\n3 FILHOS- 16,3,22 ANOS - MORA JUNTO/ DIVORCIADA \r\nPACOTTE OFFICE COMPLETO \r\nDISPONIBILIDADE PARA INICIO IMEDIATO- "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

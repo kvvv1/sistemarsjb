@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "VITOR ROBERTO GONCALVES SANTOS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34300000"
+    ],
+    "endereco": [
+        "RUA NOSSA SENHORA AUXILADORA"
+    ],
+    "numero": [
+        "135"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "JATOBA"
+    ],
+    "cidade": [
+        "Rio Acima"
+    ],
+    "telefone": [
+        "(31) 99454-8189"
+    ],
+    "email": [
+        "vitorroberto743@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Rio Acima"
+    ],
+    "data_nasc": [
+        "1995-09-09"
+    ],
+    "idade": [
+        "29"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12981433652"
+    ],
+    "cursos_realizados": [
+        "curso técnico em mineração \r\nInfo:  basico -  digita\r\nconhecimento em hidráulica básico "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Pedras congonhas"
+    ],
+    "funcao1": [
+        "Operador de painel de controle"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "Fez um acordo, segundo ele por que o salario estava baixo."
+    ],
+    "salario1": [
+        "R$ 1.839,78"
+    ],
+    "atividades_empresa1": [
+        "operava maquinário de moagem "
+    ],
+    "empresa2": [
+        "Oratorio alimentos"
+    ],
+    "funcao2": [
+        "operador de forno"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "empresa decretou falencia"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "pão de alho e pão de forma integral "
+    ],
+    "empresa3": [
+        "supermercados bh"
+    ],
+    "funcao3": [
+        "vendedor"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "repositor de mercadorias"
+    ],
+    "observacoes": [
+        "Mora com a companheira (esta trabalhando) e tem uma filha de 2 anos - tem rede de apoio. \r\nponto positivo: comunicativo\r\nponto negativo: estressado. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "não tem perfil para portaria, e quer "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

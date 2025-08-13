@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17640"
+    ],
+    "nome_completo": [
+        "CLAUDIO CESAR DA FONSECA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31050310"
+    ],
+    "endereco": [
+        "RUA T"
+    ],
+    "numero": [
+        "102"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "MARIANO DE ABREU"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98968-2606"
+    ],
+    "email": [
+        "fonsecaclaudio3g@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1974-05-30"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "PRESSÃO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14679023813"
+    ],
+    "cursos_realizados": [
+        "OPERADOR DE EMPILHADEIRA\r\nINSTALAÇÃO HIDRÁULICA E JARDINAGEM\r\nINFO: SABE REGISTAR ENTREGA, CADASTRAR VISITANTE."
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COND VIVER - ULTIMO DIA É O DIA 26/04"
+    ],
+    "funcao1": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU PRA SER MANDADO EMBORA POR QUE NÃO QUERIA TRABALHAR MAIS 12X36"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "SUPERVISIONA PORTARIA \r\nHIDRÁULICA\r\nELÉTRICA\r\nJARDINAGEM\r\nFAXINA - LIMPA O SALÃO DE FESTA, HALL.\r\nCOORDENA UMA EQUIPE DE 4 PESSOAS (PORTARIA)"
+    ],
+    "empresa2": [
+        "ELO"
+    ],
+    "funcao2": [
+        "AUX DE MANUNTENÇÃO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "7"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PERDEU O SETOR"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "PINTURA\r\nMANUNTENÇÃO DE LAMPADA\r\nHIDRAULICA"
+    ],
+    "empresa3": [
+        "COND VIVER"
+    ],
+    "funcao3": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU PARA ENTRAR NA ELO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "SUPERVISIONA PORTARIA \r\nHIDRÁULICA\r\nELÉTRICA\r\nJARDINAGEM\r\nFAXINA - LIMPA O SALÃO DE FESTA, HALL.\r\nCOORDENA UMA EQUIPE DE 4 PESSOAS (PORTARIA)"
+    ],
+    "observacoes": [
+        "MORA COM A ESPOSA E TEM FILHOS ( 26,23 E 16 ANOS)\r\nPONTO POSITIVO: APRENDE FÁCIL\r\nPONTO NEGATIVO: É MUITO FRANCO\r\nBO POR AGRESSÃO (GUILHERME)"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        "recursou por esta trabalhando"
+    ]
+}

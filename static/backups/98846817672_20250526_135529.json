@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7016"
+    ],
+    "nome_completo": [
+        "GUILHERME DE SOUZA AGUIAR"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30335308"
+    ],
+    "endereco": [
+        "83"
+    ],
+    "numero": [
+        "Beco Paulo Augusto"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "VILA BARRAGEM SANTA LÚCIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98859-7401"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1977-08-31"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "98846817672"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SAO CAMILO- CLINICA ESCOLA DE PODOLOGIA"
+    ],
+    "funcao1": [
+        "PORTEIRO- 22/10/2021 - 17/05/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A CORTE DE FUNCIONÁRIOS."
+    ],
+    "salario1": [
+        "R$ 1.629,27"
+    ],
+    "atividades_empresa1": [
+        "ENTRADA E SAIDA DE VEICULOS NA GARAGEM;\r\nRECEPÇÃO DE ALUNOS;"
+    ],
+    "empresa2": [
+        "EMPORIUM DE ARTE INDUSTRIA E COMERCIO LTDA"
+    ],
+    "funcao2": [
+        "ARTESAO III- 23/04/2012 - 31/05/2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "8"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PANDEMIA DA COVID."
+    ],
+    "salario2": [
+        "R$ 1.340,35"
+    ],
+    "atividades_empresa2": [
+        "ENVELHECIMENTO DE PEÇAS DE RESINA."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIO; NUNCA FEZ ENTREVISTA NA JB;\r\n2 FILHAS (20,13)\r\nMORA COM A MÃE;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nPOSSUI DISPONIBILIDADE PARA DOBRAS E HORAS EXTRAS;\r\nDISPONIBILIDADE PARA INICIO IMEDIATO;\r\nCANDIDATO TEM COMUNICAO OK E BOA APRESENTAÇÃO PESSOAL;\r\nPERFIL MAIS SIMPLES;\r\nINFORMÁTICA OK: ERROU AO COLOCAR : COLOCOU ; ALEM DISSO DIGITAÇÃO NAO É RÁPIDA, MAS É OK."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

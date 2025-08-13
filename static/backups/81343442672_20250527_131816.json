@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17663"
+    ],
+    "nome_completo": [
+        "ROSA MARIA DA COSTA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31130-690"
+    ],
+    "endereco": [
+        "RUA CONSELHEIRO JOAQUIM CAETANO"
+    ],
+    "numero": [
+        "48"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "CACHOEIRINHA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97303-8657"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BOM SUCESSO"
+    ],
+    "data_nasc": [
+        "1969-09-05"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "81343442672"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "COOPERATIVA DE CONSUMO DOS SERVIDORES- CLINICA MÉDICA"
+    ],
+    "funcao1": [
+        "ASG- 01/12/2017-02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "7"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DESLIGADA POIS ESTAVA DESGASTADA COM A EMPRESA, SEGUNDO ELA."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA DE 06 AS 16H SEG A SEXTA;\r\nFAZIA CAFÉ E SERVIA NO LABORATÓRIO;\r\nLIMPEZA DE CORREDORES E ÁREA EXTERNA;\r\nBATIA MÁQUINA LAVA E SECA."
+    ],
+    "empresa2": [
+        "CONDOMINIO LIBERTY"
+    ],
+    "funcao2": [
+        "FAXINEIRA- 10/2016-10/2017"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO PARA VOLTAR A TRABALHAR NA CLINICA PELA COOPERATIVA."
+    ],
+    "salario2": [
+        "R$ 1.100,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE ESCADA, ELEVADOR, GARAGEM; \r\nBATIA MÁQUINA."
+    ],
+    "empresa3": [
+        "EMPRESERV- CLINICA COPEDER"
+    ],
+    "funcao3": [
+        "ASG- 05/2014-10/2016"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A EMPRESERV PERDEU CONTRATO NA CLINICA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "FAZIA CAFÉ E SERVIA NO LABORATÓRIO;\r\nLIMPEZA DE CORREDORES E ÁREA EXTERNA;\r\nBATIA MÁQUINA LAVA E SECA."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n2 FILHAS (25,33);\r\nMORA COM O ESPOSO E A FILHA MAIS VELHA;\r\nDISPONIBILIDADE SOMENTE SEGUNDA A SEXTA;\r\nDISPONIVEL PARA HORA EXTRA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        "Ausênte na entrevista com gestor.\r\n"
+    ]
+}

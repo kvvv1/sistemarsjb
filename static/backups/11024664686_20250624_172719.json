@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "4343"
+    ],
+    "nome_completo": [
+        "EDSON LUIZ ROMUALDO JUNIOR"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31960500"
+    ],
+    "endereco": [
+        "312"
+    ],
+    "numero": [
+        "Rua Agílio Monteiro"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "GOIÂNIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99256-8787"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1999-05-05"
+    ],
+    "idade": [
+        "26"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11024664686"
+    ],
+    "cursos_realizados": [
+        "CURSANDO SUPERIOR EM ADMINISTRAÇÃO- 2 PERÍODO\r\nPOSSUI CURSO DE INFORMÁTICA."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "POTENZA - EMPRESA DE TRABALHO TEMPORARIO "
+    ],
+    "funcao1": [
+        "AUXILIAR DE LOGISTICA- 10/12/2024 - ABERTO"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ELE EXPLICOU QUE NÃO CHEGOU A COMEÇAR A TRABALHAR NA POTENZA MAS ASSINARAM A CARTIERA DELE MESMO ASSIM, ELE FEZ O PROCESSO SELETIVO NA POTENZA MAS ENTROU EM CONTATO DEPOIS FALANDO QUE NAO TINHA MAIS INTERESSE MAS MESMO ASSIM CONTA COMO CARTEIRA ASSINADA."
+    ],
+    "salario1": [
+        "R$ 2.002,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "GSH BRASIL PRESTACAO- PRESTAVA SERVIÇO PARA A COPADA"
+    ],
+    "funcao2": [
+        "OFICIAL DE CORTE/RELIGA- 17/06/2024 - 15/09/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO, ERA UMA VAGA TEMPORÁRIA POIS A DEMANDA ESTAVA ALTA"
+    ],
+    "salario2": [
+        "R$ 1.485,00"
+    ],
+    "atividades_empresa2": [
+        "TROCA DE HIDROMETROS DE AGUA."
+    ],
+    "empresa3": [
+        "VERZANI & SANDRINI S.A.- TRABALHOU NO BANCO MERCANTIL, SHOPPING, HOSPITAL."
+    ],
+    "funcao3": [
+        "PORTEIRO- 01/12/2021 - 01/11/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA PERDEU MUITOS SETORES, ELE ERA FERISTA E APOIO"
+    ],
+    "salario3": [
+        "R$ 1.995,16"
+    ],
+    "atividades_empresa3": [
+        "CONTROLE DE ENTRADA E SAIDA;\r\nRECEBIA CORRESPONDENCIA;\r\nCADASTRO DE CRACHÁ;\r\nO SISTEMA DE CADASTRO ERA INFORMATIZADO."
+    ],
+    "observacoes": [
+        "CONHECIA A JB ATRAVÉS DO MERCADO DE TRABALHO; NÃO É EX FUNCIONÁRIO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nTEM DISPONIBILIDADE PARA DOBRAS E HORAS EXTRAS;\r\nDESLOCAMENTO SERIA DE VEÍCULO PRÓPRIO, MOTO;\r\nINFORMÁTICA INTERMEDIÁRIO;\r\nCANDIDATO TEM BOA COMUNICAÇÃO;"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

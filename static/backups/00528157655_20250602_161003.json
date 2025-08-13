@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "5463"
+    ],
+    "nome_completo": [
+        "VALTERCI PERREIRA DE OLIVEIRA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30295173"
+    ],
+    "endereco": [
+        "RUA BEIJA FLOR"
+    ],
+    "numero": [
+        "48"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        " CONJUNTO TAQUARIL,"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98568-0257"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1969-10-05"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00528157655"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ROCHE TERCEIRIZACAO DE MAO DE OBRA - TRABALHAVA NA MRV"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS-05/2022-11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DESLIGADO POIS ELE QUERIA O DINHEIRO DO ACERTO PARA CONSTRUIR SUA CASA"
+    ],
+    "salario1": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa1": [
+        "LIMPAVA VIDROS;\r\nLAVAVA BANHEIROS;\r\nLIMPAVA ESCADA;\r\nBATIA MÁQUINA ENCERADEIRA E JATEADORA"
+    ],
+    "empresa2": [
+        "VERZANI E SANDRINI- TRABALHAVA NO SHOPPING DEL REY"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS-2015-2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PANDEMIA"
+    ],
+    "salario2": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa2": [
+        "LAVAVA BANHEIROS;\r\nBATIA MAQUINA ENCERADEIRA;\r\n"
+    ],
+    "empresa3": [
+        "MUNIZ RABELO"
+    ],
+    "funcao3": [
+        "PINTOR-05/2014-09/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS NAO SE ADAPTOU A VAGA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONÁRIO; NUNCA FEZ ENTREVISTA NA JB;\r\n3 FILHAS (13,25,27);\r\nMORA COM A ESPOSA E AS FILHAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATO TEM PERFIL MAIS SIMPLES, PORÉM BOM PERFIL DE ESTABILIDADE (FOI CONFERIDO NA CTPS FISICA)"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

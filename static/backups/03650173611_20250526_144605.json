@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "1751"
+    ],
+    "nome_completo": [
+        "MARLEM MARTEM  DE OLIVEIRA MARQUES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31130290"
+    ],
+    "endereco": [
+        "RUA GONÇALVES LEDO"
+    ],
+    "numero": [
+        "511"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "CACHOEIRINHA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98432-2605"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1979-09-11"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03650173611"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "None"
+    ],
+    "empresa1": [
+        "OZANAM"
+    ],
+    "funcao1": [
+        "LAVANDERIA"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "INCOMPATIBILIDADE DA ATIVIDADE COM A ENTREVISTA - PEDIU DEMISSÃO. "
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Lavar e passar\r\n\r\nseparar roupa\r\n\r\nprovidenciar roupa\r\n\r\nprepara o idosos para ocasiões especiais. "
+    ],
+    "empresa2": [
+        "SUPEMERCADOS BH"
+    ],
+    "funcao2": [
+        "OPERDOR DE CAIXA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "SAIU POR QUE RECEBEU UMA PROPOSTA MELHOR EM UMA LAVANDERIA "
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "Operava o caixa somente."
+    ],
+    "empresa3": [
+        "ECOCLEAN LAVANDERIA"
+    ],
+    "funcao3": [
+        "LAVADERIA"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "ENTROU EM ACORDO POR QUE A EMPRESA MUDOU DE ENDEREÇO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "PREFERE 12X36\r\n\r\nMORA COM DUAS FILHAS ( 24 E 17 ANOS)\r\n\r\nTEM INTERESSE EM VAGA NO VILA DA SERRA. \r\n\r\nPONTO POSITIVO: DETALHISTA\r\n\r\nPONTO NEGATIVO: OUVIR MAIS "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "Não compareceu na entrevista"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

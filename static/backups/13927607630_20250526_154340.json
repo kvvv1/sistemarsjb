@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO VENDA NOVA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6785"
+    ],
+    "nome_completo": [
+        "LUCAS ESTERBAN DE SOUZA GOMES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33203240"
+    ],
+    "endereco": [
+        "311"
+    ],
+    "numero": [
+        "RUA FREI PAULO"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "BOM SUCESSO"
+    ],
+    "cidade": [
+        "VESPASIANO"
+    ],
+    "telefone": [
+        "(31) 98527-2492"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "IBIRITÉ"
+    ],
+    "data_nasc": [
+        "1995-03-21"
+    ],
+    "idade": [
+        "30"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "13927607630"
+    ],
+    "cursos_realizados": [
+        "NÃO\r\nINFO:  INTERMEDIÁRIO - EXCEL."
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "HIDRALMAQUINAS"
+    ],
+    "funcao1": [
+        "AUX DE ESTOQUE"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "SAIU DEVIDO A DISTANCIA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "SEPARAVA E CONFERIA PEDIDO\r\nCORTE\r\nENVIOS"
+    ],
+    "empresa2": [
+        "AUTO PEÇAS"
+    ],
+    "funcao2": [
+        "AUX ESTOQUE"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "RECEBEU A PROPOSTA DA HIDRALMAQUINAS"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "SEPARAVA E CONFERIA PEDIDO\r\nCORTE\r\nENVIOS"
+    ],
+    "empresa3": [
+        "ACERLO"
+    ],
+    "funcao3": [
+        "OPERADOR DE CHECKLIST"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU POR QUE PERDEU O CONTRATO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "FAZIA CHEKCLIST DE ENTRADA DE CARROS"
+    ],
+    "observacoes": [
+        "MORA COM A NOIVA, NÃO TEM FILHO. \r\nPONTO POSITIVO: ATENCIOSO\r\nPONTO NEGATIVO: ANSIOSO\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

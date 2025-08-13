@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13028"
+    ],
+    "nome_completo": [
+        "João Paulo Pereira Carvalho"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        ""
+    ],
+    "endereco": [
+        "José Gabriel da Costa "
+    ],
+    "numero": [
+        "202"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Santa efigenia"
+    ],
+    "cidade": [
+        "Brumadinho "
+    ],
+    "telefone": [
+        "(31) 99831-8832"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "2001-11-12"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "15142690664"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "NO INTERIOR - PRESTOU SERVIÇO INFORMALMENTE PARA UMA COPERATIVA - FUNÇÕES: CARREGAR LENHA, CARREGAR O CAMINHÃO. // NO INTERIOR PRESTOU SERVIÇOS COMO JARDINEIRO/CAPINEIRO: JARDINAGEM, CAPINAR LOTE, OPERAR ROÇADEIRA,. "
+    ],
+    "empresa1": [
+        "PROMOVE "
+    ],
+    "funcao1": [
+        "ENTREGADOR "
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS SE MUDOU PARA O INTERIOR "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "FAZIA SERVIÇO PESADO, CARREGANDO MERCADORIAS, ENTREGA DE MOVEIS "
+    ],
+    "empresa2": [
+        "COPASA "
+    ],
+    "funcao2": [
+        "INSTALADOR "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE PEDIU CONTA POIS MUDOU PARA BRUMADINHO. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "LOCAL: SARZEDO / INSTALADOR, CAIXA D'AGUA, ENCANAÇÃO NA RUA, REGULAGEM DE BOMBAS, INSTAÇÃO. "
+    ],
+    "empresa3": [
+        "SUPERMERCADO SUPERLUNA "
+    ],
+    "funcao3": [
+        "REPOSITOR "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FOI DESLIGADO POIS NÃO SE ADAPTOU AO SERVIÇO "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "REPOSIÇÃO, ESTOQUE, CARREGAR MERCADORIAS "
+    ],
+    "observacoes": [
+        "/Outro número para contato: \r\n/ALEGA QUE O ACESSO ATÉ O POSTO DE TRABALHO SERIA TRANQUILO. \r\n/ALEGA ESTAR DISPOSTO POIS PRECISA TRABALHAR, TENDO 2 FILHAS PEQUENAS. \r\n/Filhos 2 ( 2, 1 MES) \r\n/Mora com MULHER, SOGRA E 2 FILHAS \r\n/Atualmente trabalha? NÃO \r\n/Ciente do salário e benefícios - ok \r\n/Tem veículo próprio? Sim, carro \r\n/CNH B \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

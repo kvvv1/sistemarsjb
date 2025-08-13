@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17646"
+    ],
+    "nome_completo": [
+        "ROGERIO DA SILVA DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32405387"
+    ],
+    "endereco": [
+        "RUA FINLÂNDIA"
+    ],
+    "numero": [
+        "145"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "MORADA DO SOL"
+    ],
+    "cidade": [
+        "IBIRITÉ"
+    ],
+    "telefone": [
+        "(31) 98226-2128"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "SP"
+    ],
+    "cidade_nasc": [
+        "SÃO JOSÉ DOS CAMPOS"
+    ],
+    "data_nasc": [
+        "1969-12-05"
+    ],
+    "idade": [
+        "55"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA TIREOIDE"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12182398830"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "HOSPITAL E MATERNIDADE THEREZINHA DE JESUS"
+    ],
+    "funcao1": [
+        "PORTEIRO- 01/2017- 01/2019"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS ENTROU UMA TERCEIRIZADA QUE NAO CONTRATOU ALGUNS FUNCIONARIOS DO HOSPITAL."
+    ],
+    "salario1": [
+        "R$ 1.350,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "REUNIAO PROJ E EQUIPAMENTOS"
+    ],
+    "funcao2": [
+        "AJUDANTE DE MANUTENCAO- 04/2014-09/2015"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A REDUCAO DO QUADRO DE FUNCIONARIOS"
+    ],
+    "salario2": [
+        "R$ 900,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n1 FILHO (17 ANOS); MORA COM A ESPOSA E O FILHO;\r\nDESDE 2019 TRABALHA AUTONOMO NA ÁREA DE CONSTRUCAO, COMO PEDREIRO E COMO PINTOR- RENDA MÉDIA MENSAL DE $2500;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDESLOCAMENTO SERIA DE ONIBUS;\r\nCOMUNICACAO RUIM: CANDIDATO GAGUEJA MUITO, FALA MUITAS COISAS CONFUSAS;\r\nESTÁ A MUITOS ANOS FORA DO MERCADO."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "COMUNICACAO RUIM: CANDIDATO GAGUEJA MUITO, FALA MUITAS COISAS CONFUSAS;\r\nESTÁ A MUITOS ANOS FORA DO MERCADO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

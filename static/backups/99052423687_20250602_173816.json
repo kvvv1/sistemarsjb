@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18649"
+    ],
+    "nome_completo": [
+        "PAULO FRANCISCO GOMES"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "30230620"
+    ],
+    "endereco": [
+        "Rua Pedra Verde"
+    ],
+    "numero": [
+        "25"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99204-5448"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Teófilo Otoni"
+    ],
+    "data_nasc": [
+        "1974-12-10"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "99052423687"
+    ],
+    "cursos_realizados": [
+        "VIGILANTE- A,B,C SEM RECICLAGEM\r\nINFORMATICA BASICA\r\nBRIGADISTA "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "BICOS DE PINBTURA- E.P.O "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- CASA E TINTA 18/11/2020- 11/2024 "
+    ],
+    "funcao1": [
+        "AUXILIAR DE DEPOSITO "
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, EMPRESA FOI VENDIDA PARA OUTRA EMPRESA. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CARREGAR/ DESCARREGAR CAMINHÃO, REPOSIÇÃO DE ESTOQUE, ATENDIMENTO AO CLIENTE. \r\nTRABALHAVA NO HORARIO DE 06:00 AS 16:00- SEG A SAB "
+    ],
+    "empresa2": [
+        "JR HIGIENIZAÇÃO LTDA "
+    ],
+    "funcao2": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        "7"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, EMPRESA FOI VENDIDA PARA VERSANI SANDRINI "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "TRABALHOU EM SHOPPING PATIO SAVASSI, BOULEVARD, FACULDADES, HOTEL. \r\nMONITORAMENTO DE CAMERAS\r\nCONTROLE DE ENTRADA E SAIDA NO LIVRO- PORTARIA MANUAL. \r\n\r\n"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "DESEMPREGADO- 6 MESES\r\n1° VEZ QUE PARTICIPA DE PROCESSO SELETIVO NA JB \r\n1 FILHA 15 ANOS, MORA EM CASA PROPRIA- SOZINHO \r\nCONSEGUE PRATICA USO DE COMPUTADOR \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS, EXTRAS, TROCAS DE PLANTÕES. \r\nNÃO TEM RESTRIÇÃO PARA RETIRADA DA BARBA \r\nBOA COMUNICAÇÃO, APRESENTAÇÃO PESSOAL E ESTABILIDADE NOS EMPREGOS "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

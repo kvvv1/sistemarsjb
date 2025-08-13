@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "7361"
+    ],
+    "nome_completo": [
+        " PUBLIA POLIANA  MOGNATO CARVALHO DOS SANTOS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30240480"
+    ],
+    "endereco": [
+        "20"
+    ],
+    "numero": [
+        " Rua Doutor Newton de Paiva Ferreira"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "NOVO SÃO LUCAS"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98729-1950"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1985-10-14"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "TÉCNICO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "SULFATO FERROSO E DIPIRONA."
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06797640628"
+    ],
+    "cursos_realizados": [
+        "CURSANDO TECNICO EM ADM."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "LOJAS RIACHUELO"
+    ],
+    "funcao1": [
+        "ASSISTENTE DE VENDAS-09/2019-10/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS ESTAVA CANSADA DA ÁREA DE VENDAS E QUERIA MUDAR DE ÁREA."
+    ],
+    "salario1": [
+        "R$ 5,85"
+    ],
+    "atividades_empresa1": [
+        "RECEBIA POR HORA E DAVA UMA MEDIA DE 1412$\r\nVENDA DE ITENS DE CASA."
+    ],
+    "empresa2": [
+        "GI GROUP- TRABALHAVA NA C&A TAMBÉM PORÉM OUTRA UNIDADE- CENTRO"
+    ],
+    "funcao2": [
+        "ATENDENTE DE LOJAS- 12/2018-01/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS ERA SERVIÇO TEMPORARIO DE FINAL DE ANO"
+    ],
+    "salario2": [
+        "R$ 1.111,17"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO A CLIENTES."
+    ],
+    "empresa3": [
+        "C&A MODAS- CONTAGEM"
+    ],
+    "funcao3": [
+        "OPERADORA DE CAIXA- 06/2018-08/2018"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS A EMPRESA FICOU MUITO LONGE PARA ELA, QUANDO PERDIA O ONIBUS DEMORAVA MAIS DE 2 HRS E 30 PARA CHEGAR EM CASA."
+    ],
+    "salario3": [
+        "R$ 1.246,14"
+    ],
+    "atividades_empresa3": [
+        "ATENDIMENTO A CLIENTES."
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONÁRIA; NUNCA FEZ ENTREVISTA NA JB;\r\n1 FILHA (07 ANOS)\r\nMORA COM O MARIDO, FILHA E SOGRA;\r\nTEVE CANCER E ESTA HÁ 02 MESES CURADA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMÁTICA BASICA;\r\nTEM DISPONIBILIDADE PARA DOBRAS E HORAS EXTRAS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

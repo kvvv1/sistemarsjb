@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17398"
+    ],
+    "nome_completo": [
+        "FABRICIO DE ASSIS PROCOPIO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33855270"
+    ],
+    "endereco": [
+        "RUA PARÁ DE MINAS"
+    ],
+    "numero": [
+        "34"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SEVILHA (1ª SEÇÃO)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 99530-4750"
+    ],
+    "email": [
+        "fabricioassisprocopio@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1996-12-21"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "14065777666"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARTEBRILHO- TRABALHAVA NO MINEIRÃO"
+    ],
+    "funcao1": [
+        "LIMPADOR DE VIDROS-01/01/2025- 01/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, SEGUNDO ELE FINALIZOU O CONTRATO DE 3 MESES QUE ERA TEMPORÁRIO E A EMPRESA NAO QUIS RENOVAR."
+    ],
+    "salario1": [
+        "R$ 1.805,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "IMPACTO- TRABALHOU EM CONDOMINIO"
+    ],
+    "funcao2": [
+        "ASG- 07/2024-12/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FEZ ACORDO PARA SER DESLIGADO, NAO TEVE MOTIVO SEGUNDO ELE."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ARTE BRILHO"
+    ],
+    "funcao3": [
+        "ASG"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "5"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FEZ ACORDO PARA SER DESLIGADO POIS A ESPOSA ESTAVA GRAVIDA."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\n1 FILHO (2 ANOS);\r\nMORA COM OS PAIS- O FILHO NAO MORA COM ELE;\r\nATÉ 2 ONIBUS DE DESLOCAMENTO É TRANQUILO PARA ELE;\r\nCANDIDATO NAO SOUBE EXPLICAR MOTIVOS DE SAIDAS DA EMPRESAS, NAO CONSEGUIU ACESSAR A CTPS DIGITAL;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nSUPERMERCADO: 1 MES COMO ASG"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM PERFIL, SEM ESTABILIDADE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

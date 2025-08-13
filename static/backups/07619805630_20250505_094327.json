@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "VANESSA VIEIRA DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31060440"
+    ],
+    "endereco": [
+        "Rua Elvira Augusta"
+    ],
+    "numero": [
+        "257"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Boa Vista"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99606-6720"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1983-07-24"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07619805630"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "FAXINAS QUANDO SURGE "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO - HUR RECURSOS HUMANOS (SUGGAR ELETRODOMESTICOS) 09/09/2024-02/04/2025"
+    ],
+    "funcao1": [
+        "AUXILIAR DE PRODUÇÃO "
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, CONTRATARAM PARA SERVIÇOS TEMPORARIO "
+    ],
+    "salario1": [
+        "R$ 1.772,72"
+    ],
+    "atividades_empresa1": [
+        "MONTAGEM DE ELETRODOMESTICOS \r\nTRABALHAVA DE 07:00 AS 16:48- SEG A SEX "
+    ],
+    "empresa2": [
+        "AUTO POSTO MARIANA LTDA 21/12/2023-19/03/2024"
+    ],
+    "funcao2": [
+        "FRENTISTA "
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, EXIGENCIA DE VENDAS "
+    ],
+    "salario2": [
+        "R$ 1.506,77"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "MA PROMOÇÕES E SOLUÇÕES EM Vendas 11/12/2023-14/12/2023"
+    ],
+    "funcao3": [
+        "VENDEDORA "
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 147,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DE UMA MOÇA QUE JA TRABALHOU NA EMPRESA \r\nDESEMPREGADA- 1 MES \r\nTRABALHOU TEMPORARIAMENTE \r\nSEM EXPERIENCIA NA AREA DE PORTARIA \r\nMORA COM A MÃE-  CASA PROPRIA \r\nCONHECIMENTO EM INFORMÁTICA BASICO-  CONSEGUE ACESSAR WORD, EXCEL. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE NOS EMPREGOS- FOI CONFERIDO CTPS DIGITAL"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

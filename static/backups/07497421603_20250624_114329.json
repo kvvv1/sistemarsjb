@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19279"
+    ],
+    "nome_completo": [
+        "JUNIOR MANOEL ALVES MOREIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30620480"
+    ],
+    "endereco": [
+        "Rua Caio Viana Martins"
+    ],
+    "numero": [
+        "792"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Araguaia"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99556-4980"
+    ],
+    "email": [
+        "juniobr86@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Contagem"
+    ],
+    "data_nasc": [
+        "1986-02-20"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "colesterol"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07497421603"
+    ],
+    "cursos_realizados": [
+        "Não\r\ninfo: basico - intermediário - acessar pastas, internet, word. "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Rede de estacionamento estapar "
+    ],
+    "funcao1": [
+        "Op e manobritsta"
+    ],
+    "tempo_permanencia1_anos": [
+        "6"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "esta disposto a pedir demissão. quer buscar novos desafios. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "organiza o pátio, auxiliar os clientes, manobra de carro. "
+    ],
+    "empresa2": [
+        "supermercados bh"
+    ],
+    "funcao2": [
+        "repositor"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "pediu demissão.  alega que estava sendo perseguido. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "reposição de hortifrúti "
+    ],
+    "empresa3": [
+        "metropole park"
+    ],
+    "funcao3": [
+        "monobrista"
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "foi desligado"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "organiza o pátio, auxiliar os clientes, manobra de carro. "
+    ],
+    "observacoes": [
+        "mora com a mãe, \r\ntem uma comunicação razoável,\r\ntem boa "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6501"
+    ],
+    "nome_completo": [
+        "SHIRLEY FERNANDA DE OLIVEIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30870270"
+    ],
+    "endereco": [
+        "130"
+    ],
+    "numero": [
+        "Rua Padre Venâncio"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "NOVO GLÓRIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98258-6950"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1989-07-12"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10525243623"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RESOLV "
+    ],
+    "funcao1": [
+        "ASG /10/2024-ATUALMENTE "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE QUER SAIR POIS ELES QUEREM PASSAR ELA PARA O HORÁRIO DIURNO E ELA JÁ SE ADAPTOU  AO HORÁRIO NOTURNO "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "SETOR: BH SHOPPING / BATER MAQUINA, LIMPEZA DAS AREAS INTERNAS DO SHOPPING "
+    ],
+    "empresa2": [
+        "CASA DE FAMILIA "
+    ],
+    "funcao2": [
+        "DOMESTICA"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE FOI DISPENSADA "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "SOUZA LIMA "
+    ],
+    "funcao3": [
+        "ASG / 07/2022-"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 1.750,00"
+    ],
+    "atividades_empresa3": [
+        "SETORES: TRIMAX, SEDE / LIMPEZA DO BANHEIRO, BATER MAQUINA. "
+    ],
+    "observacoes": [
+        "FUMA EM TORNO DE 4 CIGARROS AO DIA\r\n/FILHOS 2 (13, 10) \r\n/MORA COM MÃE E FILHOS \r\n/ATUALMENTE TRABALHA? SIM, INTENÇÃO DE SAIR \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE, FUMANTE, APARENCIA ENVELHECIDA "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

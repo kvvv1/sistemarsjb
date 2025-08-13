@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17515"
+    ],
+    "nome_completo": [
+        "BRUNO TALLES DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31580280"
+    ],
+    "endereco": [
+        "RUA RADIALISTA ROGÉRIO PACHECO"
+    ],
+    "numero": [
+        "47"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "CÉU AZUL"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97124-9824"
+    ],
+    "email": [
+        "brunotalles413@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1984-04-15"
+    ],
+    "idade": [
+        "41"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07353661607"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "MOTORISTA DE APP UBER DESDE 2016"
+    ],
+    "empresa1": [
+        "MG SOLUCOES"
+    ],
+    "funcao1": [
+        "MOTORISTA- 12/2022- 09/2023"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS A EMPRESA QUERIA CONTRATA-LO COMO REPOSITOR HABILITADO E NAO COMO MOTORISTA."
+    ],
+    "salario1": [
+        "R$ 1.348,00"
+    ],
+    "atividades_empresa1": [
+        "MOTORISTA;\r\nREPOSICAO DE MERCADOS EM CONDOMINIOS DE LUXO."
+    ],
+    "empresa2": [
+        "SER EDUCACACIONAL"
+    ],
+    "funcao2": [
+        "AGENTE DE PORTARIA- 05/2018-08/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A CORTE DE FUNCIONÁRIOS POIS A EMPRESA ESTAVA PARA FECHAR."
+    ],
+    "salario2": [
+        "R$ 1.137,38"
+    ],
+    "atividades_empresa2": [
+        "FAZIA CONTROLE DE ACESSO DE PESSOAS E VEICULOS;\r\nREGISTROS MANUAIS."
+    ],
+    "empresa3": [
+        "RPL ENGENHARIA"
+    ],
+    "funcao3": [
+        "SERVENTE- 10/2017-12/2017"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS IRIA SER CONTRATO COMO AJUDANTE DE MOTORISTA MAS ASSINARAM SUA CARTEIRA COMO SERVENTE."
+    ],
+    "salario3": [
+        "R$ 1.044,73"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; JA FEZ ENTREVISTA NO MEIO DE 2024;\r\n3 FILHOS (22,21,17);\r\nDARIA PARA PORTARIA OSTENSIVA;\r\nMORA SOZINHO;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nDESLOCAMENTO SERIA DE CARRO PRÓPRIO;\r\nINFORMÁTICA BÁSICA- NUNCA UTILIZOU SEGUNDO ELE APENAS SE TIVER UM TREINAMENTO PRÉVIO CONSEGUIRIA UTILIZAR;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6492"
+    ],
+    "nome_completo": [
+        "GELSON RODRIGUES DOS SANTOS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32415769"
+    ],
+    "endereco": [
+        "37"
+    ],
+    "numero": [
+        "Rua Itambé"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Canoas"
+    ],
+    "cidade": [
+        "Ibirité"
+    ],
+    "telefone": [
+        "(31) 98470-7013"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1971-01-28"
+    ],
+    "idade": [
+        "54"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "Não se aplica "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "95592601620"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "QUANTUM "
+    ],
+    "funcao1": [
+        "PEDREIRO / 04/2024-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA FIM DE OBRA. "
+    ],
+    "salario1": [
+        "R$ 2.259,40"
+    ],
+    "atividades_empresa1": [
+        "REPAROS EM CONSTRUÇÃO, PINTURA, HIDRAULICA, PEDREIRO. "
+    ],
+    "empresa2": [
+        "MANSERV FACILITIES "
+    ],
+    "funcao2": [
+        "OFICIAL DE MANUTENÇÃO / 08/2022-06/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA FIM DE CONTRATO "
+    ],
+    "salario2": [
+        "R$ 2.167,15"
+    ],
+    "atividades_empresa2": [
+        "RETOQUE EM PISO, PAREDE, HIDRAULICA. REFORMA EM GERAL "
+    ],
+    "empresa3": [
+        "GRANJA BRASILIA "
+    ],
+    "funcao3": [
+        "PEDREIRO "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE FOI EPOCA DA COVID, FOI DISPENSADO "
+    ],
+    "salario3": [
+        "R$ 2.005,90"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "/Outro número para contato: \r\n/Filhos: 0 \r\n/Mora com ESPOSA \r\n/Atualmente trabalha? NÃO \r\n/Ciente do salário e benefícios - OK  \r\n/Já foi funcionário na JB? NÃO \r\n/Tem veículo próprio? VT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE NA CTPS DIGITAL "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

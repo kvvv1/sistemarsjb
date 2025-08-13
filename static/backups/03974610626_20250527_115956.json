@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "8414"
+    ],
+    "nome_completo": [
+        "CLAUDIA MARCIA DA SILVS INACIO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30880000"
+    ],
+    "endereco": [
+        "247"
+    ],
+    "numero": [
+        "Rua Gibraltar"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "NOVO GLÓRIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99153-0707"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1977-06-24"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03974610626"
+    ],
+    "cursos_realizados": [
+        "NÃO"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPEMERCADO VILEFORT"
+    ],
+    "funcao1": [
+        "AUX DE OPERAÇÕES III"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTA SOFRENDO MUITA PRESSÃO DA ENCARREGADA QUE ESTAVA GRITANDO COM ELA. - PEDIU DEMISSÃO."
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "REPONHA MERCADORIA NAS GANDOLAS"
+    ],
+    "empresa2": [
+        "SUPERMERCADO DIA"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "EMPRESA DECRETOU FALENCIA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPAVA LOJA"
+    ],
+    "empresa3": [
+        "SUPMERCADO BH"
+    ],
+    "funcao3": [
+        "REPOSITORA"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU POR QUE A FILHA NOVA ESTAVA ADOECENDO MT"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PREFERENCIA 12X36\r\nMORA COM A MARIDO E FILHA ( 19 ANOS)\r\nPONTO POSITIVA:  NÃO SOUBE DIZER \r\nTEM UM PERFIL MAIS SIMPLES, MAS APRESENTA SER COMPROMISSADA\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS.\r\nJA TRABALHOU NA REGIÃO DO VILA DAS SERRA. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "DESISTIU DA VAGA "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

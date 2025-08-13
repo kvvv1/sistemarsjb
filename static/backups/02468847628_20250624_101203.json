@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "909"
+    ],
+    "nome_completo": [
+        "MARILENE VIEIRA ASSUNCAO"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30730540"
+    ],
+    "endereco": [
+        "RUA CAMILO DE BRITO"
+    ],
+    "numero": [
+        "292"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "PADRE EUSTÁQUIO"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98876-2410"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1973-01-06"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02468847628"
+    ],
+    "cursos_realizados": [
+        "Info: ja trabalhou em portaria informatizada, cadastrada cliente. "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "plantão de cuidadora. "
+    ],
+    "empresa1": [
+        "GPS - 2022"
+    ],
+    "funcao1": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "REDUÇÃO DE CUSTO - ACREDITA QUE FOI POR QUE ELA TINHA MENOS TEMPO DE SERVIÇO"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Anotava nome de quem entrava\r\n\r\nidentifica\r\n\r\nabria e fechava portão\r\n\r\nprédio comercial de 12 andares\r\n\r\nhorário de seg a asb de 6 as 14:20"
+    ],
+    "empresa2": [
+        "OTICA DO POVO"
+    ],
+    "funcao2": [
+        "GERENTE DE VENDAS"
+    ],
+    "tempo_permanencia2_anos": [
+        "17"
+    ],
+    "tempo_permanencia2_meses": [
+        ""
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU PRA SER DESLIGADA - CANSOU DE TRABALHAR NO COMERCIO. "
+    ],
+    "salario2": [
+        "R$ 3.000,00"
+    ],
+    "atividades_empresa2": [
+        "Gerenciava loja, bater meta de venda\r\n\r\nliderava 6 funcionários\r\n\r\nrealizava pagamentos "
+    ],
+    "empresa3": [
+        "None"
+    ],
+    "funcao3": [
+        "None"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "NUCLEO FAMILIAR: MORA COM O MARIDO (TRABALHA NO UBER) E DOIS FILHOS ( 13 E 20 ANOS)\r\n\r\nINFO: BÁSICO ( CADASTRA EM SISTEMA, DIGITAR EM NOMES)\r\n\r\n\r\n\r\nPONTO POSITIVO: PONTUALIDADE\r\n\r\nPONTO NEGATIVO:  MAIS AMBINÇÃO\r\n\r\n\r\n\r\nHOBBY: FICAR COM A FAMILIA E COZINHAR. \r\ntranquilo pegar dois onibus"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

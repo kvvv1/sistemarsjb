@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13309"
+    ],
+    "nome_completo": [
+        "JOAO FELIPE TEIXEIRA DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31210620"
+    ],
+    "endereco": [
+        "540"
+    ],
+    "numero": [
+        "Rua Guapé"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "SANTO ANDRÉ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98816-0405"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "2000-04-13"
+    ],
+    "idade": [
+        "25"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "70240773608"
+    ],
+    "cursos_realizados": [
+        "CURSO DE ARTES CÊNICAS."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RSMOURA"
+    ],
+    "funcao1": [
+        "CONSULTOR DE VENDAS"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO APÓS VOLTAR DE UM AFASTAMENTO DE CIRURGIA, POIS QUERIA SE RECUPERAR EM CASA."
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "RECEBIA COMISSÃO DE CERCA DE 200$ POR MÊS.\r\nVENDAS DE VESTUÁRIO PARA NOIVAS, MADRINHAS E DEBUTANTES."
+    ],
+    "empresa2": [
+        "AIRCRAFT SEGUROS"
+    ],
+    "funcao2": [
+        "RECEPCIONISTA"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ENCERROU NO PERIODO DE EXPERIENCIA POIS RECEBEU A PROPOSTA A RS MOURA"
+    ],
+    "salario2": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa2": [
+        "ATENDIMENTO AOS CLIENTES E FECHAMENTO DE SEGUROS."
+    ],
+    "empresa3": [
+        "VGX CONTACT CENTER"
+    ],
+    "funcao3": [
+        "CALL CENTER"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "A EMPRESA ESTAVA FAZENDO UM CORTE DE FUNCIONÁRIOS E ELE PEDIU PARA ENTRAR NESSE CORTE POIS ELE QUERIA MUDAR DE ÁREA E SAIR DO CALL CENTER."
+    ],
+    "salario3": [
+        "R$ 1.300,00"
+    ],
+    "atividades_empresa3": [
+        "CALL CENTER;\r\nVENDA RECEPTIVA."
+    ],
+    "observacoes": [
+        "FICOU SABENDO DE VAGAS ATRAVÉS DE UM GRUPO NO WHATSAPP; NÃO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NO RH;\r\nATUALMENTE MORA COM O NAMORADO APENAS;\r\nELE BUSCA VAGA NA ÁREA DE LIMPEZA POIS ESTÁ PRECISANDO TRABALHAR, SEGUNDO ELE, NAO PODE FICAR DESEMPREGADO ENTÃO É UMA PESSOA QUE AGARRA A PRIMEIR A OPORTUNIDADE QUE APARECE QUANDO ESTA DESEMPREGADO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nFOI OFERTADO VAGAS DA ROTA 4 E ELE ACEITOU."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Ronaldo Oliveira"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "3039"
+    ],
+    "nome_completo": [
+        "FABIA ALVES PEREIRA MORAIS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32605264"
+    ],
+    "endereco": [
+        "RUA DOS IPÊS"
+    ],
+    "numero": [
+        "59"
+    ],
+    "complemento": [
+        "BLOCO 16 APT 102"
+    ],
+    "bairro": [
+        "VILA DAS FLORES"
+    ],
+    "cidade": [
+        "BETIM"
+    ],
+    "telefone": [
+        "(31) 98408-1437"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1979-04-04"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "5"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "None"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05835328613"
+    ],
+    "cursos_realizados": [
+        "None"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "09 MESES COMO CUIDADORA DE IDOSOS- SAIU POIS A IDOSA FALECEU;\r\n\r\nEMBREPAR- 01 ANO- SAIU POIS ESTA COM QUEDA NAS VENDAS E COMO ELA RECEBE POR DIA CORTARAM ALGUMAS PESSOAS;\r\n\r\nJAF- 1 ANO E 05 MESES- CARGA E DESCARGA- PEDIU PARA SAIR POIS RECEBIA O MESMO VALOR FIXO DE 80$ POR DIA, NUNCA AUMENTOU"
+    ],
+    "empresa1": [
+        "INDIANA E SHURUWAT LTDA"
+    ],
+    "funcao1": [
+        "AUXILIAR DE LIMPEZA- 08/2019-09/2020"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS ESTAVA SOBRECARREGADA E QUE ERA DE DOMINGO A DOMINGO."
+    ],
+    "salario1": [
+        "R$ 1.042,39"
+    ],
+    "atividades_empresa1": [
+        "LAVAVA VASILHAS;\r\n\r\nLIMPAVA O REFEITÓRIO;\r\n\r\nLIMPAVA A ÁREA EXTERNA;\r\n\r\nLAVAGEM DOS BANHEIROS."
+    ],
+    "empresa2": [
+        "None"
+    ],
+    "funcao2": [
+        "None"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "None"
+    ],
+    "salario2": [
+        "None"
+    ],
+    "atividades_empresa2": [
+        "None"
+    ],
+    "empresa3": [
+        "None"
+    ],
+    "funcao3": [
+        "None"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "None"
+    ],
+    "salario3": [
+        "None"
+    ],
+    "atividades_empresa3": [
+        "None"
+    ],
+    "observacoes": [
+        "NÃO CONHECIA A JB; NUNCA FEZ ENTREVISTA;\r\n\r\nCIENTE DO HORÁRIO DA VAGA INDICADA PELO WENDEL (JAD LOG);\r\n\r\n5 FILHOS (27,25,22,20,16);\r\n\r\nMORA SOMENTE ELA E O FILHO MAIS NOVO;\r\n\r\nFUMA DE 5 A 6 CIGARROS POR DIA (DISSE QUE FUMA SOMENTE NO HORÁRIO DO ALMOÇO E DO CAFÉ);\r\n\r\nCIENTE DO SALÁRIO E BEBENFÍCIOS;\r\n\r\nCOMUNICAÇÃO OK.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "FUMANTE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

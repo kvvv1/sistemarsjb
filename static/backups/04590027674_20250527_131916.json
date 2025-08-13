@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17664"
+    ],
+    "nome_completo": [
+        "BRUNO LUIZ VIOLANTE DA SILVA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31930650"
+    ],
+    "endereco": [
+        "RUA FERREIRA"
+    ],
+    "numero": [
+        "321"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "EYMARD"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97312-6034"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1979-11-02"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "SUPERIOR INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04590027674"
+    ],
+    "cursos_realizados": [
+        "GASTRONOMONIA - 9° PERIODO \r\nTECNICO DE ENFERMAGEM"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- MGS  (EPISEMG ) 02/2017- 01/2025"
+    ],
+    "funcao1": [
+        "PORTEIRO/ VIGIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, PROGRAMA DA MGS PDV"
+    ],
+    "salario1": [
+        "R$ 1.995,25"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA NOTURNO"
+    ],
+    "empresa2": [
+        "PAMPULHA IATE CLUBE 04/02/2017- 20/03/2017"
+    ],
+    "funcao2": [
+        "GARCOM"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "RH TIME RECUSRO HUMANOS LTDA07/10/2016-08/11/2016"
+    ],
+    "funcao3": [
+        "CASEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES NA GLASSCOM \r\nDESEMPREGADO- 3 MESES \r\n1 FILHA 9 MESES, CASADO  COM REGISTRO CIVIL,\r\nTRABALHOU NA MGS HÁ ANOS. COMEÇOU NA LIMPEZA, JARDINEIRO E PORTEIRO. \r\nCONHECIMENTO EM INFORMATICA INTERMEDIARIO - PACOTTE OFFICE COMPLETO\r\nPREFERENCIA EM HORARIO NOTURNO, MAS DISPONIBILIDADE PARA OS DOIS TURNOS \r\nBOA COMUNICAÇÃO \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

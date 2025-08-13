@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19009"
+    ],
+    "nome_completo": [
+        "ADRIANO DOS SANTOS OLIVEIRA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        " 34012690"
+    ],
+    "endereco": [
+        "Rua Liberato Augusto"
+    ],
+    "numero": [
+        "531"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Honório Bicalho"
+    ],
+    "cidade": [
+        "Nova Lima"
+    ],
+    "telefone": [
+        "(31) 98958-0461"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Pará de Minas"
+    ],
+    "data_nasc": [
+        "1982-02-01"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        "Fluxoetina - ansiedade "
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08396028630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHANDO EM SERRALHERIA- MEXENDO COM MOVEIS "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- UPTEC CONSTRUÇÃO E TECNOLOGIA 16/01/2025- 30/04/2025 "
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ENTROU SABENDO QUE SERIA UMA VAGA TEMPORARIA, QUANDO O APARTAMENTO FICOU PRONTO, O SERVIÇO ACABOU "
+    ],
+    "salario1": [
+        "R$ 1.606,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA PÓS OBRAS DE "
+    ],
+    "empresa2": [
+        "PERSONALITE SERVIÇOS E TECNOLOGIA LTDA 15/04/2024- 13/07/2024 "
+    ],
+    "funcao2": [
+        "CONTROLADOR DE ACESSO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "GT SERVIÇOS TERCEIRIZADOS LTDA 01/02/2024 -15/02/2024 "
+    ],
+    "funcao3": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DA ESPOSA- LUCIENE EVANGELISTA\r\nDESEMPREGADO- 4 MESES \r\nQUER SERVIÇOS GERAIS OU PORTEIRO \r\nCASADO COM REGISTRO CIVIL, 2 FILHAS MAIORES \r\nCONHECIMENTO EM INFORMATICA BASICO "
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

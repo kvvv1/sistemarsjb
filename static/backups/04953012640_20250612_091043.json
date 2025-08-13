@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19055"
+    ],
+    "nome_completo": [
+        "VALQUIRA MARQUES DOS SANTOS CAIRES"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32242450"
+    ],
+    "endereco": [
+        "Rua Moacir de Andrade"
+    ],
+    "numero": [
+        "151"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Parque Duval de Barros"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 99374-0173"
+    ],
+    "email": [
+        "marquesvalquiria6790@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1978-05-09"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04953012640"
+    ],
+    "cursos_realizados": [
+        "Info: básico - Excel. \r\nnunca fez curso. "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "faz bico em restaurante atendente. "
+    ],
+    "empresa1": [
+        "Jr Academia"
+    ],
+    "funcao1": [
+        "Recpcionista"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Pediu demissão para cuidar do neto."
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Vendas, cancelamento de planos, recebia clientes.\r\nvendas pelo computador,\r\ndava suporte a cliente via wpp.\r\ntransferia de cliente entre as unidades"
+    ],
+    "empresa2": [
+        "Jr "
+    ],
+    "funcao2": [
+        "Encarregada"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Foi desligado "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "gerenciar equipe ( 5 pessoas - 44hrs - ASG)\r\nresolvia questões do setor\r\nfolha de ponto, matérias de diluição, uniforme, férias.  \r\npromoção de encarregada\r\nmaior dificuldade foi conseguir liderar a equipe, por ter sido promovida de asg para encarregada. \r\nfazia a limpeza quando tinha faltas. "
+    ],
+    "empresa3": [
+        "Helio"
+    ],
+    "funcao3": [
+        "cuidadora "
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "8"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "Foi desligada por que informou que não queria mais a função de cuidadora. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "Cuidava de um senhora, \r\nmedicação, banho, alimentação e cuidados pessoais. "
+    ],
+    "observacoes": [
+        "Mora com o marido e tem dois filhos ( 29 e 27 anos)\r\nnão tem problema em pegar dois ônibus. \r\nindicada para cargo de zelador (que exerce função de encarregado) "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

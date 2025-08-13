@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17666"
+    ],
+    "nome_completo": [
+        "ANDERSON GONCALVES DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30570540"
+    ],
+    "endereco": [
+        "RUA PROFESSOR NELSON FIGUEIREDO"
+    ],
+    "numero": [
+        "82"
+    ],
+    "complemento": [
+        "APT 13 BL A"
+    ],
+    "bairro": [
+        "PARQUE SÃO JOSÉ"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98621-5175"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1975-06-16"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "03401575694"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "DROGARIA ARAUJO"
+    ],
+    "funcao1": [
+        "AGENTE DE PREVENCAO DE PERDAS- 10/2024-08/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO, SEGUNDO ELE FOI DEVIDO A SOLICITACAO DO GERENTE DE TROCA DE FUNCIONARIOS."
+    ],
+    "salario1": [
+        "R$ 2.265,28"
+    ],
+    "atividades_empresa1": [
+        "FISCAL DE PREVENCAO E PERDAS."
+    ],
+    "empresa2": [
+        "SUPERMERCADO BH"
+    ],
+    "funcao2": [
+        "FISCAL DE LOJA- 02/05/2023-20/08/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO, SEGUNDO ELE NAO SOUBE O MOTIVO, MAS NAO HOUVE JUSTA CAUSA."
+    ],
+    "salario2": [
+        "R$ 1.831,00"
+    ],
+    "atividades_empresa2": [
+        "FISCAL DE PREVENCAO E PERDAS."
+    ],
+    "empresa3": [
+        "INSTITULO ELO"
+    ],
+    "funcao3": [
+        "SOCIO EDUCADOR- 03/2021-07/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A TÉRMINO DE CONTRATO."
+    ],
+    "salario3": [
+        "R$ 2.065,30"
+    ],
+    "atividades_empresa3": [
+        "APLICAR ATIVIDADES PARA ADOLESCENTES JUNTO COM A EQUIPE DE AGENTE PENITENCIÁRIOS;\r\nSERVIA ALMOÇO NO REFEITÓRIOS;\r\nRONDAS."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\n1 FILHO (18 ANOS);\r\nMORA COM O FILHO E A COMPANHEIRA;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nDISPONIBILIDADE TOTAL DE HORARIO;\r\nINFORMÁTICA INTERMEDIÁRIO: HABITUADO A UTILIZAR O COMPUTADOR, PREENCHEU TUDO CORRETAMENTE.\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATO TEM PERFIL DE ESTABILIDADE, E COMUNICACAO OK."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

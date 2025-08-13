@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL)"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "SANDRA DE CANDEIAS MATINS "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30575510"
+    ],
+    "endereco": [
+        "Rua Dona Tina"
+    ],
+    "numero": [
+        "337"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "Palmeiras"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99187-1597"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1973-08-13"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "4"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "89981758604"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ROMULO REGIS"
+    ],
+    "funcao1": [
+        "DOMESTICA-10/04/2025 - 11/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        ""
+    ],
+    "tempo_permanencia1_dias": [
+        "1"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA, NAO SOUBE O MOTIVO."
+    ],
+    "salario1": [
+        "R$ 2.300,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "CONDOMINIO DO EDIFICIO SAO CONRADO"
+    ],
+    "funcao2": [
+        "FAXINEIRA- 11/10/2023 - 04/04/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS SURGIU A VAGA NO ROMULO REGIS ONDE O SALARIO SERIA MELHOR."
+    ],
+    "salario2": [
+        "R$ 1.277,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "ANNE CAROLINE TEIXEIRA SILVA"
+    ],
+    "funcao3": [
+        "BABA-08/09/2020 - 14/09/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        "6"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA POIS A CRIANCA NAO GOSTAVA DELA, SEGUNDO ELA."
+    ],
+    "salario3": [
+        "R$ 1.302,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB;\r\n4 FILHOS (23,25,31,34);\r\nMORA SOZINHA;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "VERIFIQUEI ULTIMAS 6 EXPERIENCIAS NA SU"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

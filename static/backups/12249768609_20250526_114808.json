@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12373"
+    ],
+    "nome_completo": [
+        "MICHAEL RODRIGUES VELOSO VIEIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33202000"
+    ],
+    "endereco": [
+        "2330"
+    ],
+    "numero": [
+        "Avenida Mário Fonseca Viana"
+    ],
+    "complemento": [
+        "AP"
+    ],
+    "bairro": [
+        "JARDIM IMPERIAL"
+    ],
+    "cidade": [
+        "VESPASIANO"
+    ],
+    "telefone": [
+        "(31) 99405-5830"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1992-08-02"
+    ],
+    "idade": [
+        "32"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12249768609"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "CONDOMINIO DO EDIFICIO MIRABEAU PIMENTEL- COMERCIAL"
+    ],
+    "funcao1": [
+        "PORTEIRO- 10/2016- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "8"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS O CONDOMÍNIO IRÁ IMPLANTAR PORTARIA ELETRONICA E ELE NAO PODE FICAR DESEMPREGADO ENTAO JA BUSCA OUTRA VAGA."
+    ],
+    "salario1": [
+        "R$ 2.282,18"
+    ],
+    "atividades_empresa1": [
+        "PORTEIRO NOTURNO\r\nMONITORAMENTO;\r\nCONTROLE DE ALARME;\r\nCONTROLE DE ENTRADA E SAIDA NA PORTARIA;\r\nCOLOCA O LIXO PARA FORA."
+    ],
+    "empresa2": [
+        "IMPACTO CONSERVADORA- TRABALHOU EM CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao2": [
+        "PORTEIRO-2015-2016"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO PARA SER CONTRATADO PELO CONDOMINIO MIRABEAU."
+    ],
+    "salario2": [
+        "R$ 0,01"
+    ],
+    "atividades_empresa2": [
+        "PORTEIRO NOTURNO\r\nMONITORAMENTO;\r\nCONTROLE DE ALARME;\r\nCONTROLE DE ENTRADA E SAIDA NA PORTARIA;\r\nCOLOCA O LIXO PARA FORA."
+    ],
+    "empresa3": [
+        "SIGYLLUS EMPREENDIMENTOS- CONDOMINIO INDUSTRIAL"
+    ],
+    "funcao3": [
+        "PORTEIRO-2014-2016"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS ESTAVA CONCILIANDO COM A EXPERIENCIA DA IMPACTO, MAS QUERIA FICAR APENAS PELA IMPACTO DEVIDO AO CANSAÇO."
+    ],
+    "salario3": [
+        "R$ 1.550,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VIU VAGAS NO SITE DA JB; JA FEZ ENTREVISTA NA JB EM 2015; NÃO É EX FUNCIONÁRIO;\r\n2 FILHOS (4, 2 ANOS);\r\nDESLOCAMENTO SERIA DE MOTO PRÓPRIA;\r\nPOSSUI DISPONIBILIDADE PARA DOBRAS E HORAS EXTRAS;\r\nEXPERIENCIAS FORAM CONFERIDAS TODAS NA CTPS DIGITAL;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMÁTICA: PREENCHEU TUDO CORRETAMENTE E COM AGILIDADE;\r\nCANDIDATO TEM ÓTIMO PERFIL PARA PORTEIRO E ÓTIMA COMUNICAÇÃO.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

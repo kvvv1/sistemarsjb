@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19445"
+    ],
+    "nome_completo": [
+        "JOAO BATISTA ALVES "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33933-220"
+    ],
+    "endereco": [
+        "Rua Candelária"
+    ],
+    "numero": [
+        "400"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "Botafogo (Justinópolis)"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 98609-8224"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1973-07-29"
+    ],
+    "idade": [
+        "51"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        "Sim"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "77729943620"
+    ],
+    "cursos_realizados": [
+        "Info: basico - não tem conhecimento. \r\nno celular precisa de auxilio. "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Happivida"
+    ],
+    "funcao1": [
+        "ASG"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "quer sair devido ao salario"
+    ],
+    "salario1": [
+        "R$ 1.556,00"
+    ],
+    "atividades_empresa1": [
+        "recebe ticket de 127 reais. \r\nfaz a limpeza do cml, necrotério e caf\r\nlimpeza com maquinas  "
+    ],
+    "empresa2": [
+        "augustus"
+    ],
+    "funcao2": [
+        "aux de rouparia"
+    ],
+    "tempo_permanencia2_anos": [
+        "5"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "foi desligado "
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "coletor de roupa no setores\r\ntriagem de roupa, dobrava.\r\ndistribuía roupa limpa nos setores."
+    ],
+    "empresa3": [
+        "atmosfera gestão"
+    ],
+    "funcao3": [
+        "aux de rouparia"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "perdeu o setor para Augustus "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "coletor de roupa no setores\r\ntriagem de roupa, dobrava.\r\ndistribuía roupa limpa nos setores."
+    ],
+    "observacoes": [
+        "mora com a esposa e enteado\r\ntem 3 filhos ( 16, 21, 23 anos)\r\nNão tem problema em pegar dois ônibus ate o setor. \r\nate nova lima 5020.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

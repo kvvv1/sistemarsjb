@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NORTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17430"
+    ],
+    "nome_completo": [
+        "JOSE EDUARDO VIEIRA FILHO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31742-438"
+    ],
+    "endereco": [
+        "RUA SÃO FRANCISCO XAVIER"
+    ],
+    "numero": [
+        "438"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "JARDIM FELICIDADE"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98815-6010"
+    ],
+    "email": [
+        "eduardovieiracop@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1972-11-30"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00003621669"
+    ],
+    "cursos_realizados": [
+        "CURSO DE VIGILANTE\r\nINFO: BÁSICO - NÃO TEM CONHECIMENTO."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GASTROCENTER"
+    ],
+    "funcao1": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "QUER SAIR DEVIDO AO SALÁRIO"
+    ],
+    "salario1": [
+        "R$ 1.540,00"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA 12X36 DE 7 AS19"
+    ],
+    "empresa2": [
+        "PERNAMBUCANAS"
+    ],
+    "funcao2": [
+        "SEGURANÇA"
+    ],
+    "tempo_permanencia2_anos": [
+        "18"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO AO SALÁRIO, COM ISSO FOI, DESLIGADO."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "PROATIVA"
+    ],
+    "funcao3": [
+        "SEGURANÇA"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "EMPRESA DECRETOU FALENCIA"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VEIO ATRAVÉS DO GILSON \r\nMORA COM A MÃE E TEM 3 FILHOS ( 22, 25 E 26 ANOS)\r\nNÃO TEM INTERESSE ME VAGAS NA REGIÃO DO VILA DA SERRA - ALEGA QUE É BEM LONGE. \r\nPONTO POSITIVO: HONESTIDADE\r\nPONTO NEGATIVO: NÃO TEM NADA QUE PRECISA MELHORAR."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM CONHECIMENTO EM INFORMATICA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "16076"
+    ],
+    "nome_completo": [
+        "MARCELO PINTO DA SILVA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30880090"
+    ],
+    "endereco": [
+        "45"
+    ],
+    "numero": [
+        "Rua Martim Afonso de Souza"
+    ],
+    "complemento": [
+        "CASA E "
+    ],
+    "bairro": [
+        "GLÓRIA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98254-3105"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1981-10-07"
+    ],
+    "idade": [
+        "43"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Magro"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04022759690"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TEM FEITOS BICOS NA OFICINA, MEXENDO COM SUSPENSÃO E REBAIXAMENTO "
+    ],
+    "empresa1": [
+        "RIO MINAS "
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, PERIODO DE FERIAS NO SETOR "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA COMO FERISTA \r\nCONTROLE DE ACESSO- CULTURA INGLESA\r\nFICAVA TOMANDO CONTA DA PORTARIA, ANOTAVA O NOME, RG E NÃO DEIXAVA OS ALUNOS SAIREM SEM OS PAIS. \r\n11:00 23:30 - TRABALHAVA TODOS OS DIAS "
+    ],
+    "empresa2": [
+        "TRAMINAS TRATORES "
+    ],
+    "funcao2": [
+        "SERVIÇOS GERAIS "
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, DEVIDO A PANDEMIA "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "EMPRESA DE TRATORES \r\nLAVAR TRATOR\r\nMEXER COM PRODUTO QUIMICO\r\nLIMPEZA DO LOCAL \r\nTRABALHAVA SOZINHO "
+    ],
+    "empresa3": [
+        "ADUBOS BOM JARDIM "
+    ],
+    "funcao3": [
+        "AUXILIAR DE PRODUÇÃO "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "7"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO PORQUE ESTAVA MUITO LONGE E CHEGAVA ATRASADO "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DO COLEGA QUE TRABALHA COMO PORTEIRO \r\n1° VEZ QUE PARTICIPA DE PROCESSO SELETIVO\r\nDESEMPREGADO- 5 MESES \r\nJÁ TEM EXPERIENCIA COMO PORTEIRO, ULTIMA EXPERIENCIA TRABALHOU \r\nCASA PROPRIA, MORA JUNTO- NAMORADA \r\nESTUDOU ATÉ A 6 SERIE \r\nSEM CONHECIMENTO EM INFORMÁTICA \r\nPRETENSÃO SALARIAL- 1.500,00 \r\nRECOMENDO CONTRATAÇÃO PARA SERVIÇOS GERAIS COM ACUMULO DE PORTARIA, ZELADOR OU LIMPADOR. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

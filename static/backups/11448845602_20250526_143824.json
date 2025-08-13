@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7200"
+    ],
+    "nome_completo": [
+        "ANDRE CLAUDIO DIAS OLIVEIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33082200"
+    ],
+    "endereco": [
+        "144"
+    ],
+    "numero": [
+        "Rua Belém"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "PADRE MIGUEL"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 99849-1275"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "SÃO DOMINGOS DO PRATA"
+    ],
+    "data_nasc": [
+        "2001-11-09"
+    ],
+    "idade": [
+        "23"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "SIM"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "11448845602"
+    ],
+    "cursos_realizados": [
+        "CURSO DE AUTOMAÇÃO NO SENAI \r\nINFO: BÁSICO - PLANILHA E ABRIR E ENTRAR EM PROGRAMA."
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "WALL INGLESA"
+    ],
+    "funcao1": [
+        "AUX DE PRODUÇÃO"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSÃO PARA TRABALHAR NO APLICATIVO TRABALHAVA DE SEG A SAB DE 6 AS 14:30"
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        "ABASTECIMENTO DE LINHA, COLOCAVA PRODUTOS NA LINHA.\r\nORGANIZAÇÃO DO SETOR. \r\n"
+    ],
+    "empresa2": [
+        "VILLEFORT"
+    ],
+    "funcao2": [
+        "REPOSITOR"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "SAIU POR QUE CONSEGUIU UMA OPORTUNIDADE NA WALL INGLESA. SAIU DEVIDO A SLARIO E HORARIOS."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "EXERCITO BRASILEIRO"
+    ],
+    "funcao3": [
+        "SOLDADO"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "SAIU POR QUE NÃO TINHA VAGA PARA ENGAJAR "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "RESERVA DE INTENDÊNCIA. "
+    ],
+    "observacoes": [
+        "WANDERLEY  - SUP DO SERRA DOS PINHAS. \r\nSERVIU NA 4ª CIA C - SOLDADO. NÃO TEM HONRA AO MÉRITO \r\nQUER VAGA EM SANTA LUZIA.\r\nFAZ CURSO DE A NOITE DE 18 AS 22HRS \r\nNÃO APLIQUEI TESTE DE INFORMATICA, MAS NÃO APARENTA TER BOA INFORMATICA.\r\nDEMONSTROU UM POUCO DE FALTA DE PACIÊNCIA.\r\nBOA COMUNICAÇÃO, BOA ALTURA. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

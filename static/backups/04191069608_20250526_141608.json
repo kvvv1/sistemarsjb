@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7040"
+    ],
+    "nome_completo": [
+        "WANDERLUCIO BATISTA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        " 33903-401"
+    ],
+    "endereco": [
+        "59"
+    ],
+    "numero": [
+        "Rua Antônio Mariano de Vasconcelos"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "JARDIM SÃO JUDAS TADEU (JUSTINÓPOLIS)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 99129-6262"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1978-08-07"
+    ],
+    "idade": [
+        "46"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Sim"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04191069608"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "NÃO SE APLICA. "
+    ],
+    "empresa1": [
+        "CARITAS BRASILEIRA "
+    ],
+    "funcao1": [
+        "PORTEIRO / 07/2024-02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE FOI CONTRATO"
+    ],
+    "salario1": [
+        "R$ 1.711,06"
+    ],
+    "atividades_empresa1": [
+        "12X36 NOTURNO /CONTROLE DE ACESSO DE MORADORES DE RUAS, ZELAR PELA SEGURANÇA "
+    ],
+    "empresa2": [
+        "LIFECENTER "
+    ],
+    "funcao2": [
+        "PORTEIRO / 06/2017-12/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE A EMPRESA FOI VENDIDA DA UNIMED PARA HAPVIDA"
+    ],
+    "salario2": [
+        "R$ 1.303,59"
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ENTRADA E SAIDA, PORTARIA DE SERVIÇO, BAIXA DE OBITO, ENTRADA E SAIDA DE CAMINHÕES/ ESCALA: SEGUNDA A SEXTA /"
+    ],
+    "empresa3": [
+        "CONSTRUTORA E DRAGAGEM "
+    ],
+    "funcao3": [
+        "PORTEIRO / 12/2013-04/2016"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE EMPRESA FOI A FALENCIA "
+    ],
+    "salario3": [
+        "R$ 1.145,70"
+    ],
+    "atividades_empresa3": [
+        "USINA DE ASFALTO / CONTROLE DE ENTRADA E SAIDA, GUARITA, DAR ENTRADA E SAIDA DE VEICULOS, ANOTAVA AS PLACAS / 12X36-DIURNO "
+    ],
+    "observacoes": [
+        "PREFERENCIA NOTURNA \r\n/ TEM UMA DEFICIENCIA NA PERNA (NÃO ATRAPALHA NA FUNCIONALIDADE)\r\n/FILHOS 1 (17) \r\n/MORA COM ESPOSA E FILHO \r\n/ATUALMENTE TRABALHA? NÃO\r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? PASSE LIVRE \r\n/ INFORMATICA BASICO: SISTEMAS DE PORTARIA, DIGITAÇÃO MAIS LENTA. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18768"
+    ],
+    "nome_completo": [
+        "WELITON CANDIDO DA SILVA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "32425030"
+    ],
+    "endereco": [
+        "Rua Morro Alto"
+    ],
+    "numero": [
+        "67"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "São Judas Tadeu (Parque Durval de Barros)"
+    ],
+    "cidade": [
+        "Ibirité"
+    ],
+    "telefone": [
+        "(31) 99971-9052"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1978-04-22"
+    ],
+    "idade": [
+        "47"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02675486647"
+    ],
+    "cursos_realizados": [
+        "GRADUADO EM TECNICO EM LOGISTICA"
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "VIDRACARIA PESTANA"
+    ],
+    "funcao1": [
+        "AUX DE PRODUCAO- 16/01/2025-05/05/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS HOUVE CORTE DE FUNCIONARIOS."
+    ],
+    "salario1": [
+        "R$ 1.890,27"
+    ],
+    "atividades_empresa1": [
+        "PRODUCAO DE VIDROS."
+    ],
+    "empresa2": [
+        "HL SOLUCOES"
+    ],
+    "funcao2": [
+        "AUX MECANICO DE REFRIGERACAO-09/2024-11/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "3"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS O CONTRATARAM PARA MANUTENCAO MAS QUERIAM QUE FIZESSE SERVIÇO DE PEDREIRO."
+    ],
+    "salario2": [
+        "R$ 2.000,00"
+    ],
+    "atividades_empresa2": [
+        "AUXILIAR DE MECANICO DE REFRIGERACAO;\r\nLIMPEZA, REPAROS DE AR CONDICIONADO."
+    ],
+    "empresa3": [
+        "BRASIL EDUCACAO- FACULDADE S/A"
+    ],
+    "funcao3": [
+        "AUX MANUTENCAO- 05/2019-12/08/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO COM SEUS DIREITOS."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "REPAROS ELETRICOS\r\nREPAROS HIDRAULICOS\r\nALVENARIA"
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; FEZ ENTREVISTA NA JB HÁ 08 MESES;\r\nDESLOCAMENTO DE ONIBUS;\r\nMORA SOZINHO;\r\n2 FILHOS (17,10);\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nQUER VAGA EM SETOR FIXO;\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

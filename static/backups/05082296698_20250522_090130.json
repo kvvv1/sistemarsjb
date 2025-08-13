@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "18562"
+    ],
+    "curriculo": [
+        "Documento de Bruno Azevedo (1).pdf"
+    ],
+    "nome_completo": [
+        "BRUNO DE JESUS AZEVEDO "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32141124"
+    ],
+    "endereco": [
+        "Rua Trinta"
+    ],
+    "numero": [
+        "331"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Oitis"
+    ],
+    "cidade": [
+        "Contagem"
+    ],
+    "telefone": [
+        "(31) 98874-2648"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1980-09-13"
+    ],
+    "idade": [
+        "44"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05082296698"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MGS ADMINISTRAÇÃO E SERVIÇOS S.A."
+    ],
+    "funcao1": [
+        "PORTEIRO- 14/10/2022- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "NAO QUER SAIR, DESEJA CONCILIAR."
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA DE 06H AS 18H- 12X36 DIURNO;\r\nENTRADA E SAIDA DE ALUNOS, PROFESSORES E FUNCIONÁRIOS."
+    ],
+    "empresa2": [
+        "TORA TRANSPORTES LTDA"
+    ],
+    "funcao2": [
+        "VIGIA- 04/07/2022-06/02/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A EMPRESA DEU ESSA OPCAO QUANDO ESTAVA ENTRANDO UMA CONSERVADORA."
+    ],
+    "salario2": [
+        "R$ 1.995,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "SR SOLUÇÕES EM SERVIÇOS LTDA"
+    ],
+    "funcao3": [
+        "PORTEIRO- 01/05/2014 – 22/05/2016"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FEZ ACORDO PARA SER DESLIGADO, POIS CONSEGUIU UM SERVICO FREELANCE QUE GANHARIA BEM COMO VIGILANTE."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\n2 FILHOS (16,12);\r\nMORA SOMENTE ELE E O FILHO MAIS NOVO;\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "DESEJA CONCILIAR"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

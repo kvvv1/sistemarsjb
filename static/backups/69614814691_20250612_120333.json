@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19084"
+    ],
+    "nome_completo": [
+        "CARLOS ALBERTO DE BRITO "
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "32677540"
+    ],
+    "endereco": [
+        "Rua Iara"
+    ],
+    "numero": [
+        "41"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "São Caetano"
+    ],
+    "cidade": [
+        "Betim"
+    ],
+    "telefone": [
+        "(31) 98637-2426"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1968-11-03"
+    ],
+    "idade": [
+        "56"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "LOZARTANA PARA PRESSAO ALTA"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "69614814691"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "IMPACTO- CONDOMINIO RESIDENCIAL"
+    ],
+    "funcao1": [
+        "PORTEIRO- 2022-09/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS ELE MUDOU PARA NOTURNO MAS NAO SE ADAPTOU AO NOVO SETOR E PEDIU PARA SER DEMITIDO."
+    ],
+    "salario1": [
+        "R$ 1.995,14"
+    ],
+    "atividades_empresa1": [
+        "CADASTRO DE PRESTADORES DE SERVICOS- FACIAL;\r\nREGISTRO DE OCORRENCIA;\r\nRECEBIMENTO DE CORRESPONDENCIA;\r\nCONTROLE DE ENTRADA E SAIDA DOS SETORES NO CONDOMINIO- CONDOMINIO DE CLASSE ALTA."
+    ],
+    "empresa2": [
+        "TBI- SECRETARIA DO ESTADO DE EDUCACAO"
+    ],
+    "funcao2": [
+        "VIGILANTE"
+    ],
+    "tempo_permanencia2_anos": [
+        "6"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "QUEBRA DE CONTRATO DA SECRETARIA COM A TBI."
+    ],
+    "salario2": [
+        "R$ 1.750,00"
+    ],
+    "atividades_empresa2": [
+        "VIGILANCIA E CONTROLE DE ENTRADA EM ESCOLAS"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "JA FEZ ENTREVISTA NA JB HÁ MUITOS ANOS; NAO É EX FUNCIONARIO;\r\n3 FILHOS (12,32,29);\r\nJA UTILIZOU BYDOR- INFORMATICA BASICA;\r\nNAO TEM QUESTOES \r\nMORA COM A COMPANHEIRA E O FILHO MAIS NOVO;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nCIENTE DO SALARIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

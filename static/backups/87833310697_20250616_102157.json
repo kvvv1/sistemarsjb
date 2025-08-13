@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19116"
+    ],
+    "nome_completo": [
+        "ANDRES MARCOS DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33172140"
+    ],
+    "endereco": [
+        "Rua Gil Carvalho"
+    ],
+    "numero": [
+        "662"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Monte Carlo"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 98368-1938"
+    ],
+    "email": [
+        "andresmarcos2072@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1972-10-19"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "87833310697"
+    ],
+    "cursos_realizados": [
+        "Info: basico - digitação. \r\ncurso de vigilante\r\nexcelência em portaria e publico\r\nrelações humanas "
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "FAZ BICO EM CONSTRUÇÃO CIVIL. "
+    ],
+    "empresa1": [
+        "Construtora Gomes Pimentel"
+    ],
+    "funcao1": [
+        "servente"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "14"
+    ],
+    "motivo_saida1": [
+        "contrato temporario"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "fazia massa pro pedreiro, limpar o local da obra, carregar concreto, abrir vala. "
+    ],
+    "empresa2": [
+        "condomino conjunto kubitschek"
+    ],
+    "funcao2": [
+        "porteiro"
+    ],
+    "tempo_permanencia2_anos": [
+        "7"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Foi desligado devido a covid"
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "cadastro de pessoas, menor não entra depois das 22, registrava ocorrência em livros, passava pano na reação e fazia serviços de assessoria. \r\nfazia ronda."
+    ],
+    "empresa3": [
+        "segupro"
+    ],
+    "funcao3": [
+        "porteiro"
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "foi desligado"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "trabalhou na usine minas, \r\nficava na portaria e anotava os caminhões."
+    ],
+    "observacoes": [
+        "mora com mãe e um filho\r\ntem dois filhos ( 24 e 25)\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "5690"
+    ],
+    "nome_completo": [
+        "ROGER WALTER MACIEL"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33206090"
+    ],
+    "endereco": [
+        "266"
+    ],
+    "numero": [
+        "RUA SANTOS DRUMOND "
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "JARDIM DA GLORIA"
+    ],
+    "cidade": [
+        "VESPASIANO"
+    ],
+    "telefone": [
+        "(31) 97579-6825"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1997-02-12"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "01835313612"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHA COMO APLICATIVO- ENTREGA DE IFOOD ( 4.000,00) \r\n"
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO - L OLIVEIRA SERVIÇOS LTDA ( DIRECIONAL) "
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "2"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, FIM DA OBRA DA DIRECIONAL "
+    ],
+    "salario1": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "M.V.V.S INSTALAÇÃO DE TV A CABO "
+    ],
+    "funcao2": [
+        "INSTALADOR "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "4"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "CONTRATO DE COBRIMENTO DE FÉRIAS, SEM OPORTUNIDADE DE EFETIVAÇÃO DEVIDO O QUADRO ESTAR COMPLETO "
+    ],
+    "salario2": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "DLD COMERCIO E IMPORTAÇÃO LTDA "
+    ],
+    "funcao3": [
+        "MOTOBOY "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSÃO, PORQUE QUERIA TRABALHAR POR CONTA PROPRIA COMO MOTOBOY "
+    ],
+    "salario3": [
+        "R$ 1.396,56"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DA VAGA ATRAVES DA INTERNET- \r\nDESEMPREGADO-\r\nTRABALHANDO COM APLICATIVO- \r\nPRESTAVA SERVIÇO DE PORTARIA COMO AUTONOMO- DIRECIONAL \r\nCASADO COM REGISTRO CIVIL- 1 FILHA 9 ANOS \r\nMOTO ALUGADA- CNHAB \r\nBOA COMUNICAÇÃO E APRESENTAÇÃO PESSOAL-  POSSUI BAIXA ESTABILIDADE MAS ALEGA QUE TRABALHOU 1 ANO COMO PORTEIRO NA DIRECIONAL. (PRESTANDO SERVIÇOS) "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

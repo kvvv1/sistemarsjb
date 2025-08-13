@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19135"
+    ],
+    "nome_completo": [
+        "ELESSANDRO SILVA BORGES"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31655380"
+    ],
+    "endereco": [
+        "Rua Simone Alves de Souza"
+    ],
+    "numero": [
+        "45"
+    ],
+    "complemento": [
+        "Alugado"
+    ],
+    "bairro": [
+        "Mantiqueira"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98316-1233"
+    ],
+    "email": [
+        "elessandroborge37@gmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "São João Evangelista"
+    ],
+    "data_nasc": [
+        "1980-07-16"
+    ],
+    "idade": [
+        "44"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "pressão"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        "OSTENSIVO"
+    ],
+    "cpf": [
+        "06033048695"
+    ],
+    "cursos_realizados": [
+        "Info: basico - digitação lenta. "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "tem trabalhado com aplicativo."
+    ],
+    "empresa1": [
+        "Essencial"
+    ],
+    "funcao1": [
+        "Vigilante"
+    ],
+    "tempo_permanencia1_anos": [
+        "5"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "Pediu para ser mandado embora por problemas pessoais "
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "Controle de fluxo de pessoas na cabine do move, evitar pichação, evitar burlar o sistema.\r\n"
+    ],
+    "empresa2": [
+        "TBI Segurança"
+    ],
+    "funcao2": [
+        "Vigilante"
+    ],
+    "tempo_permanencia2_anos": [
+        "6"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "Perdeu o setor."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "trabalhou em escola e banco controlando entrada de pessoas e segurança das pessoas e patrimonio"
+    ],
+    "empresa3": [
+        "Alfavigilancia"
+    ],
+    "funcao3": [
+        "Vigilante"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "empresa perdeu o setor para a TBI"
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "trabalhou em escola e banco controlando entrada de pessoas e segurança das pessoas e patrimônio"
+    ],
+    "observacoes": [
+        "Prefere noturno por esta acostumado a trabalhar a noite. \r\nmora com uma companheira e tem 2 filhos ( 19 e 22 anos)\r\nnão tem problema em pegar dois ônibus ate o setor. \r\ntem uma comunicação razoável, parece disposto para trabalhar. \r\nusa óculos"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

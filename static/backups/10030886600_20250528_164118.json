@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        ""
+    ],
+    "regioes_preferencia": [
+        ""
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        ""
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "11377"
+    ],
+    "nome_completo": [
+        " BRUNO MAGNO CRESCENCIO DE ALMEIDA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "31680230"
+    ],
+    "endereco": [
+        "62"
+    ],
+    "numero": [
+        "Rua José Alves de Queiroz"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "MARIA HELENA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99317-1794"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1991-01-23"
+    ],
+    "idade": [
+        "34"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "10030886600"
+    ],
+    "cursos_realizados": [
+        "ELETRICA "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "LMR SERVIÇOS "
+    ],
+    "funcao1": [
+        "ZELADOR "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ESTÁ QUERENDO SAIR POR CONTA DA DISTANCIA E MELHOR OPORTUNIDADE EM UMA EMPRESA GRANDE "
+    ],
+    "salario1": [
+        "R$ 2.400,00"
+    ],
+    "atividades_empresa1": [
+        "COORDENAÇÃO DE EQUIPE\r\nPEQUENAS MANUTENÇÃO \r\nLIMPEZA \r\nDISTRIBUIR MATERIAIS \r\nTRABALHA NO HORÁRIO 07:00 AS 16:41 DE SEGUNDA A SEXTA "
+    ],
+    "empresa2": [
+        "CMS TECNOLOGIA "
+    ],
+    "funcao2": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        "8"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, PORQUE TAVA PASSANDO POR UMAS TURBULENCIAS E TRABALHAVA A NOITE E NÃO QUERIA TRABALHAR MAIS COM PORTEIRO. "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "CONDOMINIO RESIDENCIAL \r\nIDENTIFICAÇÃO DA PESSOA COM O DOCUMENTO \r\nCADASTRO NO SISTEMA DO CONDOMINIO \r\nSOLICITAÇÃO DE LIBERAÇÃO PARA O MORADOR \r\nMONITORAMENTO DE CAMERAS "
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO ATRAVES DO MAGNO QUE TRABALHOU NA EMPRESA JUNTO COM ELE \r\nEMPREGADO ATUALMENTE- QUERENDO SAIR, PORQUE FICOU SABENDO BEM DA EMPRESA E QUE É UMA EMPRESA MELHOR \r\n2 FILHOS( 7,5 ANOS) \r\nCONHECIMENTO EM INFORMÁTICA BÁSICO- NÃO POSSUI DIFICULDADE \r\nMOTO PROPRIA ( CNHAB) - OPTARIA IR POR VEICULO PROPRIO \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS .\r\nPOSSUI BARBA, ESTÁ DISPOSTO A TIRAR \r\nPOSSUI UMA BOA COMUNICAÇÃO, PERFIL E DISPOSIÇÃO. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "DESISTIU DO PROCESSO SELETIVO E NÃO FOI NA ENTREVISTA COM O CLIENTE DIA 25/02. \r\nMANDOU A SEGUINTE MENSAGEM: Eu entendi que não era um momento de mudança, e que Deus me queira onde eu estou no momento.\r\nMas agradeço demais pela oportunidade e espero um dia ter uma nova oportunidade."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

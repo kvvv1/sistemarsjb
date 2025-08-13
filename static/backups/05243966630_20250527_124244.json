@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "13063"
+    ],
+    "nome_completo": [
+        "ANDERSON ANTONIO CARLOS DE OLIVEIRA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "33105498"
+    ],
+    "endereco": [
+        "2786"
+    ],
+    "numero": [
+        "Rua Geraldo Teixeira da Costa"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "SÃO BENEDITO"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98645-6636"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1979-12-16"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "05243966630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PRISMA SOLUÇÕES- CONDOMÍNIO RESIDENCIAL"
+    ],
+    "funcao1": [
+        "PORTEIRO> ZELADOR 02/07/2021-15/11/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "3"
+    ],
+    "tempo_permanencia1_meses": [
+        "4"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO POIS O CONDOMINIO QUE ELE ESTAVA CORTOU O POSTO DE ZELADOR PARA ASG COM AC DE ZELADOR, REMANEJARAM ELE PARA SETOR NO BARREIRO ENTAO COMO FICOU LONGE PEDIU PARA A EMPRESA DESLIGA ELE."
+    ],
+    "salario1": [
+        "R$ 2.300,00"
+    ],
+    "atividades_empresa1": [
+        "FICOU 2 ANOS E 4 MESES COMO PORTEIRO;\r\nMANUTENÇÃO ELETRICA, HIDRAULICA E ALVENARIA BÁSICA (TROCA DE TOMADAS, HOLOFOTE, INTERRUPTOR, MANUTENÇÃO DE PINTURA, TROCA DE TORNEIRA, TROCA DE CIFÃO, CONSERTO DE PEQUENOS VAZAMENTOS);\r\nAPOIO NA LIMPEZA E NA PORTARIA"
+    ],
+    "empresa2": [
+        "GRUPO ESQUADRA- TRABALHOU NA MAGAZINE LUIZA E DEPOIS SETOR ODEBRECHT"
+    ],
+    "funcao2": [
+        "FISCAL DE LOJA> PORTEIRO- 06/2017- 05/2019"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO POIS A EMPRESA FECHOU E DESLIGOU TODOS FUNCIONÁRIOS."
+    ],
+    "salario2": [
+        "R$ 1.650,00"
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE CFTV;\r\nCONTROLE DE ENTRADAS E SAIDAS DE FUNCIONARIOS E VISITANTES;\r\nCHECK LIST DE FROTA DE VEICULOS"
+    ],
+    "empresa3": [
+        "VERZANI E SANDRINI"
+    ],
+    "funcao3": [
+        "PORTEIRO- 08/2015-05/2016"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A EMPRESA COLOCOU POSTO DE VIGILANTE E ENCERROU COM OS PORTEIROS."
+    ],
+    "salario3": [
+        "R$ 1.134,79"
+    ],
+    "atividades_empresa3": [
+        "RESPONSÁVEL POR ENTRADA NAS DOCAS DO SHOPPING PATIO SAVASSI"
+    ],
+    "observacoes": [
+        "JA TRABALHOU NA JB HÁ CERCA DE 12 ANOS ATRAS- SETOR NO BURITIS (NAO LEMBRA); NAO FEZ ENTREVISTA NA JB NOS ULTIMOS MESES;\r\n2 FILHOS (6,26);\r\nMORA COM A COMPANHEIRA E A FILHA MAIS NOVA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nCANDIDATO MUITO COMUNICATIVO, ÓTIMO PERFIL.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

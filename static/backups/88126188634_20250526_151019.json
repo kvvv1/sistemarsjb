@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7355"
+    ],
+    "nome_completo": [
+        "SEBASTTIAO WALTENIR DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "30220422"
+    ],
+    "endereco": [
+        "33"
+    ],
+    "numero": [
+        "Beco do Dirão"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "NOSSA SENHORA DA CONCEIÇÃO, SERRA "
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98750-6412"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1971-09-03"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "88126188634"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "TRABALHAVA AUTONOMO DESDE 2002: PEDREIRO, GARÇOM, FAZIA EVENTOS. QUER RETORNAR PARA O CLT POIS ALMEJA UMA SEGURANÇA/GARANTIA. "
+    ],
+    "empresa1": [
+        "EDIFICIO PORTOBELO "
+    ],
+    "funcao1": [
+        "SERVIÇOS GERAIS - 2019"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FIZERAM ACORDO. SE MUDOU PARA A ROÇA"
+    ],
+    "salario1": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa1": [
+        "LOCAL: SERRA / ESCALA: SEGUNDA A SABADO: 07H AS 17H / LIMPEZA DO PREDIO (ESCADARIA, SALÃO DE FESTA, HALL DE ENTRADA), RECOLHER LIXO, PEQUENOS REPAROS (TROCA DE LAMPADA, SERVIÇOS DE CERAMICA, PEDREIRO, LIMPEZA DE PISCINA, JARDIM) "
+    ],
+    "empresa2": [
+        "MOAGEM GRÃO DE OURO "
+    ],
+    "funcao2": [
+        "AJUDANTE DE CAMINHÃO - 1994 -2002"
+    ],
+    "tempo_permanencia2_anos": [
+        "8"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE EMPRESA FALIU "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "AJUDAVA NO CAMINHÃO, DESCARREGAR CAMINHÃO, FAZIA PEDIDO, VENDA. / ESCALA: SEGUNDA A SEXTA"
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "/FILHOS 1 (10) \r\n/MORA COM MULHER E 2 FILHAS \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK  \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO\r\n/TEM VEÍCULO PRÓPRIO? VT \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "SEM ESTABILIDADE "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

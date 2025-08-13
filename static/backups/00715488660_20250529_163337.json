@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "7577"
+    ],
+    "nome_completo": [
+        "JOSE GERALDO DA SILVA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32425-790"
+    ],
+    "endereco": [
+        "113"
+    ],
+    "numero": [
+        "Av. Antônio Pinheiro Diniz"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "SOL NASCENTE"
+    ],
+    "cidade": [
+        "IBIRITÉ"
+    ],
+    "telefone": [
+        "(31) 98872-1936"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1976-02-08"
+    ],
+    "idade": [
+        "49"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "00715488660"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        "TIRAR FÉRIAS COMO ZELADOR / REPAROS (TROCAR BUCHA, TORNEIRA, LAMPADA, REDE DE ESGOTO). / CONHECIMENTO EM PINTURA. "
+    ],
+    "empresa1": [
+        "CONDOMINIO DO EDIFICIO RESIDENCIAL "
+    ],
+    "funcao1": [
+        "ZELADOR / 01/2017-05/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "7"
+    ],
+    "tempo_permanencia1_meses": [
+        "5"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA PERDA DE SETOR "
+    ],
+    "salario1": [
+        "R$ 1.499,19"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DAS AREAS DE LAZER, ACADEMIA, HALLS DE ENTRADA, BANHEIROS, RECOLHER LIXO, PEQUENOS REPAROS (TROCA DE LAMPADA, REDE DE ESGOTO ENTUPIDA, JARDINAGEM) / ESCALA: 44 HORAS SEMANAIS - SEGUNDA A SABADO / BAIRRO: BURITIS "
+    ],
+    "empresa2": [
+        "SR SOLUÇÕES EM SERVIÇOS "
+    ],
+    "funcao2": [
+        "PINTOR / 10/2015-04/2016"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE PEDIU DESLIGAMENTO DEVIDO AO HORÁRIO"
+    ],
+    "salario2": [
+        "R$ 1.324,40"
+    ],
+    "atividades_empresa2": [
+        "ESCALA: 12X36, 07H AS 19H / LOCAL: CONTAGEM / SERVIÇOS GERAIS, LIMPEZA DO PATIO, DESCARREGAR CAMINHÃO. / "
+    ],
+    "empresa3": [
+        "CONDOMINIO DATASINC "
+    ],
+    "funcao3": [
+        "PORTEIRO / 09/2012-12/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "2"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE O CONDOMINIO CONTRATOU UMA CONSERVADORA "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "CONDOMINIO COMERCIAL - CONTROLE DE ENTRADA E SAIDA, VIGIAVA AS LOJAS, RONDAS /ESCALA 12X36, DIURNO / BAIRRO: BURITIS "
+    ],
+    "observacoes": [
+        "/ OBS: PERFIL MAIS SERIO E DIRETO / BOM PORTE \r\n/FILHOS: 0 \r\n/MORA COM PAIS \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? VT \r\n/INFORMATICA: NÃO TEM CONHECIMENTO \r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

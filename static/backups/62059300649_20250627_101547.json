@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO OESTE,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19350"
+    ],
+    "nome_completo": [
+        "RONALDO LUIZ DOS SANTOS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30642130"
+    ],
+    "endereco": [
+        "Rua Antônio Ferreira Maia"
+    ],
+    "numero": [
+        "116"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Santa Helena (Barreiro)"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99301-9054"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "RJ"
+    ],
+    "cidade_nasc": [
+        "Volta Redonda"
+    ],
+    "data_nasc": [
+        "1964-11-06"
+    ],
+    "idade": [
+        "60"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA."
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "62059300649"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PAGUE MENOS"
+    ],
+    "funcao1": [
+        "FISCAL- 08/2023- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS BUSCA VAGA 12X36."
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "PREVENCAO DE PERDAS E ROUBOS;\r\n14H AS 22H- TODOS OS DIAS SEG A SABADO."
+    ],
+    "empresa2": [
+        "ALMAVIVA"
+    ],
+    "funcao2": [
+        "AGENTE DE MONITORAMENTO- 25/01/2023-09/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSAO POIS ENCERRARAM OS POSTOS NOTURNOS E QUERIAM MANDA-LO PARA O DIA E ELE SERIA RESERVA."
+    ],
+    "salario2": [
+        "R$ 1.352,15"
+    ],
+    "atividades_empresa2": [
+        "MONITORAMENTO DE CAMERA CFTV.\r\n"
+    ],
+    "empresa3": [
+        "TEX COURRIER"
+    ],
+    "funcao3": [
+        "FISCAL DE PREVENCAO- 09/2022-11/2022"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "2"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO POIS A VAGA ERA TEMPORARIA."
+    ],
+    "salario3": [
+        "R$ 1.600,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n2 FILHOS (34,24):\r\nCASADO COM REGISTRO- MORA SOMENTE ELE E A ESPOSA;\r\nFUMA 3 CIGARROS POR DIA;\r\nTEM PRESSAO ALTA;\r\nCIENTE DO SALARIO E BENEFICIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "IDADE AVANCADA;\r\nFUMANTE."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ADMINISTRATIVO"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "HELOISA SANTOS MARCAL BATISTA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "34720040"
+    ],
+    "endereco": [
+        "Rua Letícia"
+    ],
+    "numero": [
+        "854"
+    ],
+    "complemento": [
+        "Proprio"
+    ],
+    "bairro": [
+        "Borges"
+    ],
+    "cidade": [
+        "Sabará"
+    ],
+    "telefone": [
+        "(31) 98625-9651"
+    ],
+    "email": [
+        "helomarcaal@hotmail.com"
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1980-01-10"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "SUPERIOR COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        "Pluram"
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04008325697"
+    ],
+    "cursos_realizados": [
+        "Superior completo em gestão de rh e pos em psicologia organizacional \r\ninfo: intermediario - excel, word, digitação. "
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "Clam meio ambiente"
+    ],
+    "funcao1": [
+        "Coordenadora de RH"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "troca de gerencia, entrou com outra equipe"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "recrutamento e seleção, treinamento e desenvolvimento\r\nentrevista de desligamento \r\nacompanhar período de experiência "
+    ],
+    "empresa2": [
+        "constutora barbosa"
+    ],
+    "funcao2": [
+        "encarregada pessoal"
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "pediu demissão por que mudou para bh, trabalhava no parar "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "recrutamento e seleção, treinamento e desenvolvimento\r\nentrevista de desligamento \r\nacompanhar período de experiência "
+    ],
+    "empresa3": [
+        "ktm"
+    ],
+    "funcao3": [
+        "encaregada de dept pessoal"
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "4"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "saiu por que recebeu uma proposta na barbosa com o salario maior."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "mora com um filho e tem 3 filhos ( 24, 20 e 15 anos)\r\nteve o interesse na vaga de supervisor predial devido a possibilidade de retorno ao mercado de trabalho. \r\ntrabalhou na masi brilho no rh e teve contato coma função.\r\npretensão salarial: esta aberta a oferta. \r\nNão tem problema em pegar dois onibus ate o setor. \r\nponto positivo: pro ativa \r\nPonto negativo: comunicação. \r\nde acordo com salario é benefícios. "
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

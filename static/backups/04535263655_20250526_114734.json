@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "6973"
+    ],
+    "nome_completo": [
+        "BRENO DE OLIVEIRA FONSECA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31060450"
+    ],
+    "endereco": [
+        "523"
+    ],
+    "numero": [
+        "Rua Otávio Carneiro"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "BOA VISTA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 98386-1256"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        ""
+    ],
+    "data_nasc": [
+        "1980-05-20"
+    ],
+    "idade": [
+        "45"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO SE APLICA "
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Sim"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04535263655"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "SUPERMERCADO BH "
+    ],
+    "funcao1": [
+        "REPOSITOR /08/2020-02/2022"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE NA EPOCA O PAI FALECEU COM COVID E PEDIU DESLIGAMENTO PARA FICAR COM A MÃE. "
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "REPOSIÇÃO DE PRODUTOS/MERCADORIAS, ORGANIZAVA, CARGA E DESCARGA / ESCALA: SEGUNDA A SEXTA. /"
+    ],
+    "empresa2": [
+        "HOSPITAL SANTA CASA "
+    ],
+    "funcao2": [
+        "PORTEIRO / 2017 - 2019 "
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POIS NÃO ESTAVA GOSTANDO DO TRABALHANDO, HAVIA MUITAS FOFOCAS."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "FICAVA NA PORTATIA DE FUNCIONÁRIOS E PACIENTES, CARGA E DESCARGA, UTILIZAVA O COMPUTADOR (SISTEMA PRÓPRIO DO HOSPITAL)/ ESCALA: 12X36 -DIURNO"
+    ],
+    "empresa3": [
+        "TRIANGULO DISTRIBUIDORA "
+    ],
+    "funcao3": [
+        "PORTEIRO / 2015"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "ALEGA QUE PEDIU DESLIGAMENTO POR DESVIO DE FUNÇÃO. "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "MANOBRAVA, CONTROLE DE ENTRADA E SAIDA. / ESCALA: 44 HORAS SEMANAIS /"
+    ],
+    "observacoes": [
+        "TOMA MEDICAÇÃO POIS JÁ ESTEVE EM COMA \r\n/FILHOS 1 (19) \r\n/MORA COM MÃE \r\n/ATUALMENTE TRABALHA? NÃO \r\n/CIENTE DO SALÁRIO E BENEFÍCIOS - OK \r\n/JÁ FOI FUNCIONÁRIO NA JB? NÃO \r\n/TEM VEÍCULO PRÓPRIO? NÃO TEM O PASSE LIVRE \r\n/ INFORMATICA BASICA: WORD, EXCEL, SISTEMAS. \r\n/TEVE TCE - CID-10 F31\r\n/ FALA AS VEZES MAIS LENTA / APARENCIA OK /\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Reprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

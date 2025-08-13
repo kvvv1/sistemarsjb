@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19374"
+    ],
+    "nome_completo": [
+        "JULIO VIERA DE BRITO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33943210"
+    ],
+    "endereco": [
+        "Avenida Um"
+    ],
+    "numero": [
+        "42"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Eliane (Justinópolis)"
+    ],
+    "cidade": [
+        "Ribeirão das Neves"
+    ],
+    "telefone": [
+        "(31) 99287-7842"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1985-09-12"
+    ],
+    "idade": [
+        "39"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "A POEIRA APENAS"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "08301797630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MULTICOM ATACADO- ECONOMART"
+    ],
+    "funcao1": [
+        "FISCAL- 02/06/2025- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS TRABALHA 44H E BUSCA VAGA 12X36."
+    ],
+    "salario1": [
+        "R$ 1.783,88"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA DE 14 AS 22H;\r\nFISCALIZA PERDAS E POSSIVEIS ROUBOS NO MERCADO."
+    ],
+    "empresa2": [
+        "DUODRIVE"
+    ],
+    "funcao2": [
+        "FRENTISTA- 26/03/2025-17/04/2025"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "22"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO, NAO SOUBE O MOTIVO."
+    ],
+    "salario2": [
+        "R$ 1.646,00"
+    ],
+    "atividades_empresa2": [
+        "ABASTECIMENTO DE VEICULOS."
+    ],
+    "empresa3": [
+        "CANADA LOCADORA"
+    ],
+    "funcao3": [
+        "MONTADOR- 01/2024-11/2024"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "10"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DEMISSAO POIS TRABALHAVA EM NOVA LIMA E O DESLOCAMENTO ESTAVA MUITO GRANDE."
+    ],
+    "salario3": [
+        "R$ 2.103,24"
+    ],
+    "atividades_empresa3": [
+        "MONTAGEM DE CONTAINER"
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\nCASADO COM REGISTRO- 2 FILHOS (13,10);\r\nMORA COM A COMPANHEIRA E OS FILHOS;\r\nOUTRA EXPERIENCIA: CEMA- SUPERMERCADO VILLEFORT- 04/2018-05/2021- 3 ANOS;\r\nINFORMATICA BASICA;\r\nCIENTE DO SALARIO E BENEFICIOS;\r\nDISPONIVEL PARA DOBRAS E HORAS EXTRAS;\r\nPERFIL MAIS SIMPLES, MAS COMUNICACAO OK.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

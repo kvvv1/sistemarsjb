@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "MARCO AURELIO BROQUE DE SOUZA"
+    ],
+    "estado_civil": [
+        "DIVORCIADO"
+    ],
+    "cep": [
+        "30550600"
+    ],
+    "endereco": [
+        "Rua Professor Rodrigo Agnelo Antunes"
+    ],
+    "numero": [
+        "311"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Salgado Filho"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 97311-1166"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1972-08-14"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "85195286604"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ASSOCIACAO ALPHAVILLE LAGOA DOS INGLESES"
+    ],
+    "funcao1": [
+        "VIGIA-07/2011-08/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "13"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO A MUDANCA NA GESTÃO ENTAO A EMPRESA FEZ CORTE DE FUNCIONARIOS."
+    ],
+    "salario1": [
+        "R$ 2.624,83"
+    ],
+    "atividades_empresa1": [
+        "VIGILANCIA NO CENTRO COMERCIAL;\r\nATENDIA OS VISITANTES;\r\nCONTROLE DE ENTRADA E SAIDA;"
+    ],
+    "empresa2": [
+        "CONDOMINIO STOPCENTER- COMERCIAL"
+    ],
+    "funcao2": [
+        "PORTEIRO- 04/2011-12/2011"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS CONCILIAVA COM A EXPERIENCIA DO ALPHAVILLE, MAS FICOU PUXADO PARA ELE, ENTAO OPTOU POR SAIR DO STOP CENTER."
+    ],
+    "salario2": [
+        "R$ 935,84"
+    ],
+    "atividades_empresa2": [
+        "CONTROLE DE ACESSO;\r\nREGISTRO DE ENTRADA E SAIDA;\r\nRONDAS E VIGILANCIA."
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIO;\r\n3 FILHOS (13,25,27);\r\nMORA COM A MÃE SOMENTE;\r\nFUMA 3 A 4 CIGARROS POR DIA;\r\nSEM QUESTOES DE SAUDE OU CIRURGIA AGENDADA;\r\nINFORMÁTICA BÁSICA: HABITUADO A UTILIZAR O COMPUTADOR;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS- FOI QUESTIONADO  SOBRE A DIFERENCA SALARIAL E ELE ALEGA NAO SE IMPORTAR POIS PRECISA TRABALHAR;\r\nDISPONIVEL PARA INICIO IMEDIATO;\r\nNAO ESTA RECEBENDO SEGURO DESEMPREGO, ESTÁ DESEMPREGADO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

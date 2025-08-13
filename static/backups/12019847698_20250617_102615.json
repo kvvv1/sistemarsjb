@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "19137"
+    ],
+    "nome_completo": [
+        "HELBERT WASHIGTON FERREIRA DE SOUZA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30230-160"
+    ],
+    "endereco": [
+        "Rua Flor de Maio"
+    ],
+    "numero": [
+        "268"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98532-0251"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1995-07-20"
+    ],
+    "idade": [
+        "29"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12019847698"
+    ],
+    "cursos_realizados": [
+        "CURSO DE NR-35 E NR-18."
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ADCON ADM"
+    ],
+    "funcao1": [
+        "AUX DE CONSERVACAO DE VIAS- 04/2019-04/2020"
+    ],
+    "tempo_permanencia1_anos": [
+        "1"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO COM SEUS DIREITOS DEVIDO A PERCA DE LICITACAO, NAO TINHA OUTRO SETOR PARA REMANEJA-LO"
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        "CUIDAVA DO JARDIM;\r\nLIMPEZA DAS SALAS DE AULA;\r\nCOBRIA ALMOÇO DO PORTEIRO- RECEPCAO NA GARAGEMS, CONFERENCIA DE ENTRADA E SAIDA DE ALUNOS E FUNCIONARIOS."
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "VEIO POR RECOMENDACAO DA MAE QUE CONHECE A CONSERVADORA; PRIMEIRA ENTREVISTA NA JB;\r\nCASADO COM REGISTRO CIVIL; 3 FILHOS (13,10,2);\r\nMORA COM A ESPOSA E OS FILHOS;\r\nTEM TATUAGENS APARENTES NO PESCOÇO;\r\nINFORMATICA BASICA: HABITUADO A UTILIZAR WORD E EXCEL;\r\nDESDE 2020 TRABALHA AUTONOMO NA AREA DE PINTURA E REFORMA- SERVIÇOS AGENDADOS- RENDA MÉDIA MENSAL DE $3000,00 QUANDO TEM SERVIÇO PARA ELE;"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

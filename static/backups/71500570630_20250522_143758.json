@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17620"
+    ],
+    "nome_completo": [
+        "ARINETE PEREIRA DOS SANTOS"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33030-510"
+    ],
+    "endereco": [
+        "AVENIDA DAS INDÚSTRIAS"
+    ],
+    "numero": [
+        "1930"
+    ],
+    "complemento": [
+        "APT 404 BLOCO 3"
+    ],
+    "bairro": [
+        "VILA OLGA"
+    ],
+    "cidade": [
+        "SANTA LUZIA"
+    ],
+    "telefone": [
+        "(31) 98640-5010"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "IPATINGA"
+    ],
+    "data_nasc": [
+        "1964-04-07"
+    ],
+    "idade": [
+        "61"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "71500570630"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "FLAVIA FREITAS- CLINICA"
+    ],
+    "funcao1": [
+        "SERVENTE DE LIMPEZA-04/2024-02/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "10"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PEDIU DEMISSAO POIS O LOCAL DE TRABALHO ESTAVA DISTANTE PARA ELA, ESTAVA COM DIFICULDADE PARA PEGAR ONIBUS."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA DE ESPELHOS;\r\nLIMPEZA DE CONSULTÓRIOS, COPA;\r\nFAZIA CAFÉ E LANCHES."
+    ],
+    "empresa2": [
+        "NIZZA ENGENHARIA E CONSULTORIA"
+    ],
+    "funcao2": [
+        "ASG- 11/11/2021 A 12/07/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "8"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS A EMPRESA PERDEU CONTRATO NO CONDOMINIO QUE ELA TRABALHAVA."
+    ],
+    "salario2": [
+        "R$ 1.440,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE HALL, ELEVADOR, CORREDOR, PISCINA;\r\nLIMPEZA MANUAL."
+    ],
+    "empresa3": [
+        "SALLUS SERVICOS"
+    ],
+    "funcao3": [
+        "ASG- 07/2018-07/2019"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS IA SE MUDAR PARA OUTRO PAIS."
+    ],
+    "salario3": [
+        "R$ 1.200,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIA; PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHOS (MAIORES DE 21);\r\nESTA RECEBENDO SEGURO DESEMPREGO, FALTA 3 PARCELAS, MAS PREFERE JA COMEÇAR A TRABALHAR;\r\nMORA COM O FILHO SOMENTE;\r\nSEM QUESTÃO DE SAUDE OU CIRURGIA AGENDADA;\r\nDISPONIVEL PARA HORAS EXTRAS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nAPESAR DA IDADE, CANDIDATA TEM BOA ESTABILIDADE E BOM PERFIL."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Reprovado"
+    ],
+    "assinatura_gerencia": [
+        "Jefferson Marques"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "JEFFERSON REPROVOU POR APARENTAR INDISPOSICAO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

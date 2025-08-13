@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "SIMERE DA COSTA VIDAL"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30270102"
+    ],
+    "endereco": [
+        "juramento"
+    ],
+    "numero": [
+        "108"
+    ],
+    "complemento": [
+        "casa"
+    ],
+    "bairro": [
+        "paraiso"
+    ],
+    "cidade": [
+        "belo horizonte"
+    ],
+    "telefone": [
+        "(31) 99598-0428"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Fernandes Tourinho"
+    ],
+    "data_nasc": [
+        "1973-04-15"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "06877307674"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PREDISUL- CONDOMINIOS"
+    ],
+    "funcao1": [
+        "ASG-06/2024-03/04/2025"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "9"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADA POIS ERA FERISTA E NAO TINHA MAIS SETOR PARA ELA, SEGUNDO A CANDIDATA."
+    ],
+    "salario1": [
+        "R$ 1.521,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPAVA GARAGEM;\r\nLAVAVA BANHEIROS;\r\nLIMPAVA CORREDORES E ESCADAS;\r\nBATIA MÁQUINA 1X NA SEMANA, ENCERADEIRA."
+    ],
+    "empresa2": [
+        "RCA- HOSPITAL DAS CLINICAS"
+    ],
+    "funcao2": [
+        "ASG-06/2023-09/2023"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS ERA UMA VAGA PARA COBRIR LICENCA APENAS, SEGUNDO ELA, JA ENTROU SABENDO DISSO."
+    ],
+    "salario2": [
+        "R$ 1.440,00"
+    ],
+    "atividades_empresa2": [
+        "LIMPEZA DE LEITOS;\r\nLIMPEZA DE CORREDORES;\r\nLIMPEZA DE BANHEIROS;\r\nBATIA MAQUINA LAVA E SECA."
+    ],
+    "empresa3": [
+        "MGS- TRABALHOU EM ESCOLAS"
+    ],
+    "funcao3": [
+        "SERVENTE ESCOLAR- 07/2018-01/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADA, DEVIDO A CORTE DE FUNCIONARIOS"
+    ],
+    "salario3": [
+        "R$ 1.412,00"
+    ],
+    "atividades_empresa3": [
+        "LIMPEZA DE SALAS;\r\nLIMPEZA DE PATIO;\r\nLIMPEZA DE CORREDORES, BANHEIROS;\r\nBATIA MAQUINA ENCERADEIRA."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA; NAO É EX FUNCIONARIA;\r\n1 FILHO (30 ANOS);\r\nCASADA NO PAPEL E SEPARADA DE CORPOS;\r\nMORA SOMENTE ELA E O FILHO;\r\nDISPONIVEL PARA HORAS EXTRAS SE NECESSÁRIO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\nEM CONVERSA COM ANDRÉ- PARA NEFROCLINICAS\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        "Xenia Faria"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "VAGA OFERTADA 25/04"
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "on"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "on"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "19271"
+    ],
+    "nome_completo": [
+        "CLEBER SOARES DOS SANTOS"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30451-616"
+    ],
+    "endereco": [
+        "Rua Onze de Setembro"
+    ],
+    "numero": [
+        "232"
+    ],
+    "complemento": [
+        "APT 201 BL 3"
+    ],
+    "bairro": [
+        "Leonina"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 99285-3521"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Divino das Laranjeiras"
+    ],
+    "data_nasc": [
+        "1970-09-18"
+    ],
+    "idade": [
+        "54"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "LOZARTANA PARA PRESSAO."
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "91470170663"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "MULTI FORMATO- TRABALHOU NO APOIO"
+    ],
+    "funcao1": [
+        "FISCAL DE LOJA-03/2025-ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO APÓS O PERIODO DE EXPERIENCIA, SEGUNDO ELE NAO HOUVE UM MOTIVO."
+    ],
+    "salario1": [
+        "R$ 1.943,00"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "CONAPE SERVICOS- TRABALHOU NA FACIL INFORMATICA"
+    ],
+    "funcao2": [
+        "ZELADOR-08/2023-07/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "11"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PERCA DE LICITACAO, NAO HAVIA OUTRO SETOR PARA ELE."
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "ORIENTACAO NA PORTARIA;\r\nNAO LIDEROU OS FUNCIONARIOS;\r\nFAZIA MANUTENCAO"
+    ],
+    "empresa3": [
+        "NEED NORTEAR EMPREENDIMENTOS"
+    ],
+    "funcao3": [
+        "PORTEIRO- 02/2023-05/2023"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "3"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 1.515,70"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; FEZ CURSO DE PORTARIA HÁ MUITOS ANOS MAS NAO CHEGOU A SER ADMITIDO POIS NAO SAIU A VAGA, SEGUNDO ELE;\r\n1 FILHO (25 ANOS);\r\nINFORMATICA BASICO SEGUNDO ELE- JA REALIZOU MONITORAMENTO CFTV, MAS NUNCA UTILIZOU O COMPUTADOR;\r\nTEM OUTRAS 3 EXPERIENCIAS ANTERIORES A NEED QUE FICOU APENAS 1/2 MESES- CONFERI NA SUA CARTEIRA DIGITAL;\r\nCIENTE DO SALARIO \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "COMUNICACAO CONFUSA, DE DIFICIL COMPREENSAO."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

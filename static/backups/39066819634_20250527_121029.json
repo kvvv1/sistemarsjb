@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "12907"
+    ],
+    "nome_completo": [
+        "MARIA DE FATIMA MOURA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31520100"
+    ],
+    "endereco": [
+        "1354"
+    ],
+    "numero": [
+        "Rua João Samaha"
+    ],
+    "complemento": [
+        "AP 102 BL B "
+    ],
+    "bairro": [
+        "SÃO JOÃO BATISTA (VENDA NOVA)"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 97343-4142"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1959-11-29"
+    ],
+    "idade": [
+        "65"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "REMÉDIO PARA PRESSÃO ALTA."
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "39066819634"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RESIDENCIAL HONDURAS"
+    ],
+    "funcao1": [
+        "AUXILIAR DE SERVIÇOS GERAIS-07/2017- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "8"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FEZ UM ACORDO PARA SER DESLIGADA, POIS O CONDOMÍNIO TEM 26 BLOCOS, ENTÃO ELA ESTÁ MUITO CANSADA."
+    ],
+    "salario1": [
+        "R$ 1.550,00"
+    ],
+    "atividades_empresa1": [
+        "RECEBE TICKET ALIMENTAÇÃO+ PAT+ BONUS 70$ ANUAL;\r\nVARRE, PASSA PANO, PASSA CERA;\r\nLIMPA CORRIMÃO;\r\nNAO BATIA MÁQUINA."
+    ],
+    "empresa2": [
+        "OTN COMERCIO DE LANCHES"
+    ],
+    "funcao2": [
+        "ATENDENTE- 05/2017- 06/2017"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "1"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DESLIGAMENTO POIS SURGIU A VAGA NO CONDOMINIO."
+    ],
+    "salario2": [
+        "R$ 1.010,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "NÃO É EX FUNCIONARIA. PRIMEIRA ENTREVISTA NA JB;\r\n2 FILHAS (40,25);\r\nMORA ATUALMENTE COM A FILHA MAIS VELHA E A NETA;\r\nATUALMENTE ESTÁ SE DESLIGANDO DA EMPRESA QUE TRABALHA HÁ 8 ANOS;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Não"
+    ],
+    "motivo_reprovacao_rh": [
+        "IDADE AVANÇADA."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

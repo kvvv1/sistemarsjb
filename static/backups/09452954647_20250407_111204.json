@@ -1,0 +1,212 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO VENDA NOVA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "cpf": [
+        "09452954647"
+    ],
+    "recrutador": [
+        ""
+    ],
+    "registro_id": [
+        "17450"
+    ],
+    "name": [
+        "MARTA CRISTINA NUNES PINHEIRO"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33821-012"
+    ],
+    "endereco": [
+        "RUA TRÊS"
+    ],
+    "numero": [
+        "81"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "JARDIM VERONA"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 99138-2196"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "MONTES CLAROS"
+    ],
+    "data_nasc": [
+        "1990-02-14"
+    ],
+    "idade": [
+        "35"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Sobrepeso"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        ""
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- PROVAC TERCEIRIZAÇÃO DE MÃO DE OBRA EM RECUPERAÇÃO JUDICIAL 13/01/2025 - ABERTO"
+    ],
+    "funcao1": [
+        "FAXINEIRA"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMITIDA, NÃO INFORMARAM O MOTIVO"
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "SAIU DE LÁ TEM 1 SEMANA \r\nPRÉDIO DA BHTRANS \r\nTRABALHAVA NO HORARIO DE 06:00 AS 15:00 \r\nLIMPEZA DE ESCRITORIO"
+    ],
+    "empresa2": [
+        "JARDINS SERVICE LTDA 03/10/2024 -12/12/2024"
+    ],
+    "funcao2": [
+        "AUXILIAR DE SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "2"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DEMITIDA. FOI POR CONTA DO SINDICO."
+    ],
+    "salario2": [
+        "R$ 1.541,23"
+    ],
+    "atividades_empresa2": [
+        "CONDOMINIO RESIDENCIAL ( PREDIO DE DUAS TORRES) 18 ANDARES"
+    ],
+    "empresa3": [
+        "CONFIARE ADMINISTRADORA LTDA 11/07/2022- 12/12/2024"
+    ],
+    "funcao3": [
+        "SERVIÇOS GERAIS"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 7,01"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DO INDEED\r\nDESEMPREGADA- 1 SEMANA \r\n3 FILHAS ( 10,9,2 ANOS) - ALUGUEL, MORA SOMENTE COM AS FILHAS \r\nSEM RESTRIÇÃO COM LIMPEZA PESADA \r\nDISPONIBILIDADE PARA SER FERISTA OU APOIO. \r\nSEM ESTABILIDADE NOS EMPREGOS ANTERIORES, ALEGA QUE ESTA PRECISANDO MUITO DE EMPREGO. \r\nRECOMENDO CONTRATAÇÃO PARA FERISTA OU APOIO."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

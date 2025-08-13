@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "SIM"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        ""
+    ],
+    "nome_completo": [
+        "MARCOS XAVIER DE JESUS "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "30230100"
+    ],
+    "endereco": [
+        "BANDONION"
+    ],
+    "numero": [
+        "180"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Nossa Senhora de Fátima"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98800-0158"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1984-06-14"
+    ],
+    "idade": [
+        "40"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "07347976642"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GARCIA CONSERVADORA- TRABALHOU EM CONDOMINIO"
+    ],
+    "funcao1": [
+        "ASG- 11/2022-12/2022"
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "PEDIU DESLIGAMENTO POIS NAO GOSTOU DO HORARIO DE TRABALHO."
+    ],
+    "salario1": [
+        "R$ 1.352,49"
+    ],
+    "atividades_empresa1": [
+        "BATIA MAQUINA;\r\nLIMPEZA DE PISO;\r\n"
+    ],
+    "empresa2": [
+        "GOROTUBA RESTAURANTE"
+    ],
+    "funcao2": [
+        "ASG- 09/2020-07/2022"
+    ],
+    "tempo_permanencia2_anos": [
+        "1"
+    ],
+    "tempo_permanencia2_meses": [
+        "10"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A PANDEMIA, SEGUNDO ELE POIS O RESTAURANTE FECHOU AS PORTAS."
+    ],
+    "salario2": [
+        "R$ 1.212,00"
+    ],
+    "atividades_empresa2": [
+        "LAVAR CHÃO;\r\nLAVAR BANHEIRO;\r\nLIMPEZA DO RESTAURANTE, MESAS E CADEIRAS."
+    ],
+    "empresa3": [
+        "ATUAL SERVICE"
+    ],
+    "funcao3": [
+        "MENSAGEIRO- 09/2016-05/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "4"
+    ],
+    "tempo_permanencia3_meses": [
+        ""
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A PANDEMIA."
+    ],
+    "salario3": [
+        "R$ 1.174,88"
+    ],
+    "atividades_empresa3": [
+        "ENTREGA E RECEBIMENTO DE DOCUMENTOS."
+    ],
+    "observacoes": [
+        "NAO É EX FUNCIONARIO; PRIMEIRA ENTREVISTA NA JB;\r\nCASADO COM REGISTRO CIVIL;\r\n2 FILHOS (18 E 12 ANOS);\r\nMORA COM A ESPOSA E OS FILHOS;\r\nFUMA DE 2 A 3 CIGARROS POR DIA- ALEGA NAO FUMAR EM HORARIO DE TRABALHO;\r\nDE 2022 A 2025 TRABALHA COMO MONTADOR DE MÓVEIS-RENDA NA FAIXA DE 1600$.\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDISPONIVEL PARA DOBRAS;\r\nPREFERE VAGAS PROXIMO DE CASA;\r\nDESLOCAMENTO SERIA DE MOTO\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

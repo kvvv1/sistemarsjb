@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12544"
+    ],
+    "nome_completo": [
+        "SIDNEI FERREIRA DA SILVA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33927040"
+    ],
+    "endereco": [
+        "21"
+    ],
+    "numero": [
+        "Rua Nove"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "SEVERINA"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98102-9548"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1972-09-05"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        "Não"
+    ],
+    "perfil": [
+        "SOCIAL"
+    ],
+    "cpf": [
+        "89979702672"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        "TINHA UM LAN HOUSE POR 17 ANOS- PAGAVA ALUGUEL - RENDA GIRAVA DE 4.000,00 "
+    ],
+    "empresa1": [
+        "ULTIMO EMPREGO- POSTO OCEANO LTDA (2010)"
+    ],
+    "funcao1": [
+        "FRENTISTA "
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "1"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        ""
+    ],
+    "salario1": [
+        ""
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "ELETRICA MARIA COMERCIO LTDA (2003 A 2007) "
+    ],
+    "funcao2": [
+        "VENDEDOR "
+    ],
+    "tempo_permanencia2_anos": [
+        "4"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        "R$ 516,70"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "SOCIEDADE IRMÃP BARROS "
+    ],
+    "funcao3": [
+        "VENDEDOR "
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        "R$ 522,31"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "O CANDIDATO TOMOU CONHECIMENTO DA VAGA ATRAVÉS DE COLEGAS QUE TRABALHAM NA JB. ATUALMENTE, ENCONTRA-SE DESEMPREGADO, COM 1 DIA SEM VÍNCULO EMPREGATÍCIO.\r\nPOSSUI 17 ANOS DE EXPERIÊNCIA COMO AUTÔNOMO, ATUANDO COM O CNPJ DE MEI NO RAMO DE SERVIÇOS DE LAN HOUSE. É CASADO, COM REGISTRO CIVIL, E TEM DOIS FILHOS (DE 12 E 15 ANOS). ELE ESTÁ DISPONÍVEL PARA INICIAR IMEDIATAMENTE E TEM FLEXIBILIDADE PARA REALIZAR HORAS EXTRAS.\r\nCOM HABILIDADES INTERMEDIÁRIAS EM INFORMÁTICA, O CANDIDATO GERENCIAVA SEU PRÓPRIO NEGÓCIO DURANTE 17 ANOS, O QUAL FOI RECENTEMENTE ENCERRADO. ESTÁ MOTIVADO A RETORNAR AO MERCADO DE TRABALHO E CONTRIBUIR COM SUA EXPERIÊNCIA. DESTACA-SE POR SUA BOA COMUNICAÇÃO, DISPOSIÇÃO PARA TRABALHAR E UM EXCELENTE PERFIL PROFISSIONAL.\r\n\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "MANUTENÇÃO,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "12894"
+    ],
+    "nome_completo": [
+        "LUA CRISTOPESON JACINTHO PEREIRA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33930270"
+    ],
+    "endereco": [
+        "247"
+    ],
+    "numero": [
+        "Rua Claudomiro Agostinho da Silva"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "MARIA HELENA (JUSTINÓPOLIS)"
+    ],
+    "cidade": [
+        "RIBEIRÃO DAS NEVES"
+    ],
+    "telefone": [
+        "(31) 98783-9995"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "BELO HORIZONTE"
+    ],
+    "data_nasc": [
+        "1996-12-18"
+    ],
+    "idade": [
+        "28"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "0"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "SIM, VISÍVEL"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "02003895647"
+    ],
+    "cursos_realizados": [
+        "HIDRÁULICA; PEQUENOS REPAROS\r\nELÉTRICA: TROCAR LÂMPADA, CHUVEIRO.\r\nINFO: INTERNET E PLANILHA"
+    ],
+    "conhecimento_digitacao": [
+        "Regular"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GRUPO MV - 2021"
+    ],
+    "funcao1": [
+        "ZELADOR"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "6"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "ALEGA QUE PEDIU DEMISSÃO POR QUE NÃO PAGARAM O SALARIO DELE."
+    ],
+    "salario1": [
+        "R$ 1.300,00"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA E MANUTENÇÃO"
+    ],
+    "empresa2": [
+        "ARTE BRILHO - 2019"
+    ],
+    "funcao2": [
+        "ASG"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI MANDADO EMBORA DEVIDO A PERDA DE SETOR."
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "CARGA E DESCARGA E SERVIÇO DE LIMPEZA\r\nLIMPAVA O MATERIAL QUE ENTREGAVA"
+    ],
+    "empresa3": [
+        "POSTO PETROBEL"
+    ],
+    "funcao3": [
+        "FRENTISTA"
+    ],
+    "tempo_permanencia3_anos": [
+        "1"
+    ],
+    "tempo_permanencia3_meses": [
+        "6"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DEMITIDO POR REDUÇÃO DE GASTOS, QUANDO QUESTIONANDO SE ELE SABIA O POR QUE FOI INCLUSO RESPONDE COM: AI TEM QUE VER COM ELES."
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "ABSTECIMENTO DE CARRO"
+    ],
+    "observacoes": [
+        "LIGAÇÃO.: (31) 99115-2874\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS ( 1505+4107 ~ 2HRS)\r\nACEITA A VAGA NA REGIÃO DO VILA DA SERRA, CASO A VAGA SEJA 12X36\r\nPONTO POSITIVO: PRO ATIVIDADE\r\nPONTO NEGATIVO:  COMUNICAÇÃO\r\nHOBBY: ARTES MÁRCIAS - 2X VEZES  , PRATICA ANOITE."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

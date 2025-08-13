@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO PAMPULHA,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17161"
+    ],
+    "nome_completo": [
+        "NELSON VITOR DE SOUZA"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "31070380"
+    ],
+    "endereco": [
+        "RUA JOÃO NEIVA"
+    ],
+    "numero": [
+        "582"
+    ],
+    "complemento": [
+        "ALUGADO"
+    ],
+    "bairro": [
+        "BOA VISTA"
+    ],
+    "cidade": [
+        "BELO HORIZONTE"
+    ],
+    "telefone": [
+        "(31) 99866-3656"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "SÃO GERALDO DO BAIXIO"
+    ],
+    "data_nasc": [
+        "1966-10-14"
+    ],
+    "idade": [
+        "58"
+    ],
+    "escolaridade": [
+        "FUNDAMENTAL INCOMPLETO"
+    ],
+    "numero_filhos": [
+        ""
+    ],
+    "alergia": [
+        "PERFUME E POEIRA "
+    ],
+    "qual_medicamento": [
+        "COLESTEROL "
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "96779128600"
+    ],
+    "cursos_realizados": [
+        "INFO: NÃO TEM CONHECIMENTO \r\nTEM CONHECIMENTO EM HIDRÁULICA E ELÉTRICA "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "FERNANDO ANTONIO DINIZ"
+    ],
+    "funcao1": [
+        "SERVENTE"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "11"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DEMITIDO POR QUE O CORPO ESTAVA EMPOLGANDO COM A OBRA"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "FAZIA LIMPEZA, CORTAVA CANTO DE LAJE E VISTORIA DE ENTREGA DE OBRA\r\nLIMPAVA VIDRO"
+    ],
+    "empresa2": [
+        "COND ED PROFESSOR DARCY"
+    ],
+    "funcao2": [
+        "PORTARIA"
+    ],
+    "tempo_permanencia2_anos": [
+        "3"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI IMPLANTADO PORTARIA ELETRONICA"
+    ],
+    "salario2": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa2": [
+        "TROCAVA LÂMPADA\r\nFAZIA MANUTENÇÃO NO CONDOMÍNIO\r\nATENDIMENTO\r\nABRIR PORTÃO\r\nAJUDAR MORADOR COM COMPRAR\r\nREGISTRO NO LIVRO DE OCORRÊNCIA\r\nLIGAVA PRA MORADOR VIA INTERFONE. "
+    ],
+    "empresa3": [
+        "COND ED GENEVE"
+    ],
+    "funcao3": [
+        "PORTARIA/ZELADOR"
+    ],
+    "tempo_permanencia3_anos": [
+        "5"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "DEVIDO A FALTA DE RECURSOS PARA TRABALHAR PEDIU PARA SER DESLIGADO"
+    ],
+    "salario3": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa3": [
+        "TRABALHAVA COMO PORTEIRO, MAS PRESTAVA ATIVIDADES DE ZELADOR\r\nFAZIA CRONOGRAMA DE LIMPEZA, LIMPAVA CAIXA DE AGUA, CAIXA DE GORDURA,  ACOMPANHAVA VENCIMENTO DE EXTINTOR\r\nPEQUENAS MANUTENÇÕES, TROCAVA LÂMPADA"
+    ],
+    "observacoes": [
+        "MORA COM UMA COMPANHEIRA E TEM FILHO ( 26 ANO)\r\nNÃO TEM PROBLEMA EM PEGAR DOIS ÔNIBUS\r\nPONTO POSITIVO:  PRESTATIVO \r\nPONTO NEGATIVO: NÃO SOUBE DIZER.\r\nTEM UM BOM PERFIL, TEM CONHECIMENTO EM MANUTENÇÕES, MAS NÃO TEM CONHECIMENTO EM INFORMATICA. "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        "Sim"
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

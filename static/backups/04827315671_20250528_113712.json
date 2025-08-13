@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "17427"
+    ],
+    "nome_completo": [
+        "MAURA DA SILVA CRUZ VIEIRA"
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "33203270"
+    ],
+    "endereco": [
+        "RUA LAFAIETE SOARES DOS SANTOS"
+    ],
+    "numero": [
+        "65"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "NOVA PAMPULHA"
+    ],
+    "cidade": [
+        "VESPASIANO"
+    ],
+    "telefone": [
+        "(31) 99842-2560"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "IAPU"
+    ],
+    "data_nasc": [
+        "1975-03-30"
+    ],
+    "idade": [
+        "50"
+    ],
+    "escolaridade": [
+        "TÉCNICO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "3"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO ALTA."
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PRETA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "04827315671"
+    ],
+    "cursos_realizados": [
+        "TECNICO DE RADIOLOGIA DE 07 AS 11H DA MANHÃ- CURSO NO CENTRO DE BH.\r\nTEM CURSO DE PORTARIA E VIGIA."
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "ARTEBRILHO"
+    ],
+    "funcao1": [
+        "AUX DE PRODUCAO- 23/01/2025-ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "3"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS O SETOR É LONGE DO SEU CURSO ENTAO ELA SEMPRE CHEGA ATRASADA NO SETOR."
+    ],
+    "salario1": [
+        "R$ 1.707,05"
+    ],
+    "atividades_empresa1": [
+        "TRABALHA DE 12H AS 21H."
+    ],
+    "empresa2": [
+        "DMA DISTRIBUIDORA- EPA"
+    ],
+    "funcao2": [
+        "AUX PERECIVEIS- 03/2024-09/2024"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "6"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "DESEJA SAIR POIS O SETOR É LONGE DO SEU CURSO ENTAO ELA SEMPRE CHEGA ATRASADA NO SETOR."
+    ],
+    "salario2": [
+        "R$ 1.660,00"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        "JAM ENGENHARIA"
+    ],
+    "funcao3": [
+        "AJUDANTE GERAL- 08/2019-05/2020"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "9"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "TRABALHAVA NO CENTRO E A EMPRESA SE MUDOU PARA CONTAGEM ENTAO FICOU FORA DE MÃO."
+    ],
+    "salario3": [
+        "R$ 1.500,00"
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA;\r\n3 FILHOS (26, 28,32);\r\nMORA SOMENTE COM O MARIDO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS."
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "CANDIDATA SEM DISPONIBILIDADE DE HORARIO, O MOTIVO DE SAIDA DOS 2 ULTIMOS EMPREGOS FOI PORQUE CHEGAVA SEMPRE ATRASADA NO SETOR."
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

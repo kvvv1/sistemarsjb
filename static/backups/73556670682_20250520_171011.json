@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "17738"
+    ],
+    "nome_completo": [
+        "JOSE PEREIRA DOS SANTOS JUNIOR"
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "33170370"
+    ],
+    "endereco": [
+        "Rua Angélica"
+    ],
+    "numero": [
+        "128"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Duquesa II (São Benedito)"
+    ],
+    "cidade": [
+        "Santa Luzia"
+    ],
+    "telefone": [
+        "(31) 98599-8477"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1971-12-27"
+    ],
+    "idade": [
+        "53"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "Não"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "73556670682"
+    ],
+    "cursos_realizados": [
+        "TECNOLOGO EM PROCESSOS GERENCIAIS "
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        "ESTACIONAMENTO CONSID -  PORTARIA/ ESTACIONAMENTO DE LOJAS  "
+    ],
+    "empresa1": [
+        "CONDOMINIO DO EDIFICIO FUNCIONARIOS LIFESYLE 20/01/2020-06/11/2024"
+    ],
+    "funcao1": [
+        "ZELADOR "
+    ],
+    "tempo_permanencia1_anos": [
+        "4"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DEMTIIDO, ENTROU UM NOVO SINDICO, FAZENDO UMA NOVA GESTÃO ONDE SEU SALARIO ESTAVA MAIOR DO QUE A CLASSE E PREFERIU REDUZIR OS CUSTOS "
+    ],
+    "salario1": [
+        "R$ 3.162,99"
+    ],
+    "atividades_empresa1": [
+        "ENTROU COMO PORTEIRO \r\nMANUTENÇÃO- HIDRAULICA, ELETRICA, LIMPEZA DO JARDIM, PODA.  \r\nACOMPANHAMENTO DE PRESTADOR DE SERVIÇOS \r\nGESTÃO DE PESSOAS- COORDENAVA A EQUIPE DE 6 PESSOAS- 4 PORTEIROS E 2 ASGS.\r\n"
+    ],
+    "empresa2": [
+        "CONDOMINIO DO ED. RESIDENCIAL PORTA D ORO 11/09/2018-19/01/2020 "
+    ],
+    "funcao2": [
+        "PORTEIRO"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "PEDIU DEMISSÃO, SALARIO BAIXO NÃO TINHA BENEFICIOS "
+    ],
+    "salario2": [
+        "R$ 1.482,72"
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES PORQUE TRABALHAVA PROXIMO A JB \r\nDESEMPREGADO- 5 MESES \r\n1° VEZ QUE PARTICIPA DE PROCESSO SELETIVO NA JB \r\nMORA JUNTO, SEM REGISTRO CIVIL- 2 FILHOS ( TODOS MAIORES) - CASA PROPRIA \r\nCONHECIMENTO EM INFORMÁTICA BASICO-  PRATICA USO DE COMPUTADOR \r\nJA TRABALHOU COM PORTARIA INFORMATIZADA \r\nDISPONIBILIDADE PARA INICIO IMEDIATO \r\nMOSTRA MUITA PROATIVIDADE, CONHECIMENTO NA FUNÇÃO "
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        "Aprovado"
+    ],
+    "assinatura_gerencia": [
+        "Mauro Raidan"
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

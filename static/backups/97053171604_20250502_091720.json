@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "nome_completo": [
+        "GILSON BARBOSA DE CARVALHO "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "31810090"
+    ],
+    "endereco": [
+        "Rua Nossa Senhora da Glória"
+    ],
+    "numero": [
+        "130"
+    ],
+    "complemento": [
+        ""
+    ],
+    "bairro": [
+        "Primeiro de Maio"
+    ],
+    "cidade": [
+        "Belo Horizonte"
+    ],
+    "telefone": [
+        "(31) 98554-1206"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Coronel Fabriciano"
+    ],
+    "data_nasc": [
+        "1976-10-07"
+    ],
+    "idade": [
+        "48"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "1"
+    ],
+    "alergia": [
+        ""
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        ""
+    ],
+    "peso": [
+        ""
+    ],
+    "cor_pele": [
+        ""
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "97053171604"
+    ],
+    "cursos_realizados": [
+        "SUPERVISOR DE LIMPEZA\r\nENCARREGADO DE HIGIENIZAÇÃO\r\nCURSOS REALIZADOS PELO SINDEAC\r\n"
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "GLC ASSESORIA EMPRESARIAL LTDA ( IGREJA GOSPEL MIRA) "
+    ],
+    "funcao1": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia1_anos": [
+        ""
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        ""
+    ],
+    "motivo_saida1": [
+        "DEMITIDO, NÃO INFORMARAM O MOTIVO "
+    ],
+    "salario1": [
+        "R$ 2.134,80"
+    ],
+    "atividades_empresa1": [
+        "TRABALHAVA NOTURNO \r\nCONTROLE DE ACESSO- VEICULOS E PESSOAS / CONTROLE DE ACESSO FEITO NO COMPUTADOR \r\nMONITORAMENTO CFTV\r\nATIVAR E DESATIVAR ALARMES \r\nABERTURA E FECHAMENTOS DE PORTÕES "
+    ],
+    "empresa2": [
+        "DUNAMIS  ( PRESTOU SERVIÇOS PARA O BIOCOR) "
+    ],
+    "funcao2": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia2_anos": [
+        ""
+    ],
+    "tempo_permanencia2_meses": [
+        "5"
+    ],
+    "tempo_permanencia2_dias": [
+        ""
+    ],
+    "motivo_saida2": [
+        "DEMITIDO, REDUÇÃO DE QUADRO, ENTROU UMA NOVA EMPRESA "
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        "RONDA DO LOCAL \r\nCONTROLE DE ACESSO DE PACIENTES, FUNCIONÁRIOS \r\nANOTAÇÕES CARGA E DESCARGA \r\nDIURNO \r\n"
+    ],
+    "empresa3": [
+        "CMS SERVIÇOS ESPECIALIZADOS 19/04/2023-17/02/2024"
+    ],
+    "funcao3": [
+        "PORTEIRO "
+    ],
+    "tempo_permanencia3_anos": [
+        ""
+    ],
+    "tempo_permanencia3_meses": [
+        "10"
+    ],
+    "tempo_permanencia3_dias": [
+        ""
+    ],
+    "motivo_saida3": [
+        "DEMITIDO,NÃO FOI INFORMADO O MOTIVO "
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "TRABALHOU EM CONDOMINIO RESIDENCIAL \r\nVISITANTES, MERCADORIAS \r\n"
+    ],
+    "observacoes": [
+        "FICOU SABENDO DAS OPORTUNIDADES ATRAVES DE GRUPO DE EMPREGOS \r\nDESEMPREGADO- 3 MESES \r\nFREELANCES DE SEGURANÇA \r\nCASADO COM REGISTRO CIVIL, 1 FILHO ( 11 ANOS) - ALUGUEL \r\nCONHECIMENTO EM INFORMATICA BASICO- SABE PRATICAR USO DE COMPUTADOR \r\nDISPONIBILIDADE PARA INICIO IMEDIATO, HORAS EXTRAS.\r\n"
+    ],
+    "avaliacao_rh": [
+        ""
+    ],
+    "sindicancia": [
+        ""
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

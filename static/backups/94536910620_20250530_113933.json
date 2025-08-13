@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA,ZELADORIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BETIM/CONTAGEM"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "registro_id": [
+        "18782"
+    ],
+    "nome_completo": [
+        "KLEBER CARLOS PEREIRA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "32661820"
+    ],
+    "endereco": [
+        "Avenida Rio Amazonas"
+    ],
+    "numero": [
+        "200"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Campos Elíseos"
+    ],
+    "cidade": [
+        "Betim"
+    ],
+    "telefone": [
+        "(33) 99869-3910"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1973-02-25"
+    ],
+    "idade": [
+        "52"
+    ],
+    "escolaridade": [
+        "MÉDIO INCOMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        "REMEDIO PARA PRESSAO"
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "94536910620"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        "Bom"
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "PRIMER INTELIGENCIA EM SERVICOS"
+    ],
+    "funcao1": [
+        "PORTEIRO- 08/2023-04/2024"
+    ],
+    "tempo_permanencia1_anos": [
+        "0"
+    ],
+    "tempo_permanencia1_meses": [
+        "8"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "FOI DESLIGADO DEVIDO AO CONTRATO JA TER SIDO ESTABELECIDO DE 08 MESES, SEGUNDO ELE."
+    ],
+    "salario1": [
+        "R$ 1.864,62"
+    ],
+    "atividades_empresa1": [
+        ""
+    ],
+    "empresa2": [
+        "BRUNO DA SILVA GARCIA- CONDOMINIOS"
+    ],
+    "funcao2": [
+        "ZELADOR- 12/2018-2020"
+    ],
+    "tempo_permanencia2_anos": [
+        "2"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADO DEVIDO A REDUCAO DE QUADRO DE FUNCIONARIOS."
+    ],
+    "salario2": [
+        "R$ 1.607,34"
+    ],
+    "atividades_empresa2": [
+        "TIRAVA HORARIO DE ALMOCO DO PORTEIRO;\r\nREPAROS ELETRICOS, HIDRAULICOS, ALVENARIA;\r\nCOORDENAR AS ASG."
+    ],
+    "empresa3": [
+        "MARVIN SEGURANCA- TRABALHAVA EM CONDOMINIOS"
+    ],
+    "funcao3": [
+        "ZELADOR-12/2015-10/2018"
+    ],
+    "tempo_permanencia3_anos": [
+        "3"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "FOI DESLIGADO DEVIDO A REDUCAO DE QUADRO DE FUNCIONARIOS."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "TIRAVA HORARIO DE ALMOCO DO PORTEIRO;\r\nREPAROS ELETRICOS, HIDRAULICOS, ALVENARIA;\r\nCOORDENAR AS ASG."
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIO;\r\nCASADO COM REGISTRO CIVIL;\r\n2 FILHOS (29,31);\r\nMORA COM A ESPOSA E OS FILHOS;\r\nNAO TEM RESTRICAO COM TRABALHO PESADO OU RETIRADA DE LIXO;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nINFORMATICA BASICA: REALIZAMOS O TESTE, ELE SOUBE PREENCHER TUDO, POREM NAO DE FORMA RÁPIDA, COM PRÁTICA, ACREDITO QUE DIGITARIA MAIS RÁPIDO.\r\n"
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

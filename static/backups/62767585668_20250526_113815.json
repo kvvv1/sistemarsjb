@@ -1,0 +1,209 @@
+{
+    "cargo_indicado": [
+        "PORTARIA"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO CENTRO SUL,REGIÃO NOVA LIMA"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "12X36 NOITE"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "SIM"
+    ],
+    "medicamento_constante": [
+        "NÃO"
+    ],
+    "registro_id": [
+        "6956"
+    ],
+    "nome_completo": [
+        "JOAO MARINHO DA MATA "
+    ],
+    "estado_civil": [
+        "CASADO"
+    ],
+    "cep": [
+        "34400-000"
+    ],
+    "endereco": [
+        "162"
+    ],
+    "numero": [
+        "Av. Jarbas Leocadio Magalhães Silva"
+    ],
+    "complemento": [
+        "PROPRIO"
+    ],
+    "bairro": [
+        "RECANTO FELIZ"
+    ],
+    "cidade": [
+        "RAPOSOS"
+    ],
+    "telefone": [
+        "(31) 99503-7930"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "TAPARUBA"
+    ],
+    "data_nasc": [
+        "1966-10-18"
+    ],
+    "idade": [
+        "58"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NÃO"
+    ],
+    "qual_medicamento": [
+        ""
+    ],
+    "genero": [
+        "HOMEM"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "PARDA"
+    ],
+    "tatuagem": [
+        ""
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "62767585668"
+    ],
+    "cursos_realizados": [
+        "INFO:  NÃO TEM CONHECIMENTO. - TEM MUITO TEMPO QUE NÃO MEXE NO COMPUTADOR.\r\nCURSO DE VIGILANTE E PORTEIRO. "
+    ],
+    "conhecimento_digitacao": [
+        "Ruim"
+    ],
+    "empregos_informais": [
+        "TRABALHA COMO GARÇOM E CHURRASQUEIRO - 3 ANOS"
+    ],
+    "empresa1": [
+        "NOBREGA PIMENTA - 2022"
+    ],
+    "funcao1": [
+        "VIGIA"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "0"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "PERDEU O SETOR"
+    ],
+    "salario1": [
+        "R$ 0,00"
+    ],
+    "atividades_empresa1": [
+        "RONDAS E FAZIA PEQUENOS REPAROS. "
+    ],
+    "empresa2": [
+        ""
+    ],
+    "funcao2": [
+        ""
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "0"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        ""
+    ],
+    "salario2": [
+        ""
+    ],
+    "atividades_empresa2": [
+        ""
+    ],
+    "empresa3": [
+        ""
+    ],
+    "funcao3": [
+        ""
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "0"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        ""
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        ""
+    ],
+    "observacoes": [
+        "MORA COM A ESPOAS E É CASADO NO CIVIL\r\nTEM FILHOS ( 26  E 19 ANOS)\r\nPONTO POSITIVO: PONTUAL\r\nPONTO NEGATIVO: INSISTENTE. \r\n"
+    ],
+    "avaliacao_rh": [
+        "Reprovado"
+    ],
+    "sindicancia": [
+        "Aprovado"
+    ],
+    "avaliacao_gerencia": [
+        ""
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        "IDADE, CONHECIMENTO EM INFORMATICA, TEMPO FORA FORA DO MERCADO. "
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}

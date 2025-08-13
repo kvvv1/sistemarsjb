@@ -1,0 +1,206 @@
+{
+    "cargo_indicado": [
+        "ASG"
+    ],
+    "regioes_preferencia": [
+        "REGIÃO BARREIRO,REGIÃO CENTRO SUL,REGIÃO LESTE,REGIÃO NORDESTE,REGIÃO NOROESTE,REGIÃO NORTE,REGIÃO OESTE,REGIÃO PAMPULHA,REGIÃO VENDA NOVA,REGIÃO BETIM/CONTAGEM,REGIÃO NOVA LIMA,OUTROS MUNICÍPIOS"
+    ],
+    "selecionar_todas": [
+        "Não"
+    ],
+    "disponibilidade_horario": [
+        "44H (HORARIO COMERCIAL),12X36 DIA,12X36 NOITE,FEIRISTA"
+    ],
+    "selectAllHorarios": [
+        "Não"
+    ],
+    "fumante": [
+        "NÃO"
+    ],
+    "bebida": [
+        "NÃO"
+    ],
+    "medicamento_constante": [
+        "SIM"
+    ],
+    "nome_completo": [
+        "THAMIRES CARDOSO DA CUNHA "
+    ],
+    "estado_civil": [
+        "SOLTEIRO"
+    ],
+    "cep": [
+        "32421065"
+    ],
+    "endereco": [
+        "Rua José Orlando dos Santos"
+    ],
+    "numero": [
+        "134"
+    ],
+    "complemento": [
+        "CASA"
+    ],
+    "bairro": [
+        "Bela Vista (Parque Durval de Barros)"
+    ],
+    "cidade": [
+        "Ibirité"
+    ],
+    "telefone": [
+        "(31) 99455-9669"
+    ],
+    "email": [
+        ""
+    ],
+    "estado_nasc": [
+        "MG"
+    ],
+    "cidade_nasc": [
+        "Belo Horizonte"
+    ],
+    "data_nasc": [
+        "1995-03-27"
+    ],
+    "idade": [
+        "30"
+    ],
+    "escolaridade": [
+        "MÉDIO COMPLETO"
+    ],
+    "numero_filhos": [
+        "2"
+    ],
+    "alergia": [
+        "NAO"
+    ],
+    "qual_medicamento": [
+        "HIDROCLOROTIAZIDA, LOZARTANA E GLIFAGI."
+    ],
+    "genero": [
+        "MULHER"
+    ],
+    "peso": [
+        "Normal"
+    ],
+    "cor_pele": [
+        "BRANCA"
+    ],
+    "tatuagem": [
+        "NÃO"
+    ],
+    "pcd": [
+        ""
+    ],
+    "perfil": [
+        ""
+    ],
+    "cpf": [
+        "12616110636"
+    ],
+    "cursos_realizados": [
+        ""
+    ],
+    "conhecimento_digitacao": [
+        ""
+    ],
+    "empregos_informais": [
+        ""
+    ],
+    "empresa1": [
+        "RARO INDUSTRIA DE ALIMENTOS- TRABALHA PRO GRUPO SUPERNOSSO E APOIO"
+    ],
+    "funcao1": [
+        "ASG- 26/09/2022- ATUAL"
+    ],
+    "tempo_permanencia1_anos": [
+        "2"
+    ],
+    "tempo_permanencia1_meses": [
+        "7"
+    ],
+    "tempo_permanencia1_dias": [
+        "0"
+    ],
+    "motivo_saida1": [
+        "DESEJA SAIR POIS TRABALHA EM HORARIO NOTURNO E PRECISA IR PARA DIURNO MAS NAO CONSEGUEM MUDAR, E ELA DESEJA ESTUDAR E O NOTURNO É CANSATIVO, SEGUNDO ELA."
+    ],
+    "salario1": [
+        "R$ 1.649,12"
+    ],
+    "atividades_empresa1": [
+        "LIMPEZA PESADA;\r\nDESINFECCAO DOS MAQUINÁRIOS E DA SALA;\r\nLAVACAO DAS SALAS, ESFREGAÇÃO;\r\nFINALIA COM SANITIZANTE "
+    ],
+    "empresa2": [
+        "ARAUJO NOGUEIRA SOLUCOES CORPORATIVAS"
+    ],
+    "funcao2": [
+        "VENDEDOR DE COMERCIO ATACADISTA- 11/2016-03/01/2017"
+    ],
+    "tempo_permanencia2_anos": [
+        "0"
+    ],
+    "tempo_permanencia2_meses": [
+        "3"
+    ],
+    "tempo_permanencia2_dias": [
+        "0"
+    ],
+    "motivo_saida2": [
+        "FOI DESLIGADA POIS ERA UMA VAGA APENAS PARA ALTA DE TEMPORADA, SEGUNDO ELA."
+    ],
+    "salario2": [
+        "R$ 1.044,00"
+    ],
+    "atividades_empresa2": [
+        "VENDEDORA DE CHIPS DE TELEMÓVEL."
+    ],
+    "empresa3": [
+        "ALMAVIVA"
+    ],
+    "funcao3": [
+        "OP DE TELEMARKETING- 02/2014-03/2014"
+    ],
+    "tempo_permanencia3_anos": [
+        "0"
+    ],
+    "tempo_permanencia3_meses": [
+        "1"
+    ],
+    "tempo_permanencia3_dias": [
+        "0"
+    ],
+    "motivo_saida3": [
+        "PEDIU DESLIGAMENTO POIS PRECISARIA CUIDAR DA MÃE QUE ESTAVA COM TROMBOSE."
+    ],
+    "salario3": [
+        ""
+    ],
+    "atividades_empresa3": [
+        "TELEMARKETING ATIVO"
+    ],
+    "observacoes": [
+        "PRIMEIRA ENTREVISTA NA JB; NAO É EX FUNCIONARIA; VIU VAGAS EM GRUPO DE VAGAS;\r\n2 FILHAS (12,6 ANOS)- MORA COM A IRMÃ E AS FILHAS;\r\nTEM HIPERTENSÃO E DIABETES- CONTROLADAS, SEGUNDO ELA;\r\nDE 2017 A 2022 TRABALHOU AUTONOMA NA ÁREA DE SALÃO DE BELEZA;\r\nCIENTE DO SALÁRIO E BENEFÍCIOS;\r\nDESLOCAMENTO SERIA DE ONIBUS, ATÉ 2 ONIBUS É OK PRA ELA."
+    ],
+    "avaliacao_rh": [
+        "Aprovado"
+    ],
+    "sindicancia": [
+        "Em Verificação"
+    ],
+    "avaliacao_gerencia": [
+        "Em Conversa"
+    ],
+    "assinatura_gerencia": [
+        ""
+    ],
+    "admitido": [
+        ""
+    ],
+    "motivo_reprovacao_rh": [
+        ""
+    ],
+    "motivo_reprovacao_gerente": [
+        ""
+    ]
+}
